@@ -1,5 +1,6 @@
 package com.example.flowerworld.feature.plantinfo
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,6 +10,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
@@ -185,8 +190,7 @@ private fun PlantDetails(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .statusBarsPadding()
-            .verticalScroll(rememberScrollState()),
+            .statusBarsPadding(),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         // a long press on the photos offers to add a photo or to delete the one on screen
@@ -229,37 +233,87 @@ private fun PlantDetails(
                 modifier = Modifier.padding(horizontal = Dimens.ScreenHorizontalPadding)
             )
         }
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = Dimens.ScreenHorizontalPadding)
-                // leave room for the back button that floats over the bottom of the list
-                .navigationBarsPadding()
-                .padding(bottom = BackButtonSize + BackButtonPadding * 2),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            // a long press on an editable row offers to edit it; the system rows below cannot be edited
-            EditableInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
-            EditableInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
-            // an empty note still has a row, otherwise there would be nothing to long press to add one
-            EditableInfoRow(stringResource(R.string.field_notes), plant.notes.ifBlank { EmptyValue }) {
-                onEditRequest(PlantField.Notes)
+        if (species == null) {
+            // not linked to the guide: one page, with a button to link
+            DetailsPage {
+                PlantFields(plant, onEditRequest)
+                AppTextButton(text = stringResource(R.string.guide_link), onClick = onSpeciesPickRequest)
             }
-            EditableInfoRow(
-                stringResource(R.string.field_watering_interval),
-                wateringIntervalText(plant.wateringIntervalHours)
-            ) { onEditRequest(PlantField.WateringInterval) }
-            InfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
-            // a dead plant has no next watering, it has a date of death instead
-            plant.diedAt
-                ?.let { InfoRow(stringResource(R.string.info_died), formatDateTime(it)) }
-                ?: InfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
-            SpeciesBlock(
-                plant = plant,
-                species = species,
-                onFindClick = onSpeciesPickRequest,
-                onUnlinkClick = onSpeciesUnlink,
-                onUseRecommendedClick = onUseRecommendedWatering
+        } else {
+            // linked: the plant's own data on the first page, the guide on the second; swipe between them
+            val pageState = rememberPagerState { DetailsPageCount }
+            HorizontalPager(state = pageState, modifier = Modifier.weight(1f)) { page ->
+                when (page) {
+                    0 -> DetailsPage { PlantFields(plant, onEditRequest) }
+                    else -> DetailsPage {
+                        SpeciesBlock(
+                            plant = plant,
+                            species = species,
+                            onFindClick = onSpeciesPickRequest,
+                            onUnlinkClick = onSpeciesUnlink,
+                            onUseRecommendedClick = onUseRecommendedWatering
+                        )
+                    }
+                }
+            }
+            PageDots(current = pageState.currentPage, modifier = Modifier.align(Alignment.CenterHorizontally))
+        }
+    }
+}
+
+private const val DetailsPageCount = 2
+
+/** One scrollable page of details; leaves room for the back button that floats over the bottom. */
+@Composable
+private fun DetailsPage(content: @Composable () -> Unit) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = Dimens.ScreenHorizontalPadding)
+            .padding(bottom = BackButtonSize + BackButtonPadding * 2),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        content()
+    }
+}
+
+/** The plant's own data. A long press on an editable row offers to edit it; the system rows cannot be edited. */
+@Composable
+private fun PlantFields(plant: Plant, onEditRequest: (PlantField) -> Unit) {
+    EditableInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
+    EditableInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
+    // an empty note still has a row, otherwise there would be nothing to long press to add one
+    EditableInfoRow(stringResource(R.string.field_notes), plant.notes.ifBlank { EmptyValue }) {
+        onEditRequest(PlantField.Notes)
+    }
+    EditableInfoRow(
+        stringResource(R.string.field_watering_interval),
+        wateringIntervalText(plant.wateringIntervalHours)
+    ) { onEditRequest(PlantField.WateringInterval) }
+    InfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
+    // a dead plant has no next watering, it has a date of death instead
+    plant.diedAt
+        ?.let { InfoRow(stringResource(R.string.info_died), formatDateTime(it)) }
+        ?: InfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
+}
+
+/** Page indicator: the current page is highlighted. */
+@Composable
+private fun PageDots(current: Int, modifier: Modifier = Modifier) {
+    Row(
+        modifier = modifier.padding(bottom = 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp)
+    ) {
+        repeat(DetailsPageCount) { index ->
+            Box(
+                modifier = Modifier
+                    .size(8.dp)
+                    .clip(CircleShape)
+                    .background(
+                        if (index == current) MaterialTheme.colorScheme.primary
+                        else MaterialTheme.colorScheme.outlineVariant
+                    )
             )
         }
     }
@@ -267,20 +321,16 @@ private fun PlantDetails(
 
 /**
  * What the plant guide says about this plant: its type, the recommended watering (with a button to use it)
- * and the whole care guide; or a button to link the plant to a guide entry when it has none.
+ * and the whole care guide, with buttons to change or remove the link.
  */
 @Composable
 private fun SpeciesBlock(
     plant: Plant,
-    species: PlantSpecies?,
+    species: PlantSpecies,
     onFindClick: () -> Unit,
     onUnlinkClick: () -> Unit,
     onUseRecommendedClick: () -> Unit
 ) {
-    if (species == null) {
-        AppTextButton(text = stringResource(R.string.guide_link), onClick = onFindClick)
-        return
-    }
     val recommended = species.wateringDaysFor(Season.of(LocalDate.now().month))
     InfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
     if (recommended != null) {
