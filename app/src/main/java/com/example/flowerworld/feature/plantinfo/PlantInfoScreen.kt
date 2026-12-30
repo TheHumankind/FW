@@ -1,5 +1,6 @@
 package com.example.flowerworld.feature.plantinfo
 
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -38,6 +39,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestPlants
+import com.example.flowerworld.domain.model.Disease
+import com.example.flowerworld.domain.model.Illness
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
@@ -54,8 +57,12 @@ import com.example.flowerworld.ui.components.MenuCardItem
 import com.example.flowerworld.ui.components.PhotoPager
 import com.example.flowerworld.ui.components.photoPageCount
 import com.example.flowerworld.ui.components.rememberPhotoPicker
+import com.example.flowerworld.ui.formatDate
 import com.example.flowerworld.ui.formatDateTime
+import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.everyDaysText
+import com.example.flowerworld.ui.labels.guide
+import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalDate
@@ -72,6 +79,7 @@ private val BackButtonPadding = 16.dp
 fun PlantInfoScreen(
     onBackClick: () -> Unit,
     onSpeciesClick: (speciesId: String) -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: PlantInfoViewModel = viewModel(factory = PlantInfoViewModel.Factory)
 ) {
@@ -87,6 +95,7 @@ fun PlantInfoScreen(
         onEditDismiss = viewModel::onEditDismiss,
         onEditSave = viewModel::onEditSave,
         onSpeciesClick = onSpeciesClick,
+        onDiseaseClick = onDiseaseClick,
         onSpeciesPickRequest = viewModel::onSpeciesPickRequest,
         onSpeciesPicked = viewModel::onSpeciesPicked,
         onSpeciesPickDismiss = viewModel::onSpeciesPickDismiss,
@@ -107,6 +116,7 @@ private fun PlantInfoContent(
     onEditDismiss: () -> Unit,
     onEditSave: (text: String, unit: IntervalUnit) -> Unit,
     onSpeciesClick: (speciesId: String) -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     onSpeciesPickRequest: () -> Unit,
     onSpeciesPicked: (PlantSpecies) -> Unit,
     onSpeciesPickDismiss: () -> Unit,
@@ -128,6 +138,7 @@ private fun PlantInfoContent(
                         onDeletePhoto = onDeletePhoto,
                         onEditRequest = onEditRequest,
                         onSpeciesClick = onSpeciesClick,
+                        onDiseaseClick = onDiseaseClick,
                         onSpeciesPickRequest = onSpeciesPickRequest,
                         onSpeciesUnlink = onSpeciesUnlink,
                         onUseRecommendedWatering = onUseRecommendedWatering
@@ -170,6 +181,7 @@ private fun PlantDetails(
     onDeletePhoto: (PlantPhoto) -> Unit,
     onEditRequest: (PlantField) -> Unit,
     onSpeciesClick: (speciesId: String) -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     onSpeciesPickRequest: () -> Unit,
     onSpeciesUnlink: () -> Unit,
     onUseRecommendedWatering: () -> Unit
@@ -247,6 +259,7 @@ private fun PlantDetails(
                 .padding(bottom = BackButtonSize + BackButtonPadding * 2),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            plant.illness?.let { IllnessRows(it, onDiseaseClick) }
             if (species == null) {
                 PlantFields(plant, onEditRequest)
                 AppTextButton(text = stringResource(R.string.guide_link), onClick = onSpeciesPickRequest)
@@ -311,17 +324,35 @@ private fun SpeciesRow(
         },
         onClick = onClick
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(modifier = Modifier.weight(1f)) {
-                InfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
-            }
-            // shows that the row opens something
-            Icon(
-                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary
-            )
+        LinkInfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
+    }
+}
+
+/** What the plant is or was sick with; a tap on the disease opens its page when the guide has one. */
+@Composable
+private fun IllnessRows(illness: Illness, onDiseaseClick: (Disease) -> Unit) {
+    val label = stringResource(R.string.info_disease)
+    val name = capitalized(illness.disease.nameRes)
+    if (illness.disease.guide != null) {
+        LinkInfoRow(label, name, Modifier.clickable { onDiseaseClick(illness.disease) })
+    } else {
+        InfoRow(label, name)
+    }
+    InfoRow(stringResource(R.string.info_sick_since), formatDate(illness.since))
+}
+
+/** An [InfoRow] with an arrow that shows that the row opens something. */
+@Composable
+private fun LinkInfoRow(label: String, value: String, modifier: Modifier = Modifier) {
+    Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
+        Box(modifier = Modifier.weight(1f)) {
+            InfoRow(label, value)
         }
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary
+        )
     }
 }
 
@@ -406,6 +437,7 @@ private fun PlantInfoContentPreview() {
             onEditDismiss = {},
             onEditSave = { _, _ -> },
             onSpeciesClick = {},
+            onDiseaseClick = {},
             onSpeciesPickRequest = {},
             onSpeciesPicked = {},
             onSpeciesPickDismiss = {},

@@ -16,6 +16,8 @@ import java.util.concurrent.TimeUnit
  * @property lastWateredAt epoch millis of the last watering; for a new plant, the time it was added.
  * @property speciesId id of the plant guide entry (`PlantSpecies`) this plant is an example of, or null.
  * @property diedAt epoch millis when the user marked the plant as dead (it lives in the graveyard then); null while alive.
+ * @property illness what the plant suffers from while it is in the hospital; null when healthy. A plant that died
+ *   sick keeps it.
  */
 data class Plant(
     val id: String,
@@ -27,6 +29,7 @@ data class Plant(
     val lastWateredAt: Long = 0L,
     val diedAt: Long? = null,
     val speciesId: String? = null,
+    val illness: Illness? = null,
 ) {
     /** Epoch millis when the plant needs its next watering. */
     val nextWateringAt: Long get() = lastWateredAt + TimeUnit.HOURS.toMillis(wateringIntervalHours.toLong())

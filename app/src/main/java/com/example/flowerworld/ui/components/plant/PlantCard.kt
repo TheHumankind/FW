@@ -22,21 +22,20 @@ import com.example.flowerworld.ui.components.MenuCardItem
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
- * Card of a living plant: the latest photo, the name and the time left until the next watering.
- * Tap opens the plant, long press opens a menu with "Watered" and "Dead" under the finger.
+ * Card of a healthy plant: the latest photo, the name and the time left until the next watering.
+ * Tap opens the plant, long press opens a menu with "Watered", "Sick" and "Dead" under the finger.
  */
 @Composable
 fun PlantCard(
     plant: Plant,
     onClick: () -> Unit,
     onWateredClick: () -> Unit,
+    onSickClick: () -> Unit,
     onDeadClick: () -> Unit,
     modifier: Modifier = Modifier,
     timeUnit: IntervalUnit = IntervalUnit.Days,
     heading: PlantHeading = PlantHeading.Title
 ) {
-    val now = remember(plant) { System.currentTimeMillis() }
-    val timeLeft = remember(plant, timeUnit) { plant.timeUntilNextWatering(now, timeUnit) }
     MenuCard(
         onClick = onClick,
         modifier = modifier,
@@ -49,6 +48,13 @@ fun PlantCard(
                 }
             )
             MenuCardItem(
+                text = stringResource(R.string.mark_sick),
+                onClick = {
+                    dismiss()
+                    onSickClick()
+                }
+            )
+            MenuCardItem(
                 text = stringResource(R.string.mark_dead),
                 color = MaterialTheme.colorScheme.error,
                 onClick = {
@@ -58,15 +64,18 @@ fun PlantCard(
             )
         }
     ) {
-        PlantCardBody(
-            plant = plant,
-            heading = heading,
-            bottomText = if (plant.isWateringDue(now)) {
-                AnnotatedString(stringResource(R.string.next_watering_overdue))
-            } else {
-                nextWateringText(timeLeft, timeUnit)
-            }
-        )
+        PlantCardBody(plant = plant, heading = heading, bottomText = wateringText(plant, timeUnit))
+    }
+}
+
+/** Time left until the next watering of [plant] in [timeUnit]s, or that it is overdue. */
+@Composable
+internal fun wateringText(plant: Plant, timeUnit: IntervalUnit): AnnotatedString {
+    val now = remember(plant) { System.currentTimeMillis() }
+    return if (plant.isWateringDue(now)) {
+        AnnotatedString(stringResource(R.string.next_watering_overdue))
+    } else {
+        nextWateringText(plant.timeUntilNextWatering(now, timeUnit), timeUnit)
     }
 }
 
@@ -93,6 +102,6 @@ private const val DurationMarker = "\u0000"
 @Composable
 private fun PlantCardPreview() {
     FlowerWorldTheme {
-        PlantCard(plant = TestPlants.first(), onClick = {}, onWateredClick = {}, onDeadClick = {})
+        PlantCard(plant = TestPlants.first(), onClick = {}, onWateredClick = {}, onSickClick = {}, onDeadClick = {})
     }
 }

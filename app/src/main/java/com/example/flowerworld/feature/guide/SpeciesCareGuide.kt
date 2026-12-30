@@ -34,6 +34,7 @@ import com.example.flowerworld.domain.model.SpeciesWatering
 import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.acidityText
 import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.guide
@@ -234,10 +235,6 @@ private fun MonthsRow(months: List<MonthSpan>) {
 @Composable
 private fun namesOf(names: List<Int>): String =
     names.map { stringResource(it) }.joinToString().replaceFirstChar(Char::uppercase)
-
-/** The name as the start of a line: with a capital letter. */
-@Composable
-internal fun capitalized(name: Int): String = stringResource(name).replaceFirstChar(Char::uppercase)
 
 @Composable
 internal fun GuideSection(title: Int, content: @Composable () -> Unit) {

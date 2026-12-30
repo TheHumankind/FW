@@ -49,7 +49,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Packages: `domain/` (models, repository and storage interfaces, use cases; no Android types), `data/` (implementations: repositories, file storage, fake data), `di/` (manual `AppContainer`, ViewModel factories), `feature/<name>/`, `ui/components`, `navigation/`.
 - Navigation: Navigation Compose with string routes (`navigation/AppNavigation.kt`); every route has its own ViewModels.
 - ViewModels get dependencies from `AppContainer` through `containerViewModelFactory` (see `MainViewModel.Factory`); `FlowerWorldApp` owns the container.
-- Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at 09:00; `ReminderReceiver` shows one summary notification "to water today / overdue" (`WateringSummary`) and re-arms the next day; `BootReceiver`). `FlowerWorldApp` keeps alarms in sync with the database.
+- Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at 09:00; `ReminderReceiver` shows one summary notification "to water today / overdue / sick, need care" (`DailySummary`) and re-arms the next day; `BootReceiver`). `FlowerWorldApp` keeps alarms in sync with the database.
 - Online plant search (currently hidden): `feature/onlinesearch/` over `OnlineCatalogRepository`; `data/remote/TreflePlantCatalog` (Trefle API, CC-BY-4.0, free token `TREFLE_TOKEN` in `local.properties`/gradle properties -> `BuildConfig`, never committed). Picking a result opens add-plant with the title prefilled. Attribution "Data: Trefle.io (CC-BY-4.0)" must stay on the screen.
 - Settings and one-time flags live behind `SettingsRepository` (`PrefsSettingsRepository`, SharedPreferences for now; move to DataStore when real settings arrive).
 - Photos: picked with the system photo picker (no permission), compressed by `PhotoStorage` (`FilePhotoStorage`: JPEG, max 800 px, `files/photos/`); a plant keeps only the path.
@@ -58,6 +58,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Theme, colors, fonts and spacing live in `ui/theme`; strings live in `strings.xml`.
 - `ui/components` holds the generic `App*` building blocks, `ui/components/plant` the plant cards, `ui/labels` the `nameRes`/label mappers of domain enums (one place, one import: `ui.labels.nameRes`), `ui/AppLanguageContext.kt` the in-app language switch and `appLanguageCode()`.
 - Disease guide: `Disease.guide` (`ui/labels/DiseaseGuide.kt`) gives the texts of a disease page, null for diseases without one; the texts are in `strings_diseases.xml` of every language. The species page links to `DiseaseScreen`. Only the 12 most common diseases of houseplants are covered.
+- Hospital: `Plant.illness` (disease + since) marks a sick plant; it stays in `PlantRepository.plants`, `MainViewModel` splits the list into tabs. `feature/hospital/` has the tab and the diagnosis screen (search by disease name or symptom, `DiseaseSearch`). What can be diagnosed, in which order, and with which symptoms is `DiseaseSymptoms` (`domain/model/Symptom.kt`): a new `Disease` needs an entry there. The database stores `Disease.code`.
 - Unit tests (JVM, no Android) are in `app/src/test`: `./gradlew testDebugUnitTest`. Pure logic (watering summary, seasons, interval parsing, guide parsing and suggested watering) is covered; keep new pure logic testable the same way.
 - Dependency versions live in `libs.versions.toml`. Add libraries only when needed.
 
@@ -110,8 +111,9 @@ so any backend can be plugged in later by one new class; do not tie the code to 
 - [x] Watering reminders: `ReminderScheduler` (exact alarms), notification with a "Watered" action, reschedule on boot (`reminder/`); `Plant.lastWateredAt` (Room v2)
 - [x] Plant info screen opened by tapping a plant card
 - [x] Long-press menu on a plant card ("Watered", "Dead"); dead plants (`Plant.diedAt`, Room v3) go to the graveyard tab
-- [x] Footer tabs: graveyard, plants (center), app settings (placeholder)
+- [x] Footer tabs: graveyard, hospital, plants (center), plant guide, app settings
 - [x] Battery optimization / autostart hint dialog (`ReminderHintDialog`, `ReminderSettings`; shown once via `SettingsRepository`)
 - [x] Reminders verified on the Honor: fire on time with the screen off, "Watered" action reschedules, alarms restored after reboot without opening the app
+- [x] Hospital tab for sick plants (`Plant.illness`, Room v6), diagnosis by symptoms, daily care reminder in the summary
 - [ ] Backend choice and server integration (later)
 - [ ] Emulator system image (download was interrupted; optional, a phone is available)

@@ -339,4 +339,12 @@ val Disease.nameRes: Int
         Disease.RiceBlast -> R.string.disease_rice_blast
         Disease.FoodPathogens -> R.string.disease_food_pathogens
         Disease.Pollution -> R.string.disease_pollution
+        Disease.SpiderMites -> R.string.disease_spider_mites
+        Disease.Aphids -> R.string.disease_aphids
+        Disease.Mealybugs -> R.string.disease_mealybugs
+        Disease.ScaleInsects -> R.string.disease_scale_insects
+        Disease.Thrips -> R.string.disease_thrips
+        Disease.Whiteflies -> R.string.disease_whiteflies
+        Disease.FungusGnats -> R.string.disease_fungus_gnats
+        Disease.Unknown -> R.string.disease_unknown
     }

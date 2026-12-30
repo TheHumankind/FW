@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.MaterialTheme
@@ -101,7 +102,7 @@ fun MenuCardItem(
     DropdownMenuItem(
         text = { Text(text = text, color = color) },
         onClick = onClick,
-        modifier = modifier.width(MenuMinWidth)
+        modifier = modifier.widthIn(min = MenuMinWidth)
     )
 }
 

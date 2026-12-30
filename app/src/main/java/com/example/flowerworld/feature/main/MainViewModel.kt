@@ -20,7 +20,10 @@ import kotlinx.coroutines.launch
 data class MainUiState(
     // Selected footer tab; plants are shown by default
     val selectedTab: FooterTab = FooterTab.Plants,
+    // Healthy plants
     val plants: List<Plant> = emptyList(),
+    // The hospital: living plants with an illness
+    val sickPlants: List<Plant> = emptyList(),
     // The graveyard: plants marked as dead, the most recent first
     val deadPlants: List<Plant> = emptyList(),
     // One-time hint about battery optimization and autostart, shown once the user has plants
@@ -45,10 +48,12 @@ class MainViewModel(
         // combine() takes at most five typed flows, so the two card settings go in as a pair
         combine(settingsRepository.cardTimeUnit, settingsRepository.cardHeading) { unit, heading -> unit to heading }
     ) { tab, plants, deadPlants, hintShown, (cardTimeUnit, cardHeading) ->
+        // the plant that needs watering first (overdue ones included) goes to the top
+        val (sickPlants, healthyPlants) = plants.sortedBy { it.nextWateringAt }.partition { it.illness != null }
         MainUiState(
             selectedTab = tab,
-            // the plant that needs watering first (overdue ones included) goes to the top
-            plants = plants.sortedBy { it.nextWateringAt },
+            plants = healthyPlants,
+            sickPlants = sickPlants,
             deadPlants = deadPlants,
             showReminderHint = plants.isNotEmpty() && !hintShown,
             cardTimeUnit = cardTimeUnit,
@@ -60,6 +65,10 @@ class MainViewModel(
 
     fun onWaterPlant(plant: Plant) {
         viewModelScope.launch { plantRepository.markWatered(plant.id) }
+    }
+
+    fun onPlantRecovered(plant: Plant) {
+        viewModelScope.launch { plantRepository.markRecovered(plant.id) }
     }
 
     fun onPlantDied(plant: Plant) {

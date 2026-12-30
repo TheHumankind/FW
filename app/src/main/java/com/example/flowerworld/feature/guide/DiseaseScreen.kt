@@ -17,6 +17,7 @@ import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTopBar
+import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.guide
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens

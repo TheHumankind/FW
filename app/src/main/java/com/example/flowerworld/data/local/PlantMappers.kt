@@ -1,5 +1,7 @@
 package com.example.flowerworld.data.local
 
+import com.example.flowerworld.domain.model.Disease
+import com.example.flowerworld.domain.model.Illness
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
 
@@ -13,10 +15,15 @@ fun PlantWithPhotos.toDomain(): Plant = Plant(
     lastWateredAt = plant.lastWateredAt,
     diedAt = plant.diedAt,
     speciesId = plant.speciesId,
+    illness = plant.sickSince?.let { Illness(disease = diseaseOf(plant.diseaseCode), since = it) },
     photos = photos
         .filterNot { it.isDeleted }
         .map { PlantPhoto(id = it.id, path = it.path, takenAt = it.takenAt) },
 )
+
+/** A code this version of the app does not know (e.g. from newer data) still means the plant is sick. */
+private fun diseaseOf(code: String?): Disease =
+    Disease.entries.firstOrNull { it.code == code } ?: Disease.Unknown
 
 /** A new plant as a row; [nowMillis] becomes both its creation and modification time. */
 fun Plant.toEntity(nowMillis: Long): PlantEntity = PlantEntity(
@@ -28,6 +35,8 @@ fun Plant.toEntity(nowMillis: Long): PlantEntity = PlantEntity(
     lastWateredAt = lastWateredAt,
     diedAt = diedAt,
     speciesId = speciesId,
+    diseaseCode = illness?.disease?.code,
+    sickSince = illness?.since,
     createdAt = nowMillis,
     updatedAt = nowMillis,
 )

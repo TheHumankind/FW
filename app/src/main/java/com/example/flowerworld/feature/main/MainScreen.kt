@@ -18,6 +18,7 @@ import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.feature.graveyard.GraveyardViewer
 import com.example.flowerworld.feature.guide.GuideViewer
 import com.example.flowerworld.feature.main.ReminderHintDialog
+import com.example.flowerworld.feature.hospital.HospitalViewer
 import com.example.flowerworld.feature.plants.PlantViewer
 import com.example.flowerworld.feature.settings.SettingsViewer
 import com.example.flowerworld.reminder.ReminderSettings
@@ -31,6 +32,7 @@ fun MainScreen(
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    onDiagnosePlant: (Plant) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: MainViewModel = viewModel(factory = MainViewModel.Factory)
 ) {
@@ -53,7 +55,9 @@ fun MainScreen(
         onAddPlantClick = onAddPlantClick,
         onPlantClick = onPlantClick,
         onSpeciesClick = onSpeciesClick,
+        onDiagnosePlant = onDiagnosePlant,
         onWaterPlant = viewModel::onWaterPlant,
+        onPlantRecovered = viewModel::onPlantRecovered,
         onPlantDied = viewModel::onPlantDied,
         onRevivePlant = viewModel::onRevivePlant,
         modifier = modifier
@@ -68,7 +72,9 @@ private fun MainContent(
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    onDiagnosePlant: (Plant) -> Unit,
     onWaterPlant: (Plant) -> Unit,
+    onPlantRecovered: (Plant) -> Unit,
     onPlantDied: (Plant) -> Unit,
     onRevivePlant: (Plant) -> Unit,
     modifier: Modifier = Modifier
@@ -80,6 +86,18 @@ private fun MainContent(
                 onAddPlantClick = onAddPlantClick,
                 onPlantClick = onPlantClick,
                 onWaterPlant = onWaterPlant,
+                onPlantSick = onDiagnosePlant,
+                onPlantDied = onPlantDied,
+                timeUnit = state.cardTimeUnit,
+                heading = state.cardHeading,
+                modifier = Modifier.weight(1f)
+            )
+            FooterTab.Hospital -> HospitalViewer(
+                sickPlants = state.sickPlants,
+                onPlantClick = onPlantClick,
+                onWaterPlant = onWaterPlant,
+                onPlantRecovered = onPlantRecovered,
+                onChangeDisease = onDiagnosePlant,
                 onPlantDied = onPlantDied,
                 timeUnit = state.cardTimeUnit,
                 heading = state.cardHeading,
@@ -118,7 +136,9 @@ private fun MainContentPreview() {
             onAddPlantClick = {},
             onPlantClick = {},
             onSpeciesClick = {},
+            onDiagnosePlant = {},
             onWaterPlant = {},
+            onPlantRecovered = {},
             onPlantDied = {},
             onRevivePlant = {}
         )

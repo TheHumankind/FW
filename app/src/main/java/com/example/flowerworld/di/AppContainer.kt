@@ -32,7 +32,8 @@ class AppContainer(context: Context) {
                 FlowerWorldDatabase.Migration1To2,
                 FlowerWorldDatabase.Migration2To3,
                 FlowerWorldDatabase.Migration3To4,
-                FlowerWorldDatabase.Migration4To5
+                FlowerWorldDatabase.Migration4To5,
+                FlowerWorldDatabase.Migration5To6
             )
             .build()
     }

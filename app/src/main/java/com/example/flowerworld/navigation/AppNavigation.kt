@@ -13,6 +13,8 @@ import com.example.flowerworld.feature.addplant.AddPlantViewModel
 import com.example.flowerworld.feature.guide.DiseaseScreen
 import com.example.flowerworld.feature.guide.SpeciesDetailScreen
 import com.example.flowerworld.feature.guide.SpeciesDetailViewModel
+import com.example.flowerworld.feature.hospital.DiagnosisScreen
+import com.example.flowerworld.feature.hospital.DiagnosisViewModel
 import com.example.flowerworld.feature.login.LoginScreen
 import com.example.flowerworld.feature.main.MainScreen
 import com.example.flowerworld.feature.plantinfo.PlantInfoScreen
@@ -30,8 +32,12 @@ private object Routes {
     const val DiseaseArg = "disease"
     const val DiseasePage = "disease/{$DiseaseArg}"
     const val PlantInfo = "plant_info/{${PlantInfoViewModel.PlantIdArg}}"
+    const val Diagnosis = "diagnosis/{${DiagnosisViewModel.PlantIdArg}}"
 
     fun plantInfo(plantId: String) = "plant_info/$plantId"
+
+    /** The choice of a disease for a plant that got sick. */
+    fun diagnosis(plantId: String) = "diagnosis/$plantId"
 
     /** The page of a guide entry; [canAdd] shows the "Add to my plants" button. */
     fun species(id: String, canAdd: Boolean) = "species/$id?canAdd=$canAdd"
@@ -69,7 +75,8 @@ fun AppNavigation() {
             MainScreen(
                 onAddPlantClick = { navController.navigate(Routes.addPlant()) },
                 onSpeciesClick = { species -> navController.navigate(Routes.species(species.id, canAdd = true)) },
-                onPlantClick = { plant -> navController.navigate(Routes.plantInfo(plant.id)) }
+                onPlantClick = { plant -> navController.navigate(Routes.plantInfo(plant.id)) },
+                onDiagnosePlant = { plant -> navController.navigate(Routes.diagnosis(plant.id)) }
             )
         }
         composable(
@@ -78,8 +85,15 @@ fun AppNavigation() {
         ) {
             PlantInfoScreen(
                 onBackClick = { navController.popBackStack() },
-                onSpeciesClick = { id -> navController.navigate(Routes.species(id, canAdd = false)) }
+                onSpeciesClick = { id -> navController.navigate(Routes.species(id, canAdd = false)) },
+                onDiseaseClick = { navController.navigate(Routes.disease(it)) }
             )
+        }
+        composable(
+            route = Routes.Diagnosis,
+            arguments = listOf(navArgument(DiagnosisViewModel.PlantIdArg) { type = NavType.StringType })
+        ) {
+            DiagnosisScreen(onClose = { navController.popBackStack() })
         }
         composable(
             route = Routes.Species,

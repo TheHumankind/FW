@@ -37,6 +37,7 @@ fun PlantViewer(
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onWaterPlant: (Plant) -> Unit,
+    onPlantSick: (Plant) -> Unit,
     onPlantDied: (Plant) -> Unit,
     timeUnit: IntervalUnit,
     heading: PlantHeading,
@@ -46,7 +47,7 @@ fun PlantViewer(
         if (plants.isEmpty()) {
             AppCenteredMessage(text = stringResource(R.string.plant_viewer_placeholder))
         } else {
-            PlantList(plants, timeUnit, heading, onPlantClick, onWaterPlant, onPlantDied)
+            PlantList(plants, timeUnit, heading, onPlantClick, onWaterPlant, onPlantSick, onPlantDied)
         }
         AppIconButton(
             icon = Icons.Filled.AddCircle,
@@ -67,6 +68,7 @@ private fun BoxScope.PlantList(
     heading: PlantHeading,
     onPlantClick: (Plant) -> Unit,
     onWaterPlant: (Plant) -> Unit,
+    onPlantSick: (Plant) -> Unit,
     onPlantDied: (Plant) -> Unit
 ) {
     LazyColumn(
@@ -85,6 +87,7 @@ private fun BoxScope.PlantList(
                 plant = plant,
                 onClick = { onPlantClick(plant) },
                 onWateredClick = { onWaterPlant(plant) },
+                onSickClick = { onPlantSick(plant) },
                 onDeadClick = { onPlantDied(plant) },
                 timeUnit = timeUnit,
                 heading = heading
@@ -97,7 +100,13 @@ private fun BoxScope.PlantList(
 @Composable
 private fun PlantViewerPreview() {
     FlowerWorldTheme {
-        PlantViewer(plants = TestPlants, onAddPlantClick = {}, onPlantClick = {}, onWaterPlant = {}, onPlantDied = {},
+        PlantViewer(
+            plants = TestPlants,
+            onAddPlantClick = {},
+            onPlantClick = {},
+            onWaterPlant = {},
+            onPlantSick = {},
+            onPlantDied = {},
             timeUnit = IntervalUnit.Days,
             heading = PlantHeading.Title
         )

@@ -49,6 +49,23 @@ interface PlantDao {
     @Query("UPDATE plants SET speciesId = :speciesId, updatedAt = :updatedAt WHERE id = :id AND isDeleted = 0")
     suspend fun setSpecies(id: String, speciesId: String?, updatedAt: Long)
 
+    /**
+     * Marks the plant as sick at [markedAt] (epoch millis); if it already is, only the disease changes.
+     * Also bumps the sync modification time.
+     */
+    @Query(
+        "UPDATE plants SET diseaseCode = :diseaseCode, sickSince = COALESCE(sickSince, :markedAt), " +
+            "updatedAt = :markedAt WHERE id = :id AND isDeleted = 0"
+    )
+    suspend fun markSick(id: String, diseaseCode: String, markedAt: Long)
+
+    /** Marks the plant as healthy again; also bumps the sync modification time. */
+    @Query(
+        "UPDATE plants SET diseaseCode = NULL, sickSince = NULL, updatedAt = :recoveredAt " +
+            "WHERE id = :id AND isDeleted = 0"
+    )
+    suspend fun markRecovered(id: String, recoveredAt: Long)
+
     /** Records a watering at [wateredAt] (epoch millis); also bumps the sync modification time. */
     @Query("UPDATE plants SET lastWateredAt = :wateredAt, updatedAt = :wateredAt WHERE id = :id AND isDeleted = 0")
     suspend fun markWatered(id: String, wateredAt: Long)

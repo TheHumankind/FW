@@ -282,6 +282,18 @@ enum class Disease(override val code: String) : CodedTrait {
     RiceBlast("blast"),
     FoodPathogens("pathogens"),
     Pollution("pollution"),
+
+    // pests: not in the plant guide data, only a plant in the hospital can have them
+    SpiderMites("spidermites"),
+    Aphids("aphids"),
+    Mealybugs("mealybugs"),
+    ScaleInsects("scale"),
+    Thrips("thrips"),
+    Whiteflies("whiteflies"),
+    FungusGnats("fungusgnats"),
+
+    /** The user sees that the plant is sick but does not know why. */
+    Unknown("unknown"),
 }
 
 /** Rough kinds of plants the catalog can be narrowed by. */

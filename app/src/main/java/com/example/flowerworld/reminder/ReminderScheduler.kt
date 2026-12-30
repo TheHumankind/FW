@@ -14,7 +14,7 @@ import java.time.Clock
 import java.time.ZonedDateTime
 
 /**
- * Keeps one repeating daily alarm that shows the watering summary (see [WateringSummary]).
+ * Keeps one repeating daily alarm that shows the summary of plants to water and to care for (see [DailySummary]).
  *
  * The alarm is exact (`setExactAndAllowWhileIdle`) when the system allows it, because Honor/Huawei
  * firmwares delay inexact background work; otherwise it falls back to the inexact variant.
@@ -29,10 +29,10 @@ class ReminderScheduler(
 
     fun nowMillis(): Long = clock.millis()
 
-    /** Makes sure the daily alarm is set and hides the summary once nothing needs watering any more. */
+    /** Makes sure the daily alarm is set and hides the summary once no plant needs watering or care any more. */
     suspend fun sync(plants: List<Plant>) {
         scheduleNextDaily()
-        if (WateringSummary.of(plants, nowMillis()).isEmpty) {
+        if (DailySummary.of(plants, nowMillis()).isEmpty) {
             NotificationManagerCompat.from(context).cancel(ReminderReceiver.SummaryNotificationId)
         }
     }

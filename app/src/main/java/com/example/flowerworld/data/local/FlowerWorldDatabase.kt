@@ -8,7 +8,7 @@ import androidx.sqlite.execSQL
 
 @Database(
     entities = [PlantEntity::class, PlantPhotoEntity::class],
-    version = 5,
+    version = 6,
     exportSchema = true,
 )
 abstract class FlowerWorldDatabase : RoomDatabase() {
@@ -16,6 +16,14 @@ abstract class FlowerWorldDatabase : RoomDatabase() {
 
     companion object {
         const val Name = "flowerworld.db"
+
+        /** Adds the illness of a plant; nulls mean healthy. */
+        val Migration5To6 = object : Migration(5, 6) {
+            override fun migrate(connection: SQLiteConnection) {
+                connection.execSQL("ALTER TABLE plants ADD COLUMN diseaseCode TEXT")
+                connection.execSQL("ALTER TABLE plants ADD COLUMN sickSince INTEGER")
+            }
+        }
 
         /** Links a plant to a plant guide entry (null = not linked). */
         val Migration4To5 = object : Migration(4, 5) {

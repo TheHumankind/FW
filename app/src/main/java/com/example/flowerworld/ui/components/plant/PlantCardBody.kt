@@ -24,13 +24,14 @@ import com.example.flowerworld.ui.components.PhotoBox
 
 /**
  * Inside of a [MenuCard] row: the latest photo on the left; on the right the plant's [heading] pinned
- * to the top and [bottomText] pinned to the bottom (nothing if it is null).
+ * to the top, [middleText] under it and [bottomText] pinned to the bottom (nothing where a text is null).
  */
 @Composable
 fun RowScope.PlantCardBody(
     plant: Plant,
     heading: PlantHeading,
-    bottomText: AnnotatedString?
+    bottomText: AnnotatedString?,
+    middleText: String? = null
 ) {
     PhotoBox(
         photoUri = plant.latestPhoto,
@@ -56,6 +57,15 @@ fun RowScope.PlantCardBody(
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
+        if (middleText != null) {
+            Text(
+                text = middleText,
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
         if (bottomText != null) {
             Text(
                 text = bottomText,

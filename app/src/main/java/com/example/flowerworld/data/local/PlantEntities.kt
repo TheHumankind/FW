@@ -25,6 +25,9 @@ data class PlantEntity(
     val diedAt: Long? = null,
     // id of the plant guide entry this plant is an example of; null when it is not linked to one
     val speciesId: String? = null,
+    // `Disease.code` and epoch millis; both are set while the plant is sick, otherwise null
+    val diseaseCode: String? = null,
+    val sickSince: Long? = null,
     val createdAt: Long,
     val updatedAt: Long,
     val isDeleted: Boolean = false,

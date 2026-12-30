@@ -33,7 +33,7 @@ internal fun BroadcastReceiver.launchAsync(context: Context, block: suspend (App
     }
 }
 
-/** Fires once a day: shows how many plants are to be watered today and how many are overdue. */
+/** Fires once a day: shows how many plants are to be watered today, how many are overdue and how many are sick. */
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         // alarms of the old per-plant reminders carry another action and are ignored
@@ -42,7 +42,7 @@ class ReminderReceiver : BroadcastReceiver() {
             // the next day's summary is planned first, so a failure below cannot break the chain
             container.reminderScheduler.scheduleNextDaily()
             val plants = container.plantRepository.plants.first()
-            val summary = WateringSummary.of(plants, container.reminderScheduler.nowMillis())
+            val summary = DailySummary.of(plants, container.reminderScheduler.nowMillis())
             if (summary.isEmpty) {
                 NotificationManagerCompat.from(context).cancel(SummaryNotificationId)
             } else {
@@ -51,7 +51,7 @@ class ReminderReceiver : BroadcastReceiver() {
         }
     }
 
-    private fun showNotification(context: Context, summary: WateringSummary) {
+    private fun showNotification(context: Context, summary: DailySummary) {
         // false when the user denied the notification permission (Android 13+) or turned the app's notifications off
         if (!NotificationManagerCompat.from(context).areNotificationsEnabled()) return
         createChannel(context)
@@ -67,10 +67,12 @@ class ReminderReceiver : BroadcastReceiver() {
         val lines = buildList {
             if (summary.dueToday > 0) add(localized.getString(R.string.reminder_due_today, summary.dueToday))
             if (summary.overdue > 0) add(localized.getString(R.string.reminder_overdue, summary.overdue))
+            if (summary.sick > 0) add(localized.getString(R.string.reminder_sick, summary.sick))
         }
+        val title = if (summary.needsWatering) R.string.reminder_title else R.string.care_reminder_title
         val notification: Notification = NotificationCompat.Builder(context, ChannelId)
             .setSmallIcon(R.drawable.ic_notification)
-            .setContentTitle(localized.getString(R.string.reminder_title))
+            .setContentTitle(localized.getString(title))
             .setContentText(lines.joinToString(", "))
             .setStyle(NotificationCompat.BigTextStyle().bigText(lines.joinToString("\n")))
             .setContentIntent(open)

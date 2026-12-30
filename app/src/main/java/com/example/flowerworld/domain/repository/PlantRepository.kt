@@ -1,12 +1,13 @@
 package com.example.flowerworld.domain.repository
 
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
 import kotlinx.coroutines.flow.Flow
 
 /** Single source of truth for the user's plants. The UI only observes [plants] and calls [add]. */
 interface PlantRepository {
-    /** Living plants. */
+    /** Living plants, healthy and sick ([Plant.illness]). */
     val plants: Flow<List<Plant>>
 
     /** The graveyard: plants the user marked as dead, the most recent first. */
@@ -32,9 +33,15 @@ interface PlantRepository {
     /** Records that the plant with [plantId] was watered just now. */
     suspend fun markWatered(plantId: String)
 
+    /** Sends the plant to the hospital with [disease]; for an already sick plant only changes the disease. */
+    suspend fun markSick(plantId: String, disease: Disease)
+
+    /** Discharges the plant with [plantId] from the hospital: it is healthy again. */
+    suspend fun markRecovered(plantId: String)
+
     /** Moves the plant with [plantId] from [plants] to [deadPlants]. */
     suspend fun markDead(plantId: String)
 
-    /** Moves the plant with [plantId] back from [deadPlants] to [plants], as it was. */
+    /** Moves the plant with [plantId] back from [deadPlants] to [plants], as it was (a sick one is still sick). */
     suspend fun revive(plantId: String)
 }
