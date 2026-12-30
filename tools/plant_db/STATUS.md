@@ -55,6 +55,9 @@ The app reads `app/src/main/assets/plant_db.json`; a gap is shown there as "No d
 
 The table above was made before the overrides; `geogenanthus` and `welwitschia` got sizes and diseases from single pages.
 
+## Disease lists
+Counted by words in the sources, so words with a second meaning gave false diseases. Corrected on 2026-12-30 for 225 plants: generic "mold" (gray, sooty, white, leaf mold), "yellows" (shades of yellow), "mosaic" (pattern), "brown patches" (sunburn), 'Red Fire' (a lettuce), curling leaves, scab-like corking of cacti. The rules are in `research/disauto.py`; `mould` is left only for sprouts, microgreens and moss. Early and late blight of celery and lovage are leaf spots, not potato blight.
+
 ## Next steps
 1. Close the gaps above.
 2. Check: geogenanthus toxicity (guides disagree), string-of-rubies (one source), per-plant disease lists, single-source claims in the descriptions. The pages behind "dangerous for cats" of lilies and daylilies (FDA, ASPCApro) are known from search summaries only and still have to be opened.

@@ -62,7 +62,7 @@ soil sandyloam
 water 7-14 7 14 14-21 week25
 light sun_part 4-8
 pot bed c38-95
-dis leafspot rootrot stemrot smut
+dis leafspot rootrot stemrot
 fert palm 3-4/y 3-9
 prune 1-12 dead,spent
 repot plant 0 4-7

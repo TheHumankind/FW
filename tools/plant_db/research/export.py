@@ -193,7 +193,7 @@ def group(n):
         if c['ease']=='medium': ck['ease']=('d','group',gst['ease'][2])
         o={'group':n}
         # diseases
-        rk,dd,dn,_=disauto.propose(n,c,sp) if sp else ([],{},{},set()); a=[k for k in rk if len(dd[k])>=2][:5]; hand=c['dis'].split()
+        rk,dd,dn,_=disauto.propose(n,c,sp,i) if sp else ([],{},{},set()); a=[k for k in rk if len(dd[k])>=2][:5]; hand=c['dis'].split()
         if len(a)>=2 and hand[0]!='noserious': o['dis']=a; ck['dis']=('2+','species',len(dd[a[0]]))
         # light
         l=light(i,n,c); g=c['light'].split()[0]

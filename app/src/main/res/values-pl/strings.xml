@@ -301,7 +301,7 @@
     <string name="disease_anthracnose">antraknoza</string>
     <string name="disease_crown_rot">zgnilizna szyjki korzeniowej</string>
     <string name="disease_yellows">żółtaczka (fitoplazma)</string>
-    <string name="disease_phytophthora">fytoftoroza</string>
+    <string name="disease_phytophthora">zgnilizna fytoftorowa</string>
     <string name="disease_smut">głownia</string>
     <string name="disease_pink_rot">różowa zgnilizna</string>
     <string name="disease_leaf_scorch">oparzenie liści (nie choroba)</string>
@@ -320,7 +320,7 @@
     <string name="disease_dutch_elm">holenderska choroba wiązów</string>
     <string name="disease_fire_blight">zaraza ogniowa</string>
     <string name="disease_brown_rot">brunatna zgnilizna (monilioza)</string>
-    <string name="disease_tar_spot">smołowata plamistość klonu</string>
+    <string name="disease_tar_spot">smołowata plamistość</string>
     <string name="disease_oak_wilt">więdnięcie dębu</string>
     <string name="disease_box_blight">zaraza bukszpanu</string>
     <string name="disease_petal_blight">zaraza płatków</string>
@@ -336,7 +336,7 @@
     <string name="disease_red_thread">czerwona nitkowatość</string>
     <string name="disease_snow_mold">pleśń śniegowa</string>
     <string name="disease_blossom_end_rot">sucha zgnilizna wierzchołkowa owoców</string>
-    <string name="disease_blackleg">czarna nóżka</string>
+    <string name="disease_blackleg">sucha zgnilizna kapustnych</string>
     <string name="disease_early_blight">alternarioza</string>
     <string name="disease_late_blight">zaraza ziemniaka</string>
     <string name="disease_common_scab">parch zwykły</string>

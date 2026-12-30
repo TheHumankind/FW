@@ -303,7 +303,7 @@
     <string name="disease_anthracnose">anthracnose</string>
     <string name="disease_crown_rot">crown rot</string>
     <string name="disease_yellows">yellows (phytoplasma)</string>
-    <string name="disease_phytophthora">phytophthora</string>
+    <string name="disease_phytophthora">phytophthora rot</string>
     <string name="disease_smut">smut</string>
     <string name="disease_pink_rot">pink rot</string>
     <string name="disease_leaf_scorch">leaf scorch (not a disease)</string>
@@ -338,7 +338,7 @@
     <string name="disease_red_thread">red thread</string>
     <string name="disease_snow_mold">snow mold</string>
     <string name="disease_blossom_end_rot">blossom end rot</string>
-    <string name="disease_blackleg">blackleg</string>
+    <string name="disease_blackleg">black leg of cabbage (phoma)</string>
     <string name="disease_early_blight">early blight</string>
     <string name="disease_late_blight">late blight</string>
     <string name="disease_common_scab">common scab</string>

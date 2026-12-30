@@ -301,7 +301,7 @@
     <string name="disease_anthracnose">антракноз</string>
     <string name="disease_crown_rot">гніль каранёвай шыйкі</string>
     <string name="disease_yellows">жаўтуха (фітаплазма)</string>
-    <string name="disease_phytophthora">фітафтароз</string>
+    <string name="disease_phytophthora">фітафтарозная гніль</string>
     <string name="disease_smut">галаўня</string>
     <string name="disease_pink_rot">ружовая гніль</string>
     <string name="disease_leaf_scorch">апёк лісця (не хвароба)</string>
@@ -320,7 +320,7 @@
     <string name="disease_dutch_elm">галандская хвароба вязаў</string>
     <string name="disease_fire_blight">бактэрыяльны апёк</string>
     <string name="disease_brown_rot">маніліёз (бурая гніль)</string>
-    <string name="disease_tar_spot">чорная плямістасць клёна</string>
+    <string name="disease_tar_spot">смалістая плямістасць</string>
     <string name="disease_oak_wilt">вяненне дуба</string>
     <string name="disease_box_blight">апёк самшыту</string>
     <string name="disease_petal_blight">гніль пялёсткаў</string>
@@ -336,9 +336,9 @@
     <string name="disease_red_thread">чырвоная ніткаватасць</string>
     <string name="disease_snow_mold">снежная цвіль</string>
     <string name="disease_blossom_end_rot">вяршынная гніль пладоў</string>
-    <string name="disease_blackleg">чорная ножка</string>
+    <string name="disease_blackleg">фамоз капусты</string>
     <string name="disease_early_blight">альтэрнарыёз</string>
-    <string name="disease_late_blight">фітафтора</string>
+    <string name="disease_late_blight">фітафтароз</string>
     <string name="disease_common_scab">звычайная парша</string>
     <string name="disease_mummy_berry">муміфікацыя ягад</string>
     <string name="disease_black_knot">чорны рак слівы</string>

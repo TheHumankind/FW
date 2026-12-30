@@ -1,7 +1,28 @@
 """disauto.py [group regex]: proposes the disease list of every group from the number of independent sites naming it"""
 import sys,re,collections; sys.path.insert(0,'code'); import verify as v
 PSEUDO={'mildewany','blightany','noserious','scorch','edema'}
-def propose(n,c,P=None):
+# Codes whose words are mostly something else: 'mould' = gray/sooty/white mold or leaf mold (compost), 'brownpatch' = brown patches
+# from sunburn, 'redblotch' = the lettuce 'Red Fire', 'curl' = curling leaves as a symptom, 'yellows' = shades of yellow or
+# a leaf that yellows. They count only where the care file, read by hand, or ALLOW (contexts read by eye) names the disease.
+AMBIGUOUS={'mould','brownpatch','redblotch','curl','yellows'}
+ALLOW={'curl':'cherry-blossom fruit-trees'.split(),
+       'yellows':'areca-palm palms windmill-palm coconut dates ash elm asters black-eyed-susan echinacea gaillardia cosmos marigolds '
+                 'zinnia strawflower calendula canna carrots dill-microgreens'.split()}
+# plant, code: corking, petal marks, 'mosaic' as a pattern or a cultivar name, twigs killed by frost
+FALSE={('cacti','scab'),('poppy','blackspot'),('sempervivum','virus'),('calathea-musaica','virus'),('ctenanthe','virus'),
+       ('nerve-plant','virus'),('beautyberry','canker')}
+APIACEAE=('celery','celeriac','lovage')      # their early and late blight are leaf spots (Cercospora, Septoria), not potato blight
+def clean(plant,c,dd,dn):
+    hand=c['dis'].split()
+    if plant in('cabbage','kohlrabi') and 'yellows' in dd: dd['fusarium']|=dd.pop('yellows'); dn['fusarium']+=dn['yellows']      # cabbage yellows is a fusarium wilt
+    for k in list(dd):
+        if k in AMBIGUOUS and k not in hand and plant not in ALLOW.get(k,()) or (plant,k) in FALSE: dd.pop(k)
+    if plant in APIACEAE:
+        for k in('earlyblight','lateblight'):
+            if k in dd: dd['leafspot']|=dd.pop(k); dn['leafspot']+=dn[k]
+    if 'lateblight' in dd: dd.pop('phytoph',None)      # Phytophthora infestans is late blight itself
+    if 'commonscab' in dd: dd['commonscab']|=dd.pop('scab',set())
+def propose(n,c,P=None,plant=None):
     P=P if P is not None else v.pages(n,c); dd=collections.defaultdict(set); dn=collections.Counter(); sites=set()
     for p in P:
         D=v.F[p]['D']
@@ -9,6 +30,7 @@ def propose(n,c,P=None):
         if D: sites.add(p[0])
         for k,x in D.items(): dd[k].add(p[0]); dn[k]+=min(x,3)
     if len(dd.get('leafspot',()))>=1 and 'blackspot' in dd and n not in('rose','elm','papaya','citrus','mango','persimmon','hellebore'): dd.pop('blackspot')
+    clean(plant,c,dd,dn)
     rk=sorted((k for k in dd if k not in PSEUDO),key=lambda k:(-len(dd[k]),-dn[k])); return rk,dd,dn,sites
 if __name__=='__main__':
     C=v.care(); r=re.compile(sys.argv[1]) if len(sys.argv)>1 else re.compile('.')

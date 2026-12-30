@@ -1,5 +1,6 @@
 package com.example.flowerworld.data.catalog
 
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Pet
 import com.example.flowerworld.domain.model.Season
@@ -47,6 +48,19 @@ class SpeciesJsonTest {
     fun aPlantWithoutToxicityDataIsNotCalledSafe() {
         assertNull(byId.getValue("lichen").toxicity.animals)
         assertEquals(ToxicityLevel.NotListed, byId.getValue("string-of-rubies").toxicity.animals)
+    }
+
+    /** Words with a second meaning in the sources once gave these plants diseases they do not have. */
+    @Test
+    fun lookalikeWordsAreNotDiseases() {
+        fun plantsWith(disease: Disease) = species.filter { disease in it.diseases }.map { it.id }.toSet()
+
+        assertTrue(species.none { it.isHouseplant && Disease.Mold in it.diseases })
+        assertEquals(setOf("amaryllis"), plantsWith(Disease.RedBlotch))
+        assertEquals(setOf("lawn-turf"), plantsWith(Disease.BrownPatch))
+        assertTrue(plantsWith(Disease.Yellows).none { it in setOf("croton", "coleus", "ixora") })
+        assertTrue(Disease.Virus !in byId.getValue("nerve-plant").diseases)
+        assertTrue(plantsWith(Disease.LateBlight).none { it in setOf("celery", "lovage") })
     }
 
     private fun asset(name: String): String = File("src/main/assets/$name").readText()
