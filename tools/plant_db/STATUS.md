@@ -1,0 +1,62 @@
+# Status of the plant database (2026-12-30): in the app, 32 plants still have gaps
+
+The app reads `app/src/main/assets/plant_db.json`; a gap is shown there as "No data".
+
+## Done
+- `../backup/plant_catalog_v1/`: backup of the old catalogue with checksums.
+- `groups.txt`: 980 plants in 273 care groups. `care/*.txt`: care values of every group.
+- `descriptions/*.txt`: 980 descriptions (`id | en | ru`).
+- `plant_facts.json`: size, flowering, pH, toxicity, diseases, links and the verification status (`ck`) of every field.
+- `overrides.txt`: values of single plants; they win over the group. `build_plant_db.py` applies them.
+- `manual_evidence.txt`: pages read by eye. `research/`: scripts; `research/data/` (ignored by git): intermediate data.
+
+## Verification status, number of plants
+`2+` = two or more sites, `1` = one site (overrides are counted here), `d` = derived by a rule, `n` = follows from the way of growing, not checked, `0` = no source.
+
+| field | 2+ | 1 | d | n | 0 |
+|---|---|---|---|---|---|
+| water | 894 | 52 | 26 | 8 | 0 |
+| winter | 224 | 114 | 133 | 509 | 0 |
+| rule | 976 | 4 | 0 | 0 | 0 |
+| fert | 974 | 3 | 3 | 0 | 0 |
+| ftype | 972 | 5 | 3 | 0 | 0 |
+| repot | 551 | 6 | 0 | 423 | 0 |
+| rmon | 965 | 10 | 0 | 0 | 0 |
+| pmon | 773 | 29 | 32 | 0 | 0 |
+| pkind | 972 | 0 | 0 | 0 | 8 |
+| soil | 936 | 0 | 0 | 44 | 0 |
+| pot | 729 | 111 | 18 | 122 | 0 |
+| dis | 977 | 1 | 0 | 0 | 2 |
+| ease | 749 | 0 | 231 | 0 | 0 |
+| light | 980 | 0 | 0 | 0 | 0 |
+| temp | 961 | 18 | 1 | 0 | 0 |
+| tmin | 912 | 65 | 1 | 0 | 2 |
+| h | 762 | 215 | 0 | 0 | 3 |
+| w | 735 | 242 | 0 | 0 | 3 |
+| hin | 68 | 53 | 0 | 0 | 0 |
+| bloom | 524 | 269 | 0 | 176 | 11 |
+| ph | 707 | 264 | 0 | 0 | 9 |
+| tox_adults | 742 | 234 | 0 | 0 | 4 |
+| tox_children | 667 | 309 | 0 | 0 | 4 |
+| tox_animals | 739 | 237 | 0 | 0 | 4 |
+| hours | 730 | 6 | 1 | 0 | 1 |
+
+## Gaps: no source yet, do not invent a value
+- `bloom` (11): hoya-callistophylla, hoya-cumingiana, hoya-mathilde, hoya-obovata, bonsai, succulent-aloe-v-black, desert-trees, oil-palm, cashew, nutmeg, rubber-tree-hevea
+- `pkind` (8): cymbidium, dendrobium-orchid, vanda-orchid, sempervivum, duckweed, water-hyacinth, water-lettuce, jerusalem-artichoke
+- `ph` (9): dendrobium-orchid, vanda-orchid, geogenanthus, welwitschia, air-plants, tillandsia-xerographica, spanish-moss, lichen, resurrection-fern
+- `w` (3): corpse-flower, mosses, lichen
+- `hours` (1): norfolk-island-pine
+- `tmin` (2): mosses, lichen
+- `h` (3): mosses, lichen, marimo-moss-ball
+- `tox_adults` (4): mosses, lichen, java-moss, sprouts-microgreens
+- `tox_children` (4): mosses, lichen, java-moss, sprouts-microgreens
+- `tox_animals` (4): mosses, lichen, java-moss, sprouts-microgreens
+
+The table above was made before the overrides; `geogenanthus` and `welwitschia` got sizes and diseases from single pages.
+
+## Next steps
+1. Close the gaps above.
+2. Check: geogenanthus toxicity (guides disagree), string-of-rubies (one source), per-plant disease lists, single-source claims in the descriptions. The pages behind "dangerous for cats" of lilies and daylilies (FDA, ASPCApro) are known from search summaries only and still have to be opened.
+3. Labels were translated by hand and not reviewed by native speakers.
+4. Descriptions in uk, pl and be.

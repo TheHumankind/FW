@@ -1,38 +1,140 @@
 package com.example.flowerworld.domain.model
 
+import java.time.Month
+import kotlin.math.roundToInt
+
 /**
- * A kind of plant from the bundled catalog, with its care data (not a plant the user owns).
+ * A kind of plant from the bundled guide, with its care data (not a plant the user owns).
  *
- * Descriptions and care texts are in English; [names] holds the localized names by language code
- * (`ru`, `uk`, `pl`, `be`), possibly missing; [aliases] are other names people search by (not shown).
+ * [names] holds the localized names by language code (`ru`, `uk`, `pl`, `be`), possibly missing; [aliases] are
+ * other names people search by (not shown); [descriptions] are by language code and always have `en`.
+ * A null value means that no source gives it: the screens say "No data" and never guess.
  *
- * @property wateringDays days between waterings per season; a season without an entry means "no data / dormant".
+ * @property sunHours hours of direct sun a day.
+ * @property diseases the most common first.
  */
 data class PlantSpecies(
     val id: String,
     val name: String,
-    val names: Map<String, String>,
+    val latinNames: List<String> = emptyList(),
+    val names: Map<String, String> = emptyMap(),
     val aliases: List<String> = emptyList(),
-    val description: String,
-    val examples: String,
-    val careTips: String,
-    val origin: String,
-    val wateringDays: Map<Season, Int>,
-    val light: LightLevel,
-    val humidity: HumidityLevel,
-    val temperatureC: IntRange,
-    val toxicity: ToxicityLevel,
-    val growthRate: SpeciesGrowthRate,
+    val descriptions: Map<String, String> = emptyMap(),
     val group: SpeciesGroup,
     val isHouseplant: Boolean,
+    val soil: SpeciesSoil,
+    val watering: SpeciesWatering,
+    val light: LightLevel,
+    val sunHours: NumberSpan?,
+    val pot: SpeciesPot,
+    val diseases: List<Disease>,
+    val fertilizer: SpeciesFertilizer,
+    val pruning: SpeciesPruning?,
+    val repotting: SpeciesRepotting,
+    val flowering: SpeciesFlowering?,
+    val temperature: SpeciesTemperature,
+    val size: SpeciesSize,
+    val toxicity: SpeciesToxicity,
+    val difficulty: Difficulty,
 ) {
-    /** The name in [languageCode] when the catalog has one, otherwise the English name. */
+    /** The name in [languageCode] when the guide has one, otherwise the English name. */
     fun displayName(languageCode: String): String = names[languageCode] ?: name
 
-    /** Days between waterings now: this [season]'s value, or the nearest known one when the season has none. */
-    fun wateringDaysFor(season: Season): Int? =
-        wateringDays[season] ?: listOf(Season.Summer, Season.Spring, Season.Autumn, Season.Winter)
-            .firstNotNullOfOrNull { wateringDays[it] }
+    /** The description in [languageCode] when the guide has one, otherwise the English one. */
+    fun description(languageCode: String): String = descriptions[languageCode] ?: descriptions["en"].orEmpty()
+}
+
+/** From [min] to [max]; a null [max] means "[min] or more". */
+data class NumberSpan(val min: Int, val max: Int?)
+
+/** Months from [first] to [last], both included; it may run over the new year. */
+data class MonthSpan(val first: Month, val last: Month)
+
+/** @property acidity accepted reactions; empty when unknown or when [phRange] says it in numbers. */
+data class SpeciesSoil(
+    val mix: SoilMix,
+    val acidity: List<SoilAcidity>,
+    val phRange: ClosedFloatingPointRange<Double>?,
+)
+
+/**
+ * @property days days between waterings per season; a season without an entry needs no watering, a range that
+ * starts with 0 means that watering may be skipped (e.g. plants that stand in water).
+ * @property forYoungPlantsOnly established plants are watered only in a drought.
+ */
+data class SpeciesWatering(
+    val rule: WateringRule,
+    val days: Map<Season, IntRange>,
+    val forYoungPlantsOnly: Boolean = false,
+) {
+    /**
+     * One interval in days to start with: the middle of this [season]'s range, or of the nearest known one when
+     * the plant is not watered in this season; null when it is never watered.
+     */
+    fun suggestedDays(season: Season): Int? =
+        (days[season] ?: FallbackSeasons.firstNotNullOfOrNull { days[it] })
+            ?.let { if (it.first == 0) it.last else ((it.first + it.last) / 2.0).roundToInt() }
+
+    private companion object {
+        val FallbackSeasons = listOf(Season.Summer, Season.Spring, Season.Autumn, Season.Winter)
+    }
+}
+
+/** Pots have a [diameterCm] and a [style]; plants of the open ground a spacing and the smallest container. */
+data class SpeciesPot(
+    val place: GrowingPlace,
+    val diameterCm: NumberSpan? = null,
+    val style: PotStyle? = null,
+    val spacingCm: NumberSpan? = null,
+    val containerCm: NumberSpan? = null,
+    val containerLitres: NumberSpan? = null,
+)
+
+/** Either [everyDays] or [timesPerYear] is set, or none when there is nothing to schedule. */
+data class SpeciesFertilizer(
+    val type: FertilizerType,
+    val everyDays: NumberSpan? = null,
+    val timesPerYear: NumberSpan? = null,
+    val months: List<MonthSpan> = emptyList(),
+)
+
+data class SpeciesPruning(
+    val kinds: List<PruningKind>,
+    val months: List<MonthSpan>,
+    val afterFlowering: Boolean,
+)
+
+data class SpeciesRepotting(
+    val kind: RepottingKind,
+    val everyYears: NumberSpan? = null,
+    val months: List<MonthSpan> = emptyList(),
+    val note: RepottingNote? = null,
+)
+
+data class SpeciesFlowering(
+    val kind: FloweringKind,
+    val months: List<MonthSpan> = emptyList(),
+    val isIndoors: Boolean = false,
+)
+
+/** @property survivesMin true when [minC] is the frost the plant survives, false when it must be kept above it. */
+data class SpeciesTemperature(val optimumC: IntRange, val minC: Int?, val survivesMin: Boolean)
+
+/** A usual size and the largest one, in cm. */
+data class SizeCm(val typical: Int, val max: Int)
+
+data class SpeciesSize(val height: SizeCm?, val spread: SizeCm?, val indoorHeightCm: Int?)
+
+/** @property harmedPets animals the sources name; empty when they name none. */
+data class SpeciesToxicity(
+    val adults: ToxicityLevel?,
+    val children: ToxicityLevel?,
+    val animals: ToxicityLevel?,
+    val harmedPets: List<Pet> = emptyList(),
+    val causes: List<ToxicCause> = emptyList(),
+) {
+    val isDangerousForPeople: Boolean get() = adults == ToxicityLevel.Dangerous || children == ToxicityLevel.Dangerous
+    val isDangerousForAnimals: Boolean get() = animals == ToxicityLevel.Dangerous
 }
 
 /** Narrows a catalog search; null / false means "any". */

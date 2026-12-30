@@ -1,0 +1,174 @@
+@ficus || ficus(?!-pumila|-carica)|fiddle|rubber-(plant|tree)|weeping-fig
+soil potting
+water 7-14 7-10 10-14 14-21 top5
+light bright 0-3
+pot 20-40 up1
+dis rootrot leafspot bactspot anthrac botrytis
+fert bal 14-30 3-9
+prune 2-6 shape
+repot repot 2-3 3-5
+temp 16-27 13
+bloom rare
+ease medium
+@african_violet || african-violet|saintpaulia
+soil violet
+water 5-7 4-7 5-7 7-10 surface
+light bright 0-1
+pot 8-12 snug
+dis crownrot rootrot botrytis pmildew
+fert violet 14-30 3-10
+prune 1-12 spent,dead
+repot repot 1 3-6
+temp 18-27 15
+bloom indoor 1-12
+ease easy
+@gloxinia || gloxinia|sinningia
+soil violet
+water 5-7 4-7 10-14 0 surface
+light bright 0-1
+pot 12-18 snug
+dis crownrot rootrot botrytis
+fert bloom 14 3-9
+prune 4-9 spent
+repot repot 1 2-3 dormant
+temp 18-24 15
+bloom indoor 5-9
+ease medium
+@streptocarpus || streptocarpus
+soil violet
+water 5-7 4-7 7-10 10-14 surface
+light bright 0-1
+pot 10-13 snug
+dis rootrot botrytis pmildew
+fert violet 14 3-9
+prune 1-12 spent,dead
+repot repot 1 2-4
+temp 16-24 10
+bloom indoor 4-10
+ease medium
+@goldfish || goldfish-plant|columnea|nematanthus|lipstick|aeschynanthus
+soil epiphyte
+water 5-7 5-7 7-10 10-14 top3
+light bright 0-2
+pot 12-20 snug
+dis rootrot leafspot botrytis virus
+fert bal_half 14 3-9
+prune 6-9 shape after_bloom
+repot repot 2-3 3-5
+temp 18-27 10
+bloom indoor 5-9
+ease medium
+@begonia_cane || (ohp|sill|jug|bloom)/.*begonia|begonia-(maculata|coccinea|corallina)|houseplants-begonia|growing-begonias|factsheet-begonia
+soil potting
+water 7 5-7 7-10 10-14 top3
+light bright 0-2
+pot 12-20 up1
+dis pmildew rootrot botrytis leafspot bactspot
+fert bal 14-30 3-9
+prune 3-6 pinch,shape
+repot repot 1-2 3-5
+temp 18-25 13
+bloom indoor 3-10
+ease medium
+@begonia_rex || (ohp|sill|jug|bloom)/.*begonia|begonia-(rex|masoniana)|houseplants-begonia|rex-begonia|growing-begonias|factsheet-begonia
+soil potting
+water 7 5-7 7-10 10-14 top3
+light bright 0
+pot 12-20 shallow
+dis pmildew rootrot botrytis leafspot bactspot
+fert bal_half 14-30 3-9
+prune 3-6 pinch,dead
+repot repot 1-2 3-5
+temp 18-25 13
+bloom indoor 4-9
+ease medium
+@begonia_tuber || begonia-(x-tuber|tuber)|tuberous-begonia|ornamentals-begonia|factsheet-begonia|begonias
+soil humus
+water 3-7 2-5 7-10 0 top3
+light part 2-6
+pot 20-30 cont
+dis pmildew botrytis rootrot stemrot bulbrot
+fert bal 14-21 5-9
+prune 6-9 spent,pinch
+repot lift 1 2-4 lift
+temp 18-24 10
+ease medium
+@begonia_wax || begonia-(semper|benar|wax|bed)|wax-begonia|ornamentals-begonia|factsheet-begonia|begonias
+soil humus
+water 3-7 3-7 7 7-10 top3
+light sun_part 3-6
+pot 15-25 cont
+dis pmildew botrytis rootrot stemrot leafspot
+fert bal 14-21 5-9
+prune 5-9 pinch,spent
+repot annual 1 4-5 after_frost
+temp 18-24 10
+ease easy
+@bromeliad || bromeli|aechmea|guzmania|neoregelia|vriesea|urn-plant|cryptanthus
+soil epiphyte
+water 7-14 7-14 14-21 21-30 cup
+light bright 0-2
+pot 10-15 snug
+dis rootrot leafspot crownrot
+fert brom 30 4-9
+prune 1-12 spent
+repot repot 2-3 4-8 offsets
+temp 16-27 10
+bloom once
+ease easy
+@clivia || clivia
+soil potting
+water 7-10 7-10 14-21 21-30 top5
+light bright 0-1
+pot 13-20 snug
+dis rootrot crownrot
+fert bal 30 2-8
+prune 4-6 spent after_bloom
+repot repot 3-5 4-6 after_bloom
+temp 16-24 5
+ease easy
+@coffee || coffee|coffea
+soil acid
+water 5-7 3-7 7-10 7-14 surface
+light bright 0-2
+pot 20-35 up1
+dis rootrot leafspot rust chlorosis
+fert bal 14-30 3-9
+prune 3-5 pinch,shape
+repot repot 1-2 3-5
+temp 16-26 13
+ease medium
+@crown_thorns || crown-of-thorns|euphorbia-milii
+soil cactus
+water 10-14 7-14 14-21 21-28 top5
+light sun 4-8
+pot 12-25 up1
+dis rootrot leafspot pmildew botrytis
+fert bal 30-60 3-9
+prune 3-5 shape
+repot repot 2 3-5
+temp 18-29 2
+bloom indoor 1-12
+ease easy
+@cyclamen || cyclamen
+soil potting
+water 7-10 0 5-7 5-7 surface
+light bright 0-1
+pot 12-15 snug
+dis bulbrot botrytis rootrot fusarium
+fert bal_half 14-30 9-3
+prune 10-4 spent,dead
+repot repot 1-2 8-9 dormant
+temp 10-18 5
+ease medium
+@gardenia || gardenia
+soil acid
+water 5-7 3-7 7 7-10 top3
+light bright 2-6
+pot 20-35 up1
+dis rootrot pmildew canker chlorosis sooty
+fert acid 30 3-8
+prune 6-8 shape after_bloom
+repot repot 2-3 3-4
+temp 16-24 -12
+ease hard

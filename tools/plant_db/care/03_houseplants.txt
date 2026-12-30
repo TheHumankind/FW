@@ -1,0 +1,291 @@
+@hoya || hoya|wax-plant|dischidia
+soil epiphyte
+water 7-14 7-14 14 14-21 mostly
+light bright 0-3
+pot 10-18 snug
+dis rootrot leafspot botrytis
+fert bal_half 30 3-9
+prune 2-4 shape
+repot repot 2-3 3-5
+temp 17-29 10
+ease easy
+@kalanchoe || kalanchoe|calandiva|flaming-katy
+soil cactus
+water 10-14 7-14 14-21 14-21 mostly
+light bright 2-5
+pot 10-15 up1
+dis rootrot pmildew stemrot leafspot botrytis
+fert bal 30-60 3-9
+prune 3-5 spent,pinch after_bloom
+repot repot 2 3-6 after_bloom
+temp 15-24 7
+ease easy
+@kalanchoe_paddle || kalanchoe|paddle-plant
+soil cactus
+water 10-14 7-14 14-21 21-28 fully
+light sun 4-6
+pot 12-20 up1
+dis rootrot pmildew leafspot stemrot
+fert cactus 30-60 4-9
+prune 3-9 spent,dead
+repot repot 2 3-6
+temp 15-27 7
+ease easy
+@mandevilla || mandevilla|dipladenia
+soil potting
+water 3-7 3-5 7-10 10-14 top3
+light sun_part 4-8
+pot 25-40 up1
+dis rootrot anthrac leafspot
+fert bloom 14 4-9
+prune 2-3 hard,pinch
+repot repot 1-2 3-4
+temp 18-29 10
+bloom 6-10
+ease medium
+@medinilla || medinilla
+soil epiphyte
+water 7 5-7 7-10 10-14 surface
+light bright 0-1
+pot 20-30 snug
+dis rootrot pmildew leafspot
+fert bal 14-30 2-9
+prune 6-8 shape after_bloom
+repot repot 2-3 3-4
+temp 18-25 13
+bloom indoor 3-7
+ease hard
+@poinsettia || poinsettia
+soil potting
+water 7 5-7 7 7-10 surface
+light bright 4-6
+pot 15-20 up1
+dis rootrot stemrot botrytis pmildew
+fert bal 14-28 4-10
+prune 3-8 hard,pinch
+repot repot 1 5-6
+temp 16-21 10
+bloom indoor 11-2
+ease medium
+@stephanotis || stephanotis
+soil potting
+water 5-7 3-7 7-10 10-14 surface
+light bright 0-3
+pot 15-25 snug
+dis rootrot
+fert bal 14-30 3-9
+prune 2-3 shape
+repot repot 2-3 3-4
+temp 16-24 10
+bloom indoor 5-10
+ease medium
+@aphelandra || aphelandra|zebra-plant(?!.*haw)
+soil potting
+water 5-7 4-7 7-10 7-14 surface
+light bright 0
+pot 12-18 up1
+dis rootrot leafspot
+fert bal 14-21 3-9
+prune 9-3 shape after_bloom
+repot repot 1 3-4
+temp 18-24 16
+bloom indoor 7-11
+ease hard
+@amaryllis || amaryllis|hippeastrum
+soil potting
+water 4-7 4-7 0 7-10 surface
+light bright 2-6
+pot 15-20 snug
+dis bulbrot redblotch virus leafspot
+fert bal 14-30 2-8
+prune 2-5 spent after_bloom
+repot repot 3-4 9-11 dormant
+temp 18-24 10
+bloom indoor 12-4
+ease easy
+@gerbera || gerbera
+soil humus
+water 5-7 3-5 7 7-10 top3
+light sun_part 5-8
+pot 20-30 cont
+dis pmildew botrytis rootrot crownrot leafspot
+fert bal 14-30 4-9
+prune 5-10 spent,dead
+repot divide 1-2 3-4
+temp 13-24 5
+ease medium
+@hibiscus_trop || hibiscus(?!-(syriacus|moscheutos|coccineus|laevis|trionum))|tropical-hibiscus
+soil potting
+water 3-5 1-3 4-6 5-7 top3
+light sun 5-8
+pot 25-40 up1
+dis leafspot botrytis canker rootrot
+fert highK 14 3-9
+prune 2-4 hard,shape
+repot repot 2-3 3-4
+temp 18-30 10
+ease medium
+@ixora || ixora
+soil acid
+water 5-7 3-7 7 7-10 top3
+light sun_part 4-8
+pot 25-40 up1
+dis chlorosis sooty nemat rootrot
+fert acid 30-60 3-9
+prune 2-3 shape
+repot repot 2-3 3-4
+temp 18-24 16
+ease medium
+@jasmine || jasmin(?!.*star)
+soil potting
+water 7-10 5-10 10-14 10-14 top3
+light sun_part 4-6
+pot 20-35 up1
+dis rootrot leafspot rust
+fert highK 14-30 4-9
+prune 4-9 shape after_bloom
+repot repot 2-3 3-5
+temp 13-24 5
+ease medium
+@phalaenopsis || phalaenopsis|moth-orchid|(aos|iowa|umd|clemson|wisc|bloom|sill)/.*orchid(?!.*(cymb|dend|onci|vanda|catt|paph))
+soil bark
+water 7-10 5-7 7-10 7-14 bark
+light bright 0-1
+pot 10-15 snug
+dis rootrot crownrot bactspot leafspot virus
+fert orchid 14-30 1-12
+prune 1-12 spent after_bloom
+repot repot 1-2 3-6 after_bloom
+temp 18-28 13
+bloom indoor 12-5
+ease easy
+@paphiopedilum || paphiopedilum|slipper-orchid|aos/.*orchid
+soil bark
+water 5-7 4-7 7 7-10 moist
+light medium 0
+pot 8-14 snug
+dis rootrot softrot botrytis leafspot
+fert orchid 14-30 3-10
+prune 1-12 spent after_bloom
+repot repot 1-2 3-6 after_bloom
+temp 16-27 15
+bloom indoor 11-5
+ease medium
+@cymbidium || cymbidium|aos/.*orchid
+soil bark
+water 5-7 3-7 7 7-14 moist
+light bright 2-4
+pot 15-25 snug
+dis rootrot virus leafspot bactspot
+fert orchid 7-30 3-9
+prune 3-5 spent after_bloom
+repot repot 2-3 3-6 after_bloom
+temp 13-29 5
+bloom indoor 12-5
+ease medium
+@dendrobium || dendrobium|aos/.*orchid
+soil bark
+water 5-7 3-7 7-10 10-14 bark
+light bright 1-3
+pot 10-14 snug
+dis rootrot blackrot botrytis bactspot
+fert orchid 7-14 3-9
+prune 3-6 spent after_bloom
+repot repot 2-3 3-5 after_bloom
+temp 16-29 15
+ease medium
+@oncidium || oncidium|aos/.*orchid
+soil bark
+water 4-7 3-5 7-10 7-14 bark
+light bright 1-3
+pot 10-15 snug
+dis rootrot blackrot leafspot botrytis bactspot
+fert orchid 7-14 3-9
+prune 1-12 spent after_bloom
+repot repot 1-2 3-5
+temp 18-29 13
+bloom indoor 9-12
+ease medium
+@vanda || vanda|aos/.*orchid
+soil mount
+water 1-2 1 1-3 2-4 soak
+light bright 2-5
+pot 15-20 basket
+dis rootrot blackrot leafspot botrytis
+fert orchid 7 3-10
+prune 1-12 spent after_bloom
+repot repot 3-5 3-5
+temp 18-32 13
+ease hard
+@aralia || aralia|polyscias|plerandra|dizygotheca
+soil potting
+water 7-10 7 7-14 10-14 top5
+light bright 0-1
+pot 15-30 snug
+dis rootrot leafspot
+fert bal 30-60 3-9
+prune 3-6 shape,pinch
+repot repot 2-3 3-5
+temp 18-29 16
+bloom rare
+ease medium
+@aspidistra || aspidistra|cast-iron
+soil potting
+water 7-14 7-10 10-14 14-21 mostly
+light low 0
+pot 20-30 snug
+dis rootrot leafspot stemrot
+fert bal 30-90 4-9
+prune 2-3 dead
+repot divide 3-5 3-4
+temp 10-27 -10
+bloom rare
+ease easy
+@dracaena || dracaena(?!.*(sander|trifasc|angolensis))|song-of-india|corn-plant
+soil potting
+water 7-14 7-10 10-14 14-21 mostly
+light bright 0-1
+pot 15-35 up1
+dis rootrot leafspot stemrot
+fert bal 30 3-9
+prune 3-6 shape,dead
+repot repot 2-3 3-5
+temp 16-24 10
+bloom rare
+ease easy
+@lucky_bamboo || lucky-bamboo|sanderiana
+soil water
+water 7-14 7-14 7-14 7-14 change
+light medium 0
+pot 8-15 vase
+dis rootrot leafspot
+fert bal_quarter 60 3-9
+prune 3-8 shape
+repot repot 2-3 3-5
+temp 16-27 10
+bloom rare
+ease easy
+@sansevieria || sansevieria|snake-plant|dracaena-(trifasc|angolensis)
+soil cactus
+water 14-28 14-21 21-42 28-56 fully
+light any 0-3
+pot 12-25 snug
+dis rootrot leafspot stemrot
+fert cactus 30-60 4-9
+prune 1-12 dead
+repot repot 3-6 3-8
+temp 16-27 10
+bloom rare
+ease easy
+@peperomia || peperomia|string-of-turtles
+soil potting
+water 7-14 7-10 10-14 14-21 mostly
+light bright 0-1
+pot 8-15 snug
+dis rootrot leafspot stemrot ringspot
+fert bal_half 30 3-9
+prune 3-6 pinch,shape
+repot repot 2-3 3-5
+temp 18-24 10
+bloom indoor 4-9
+ease easy

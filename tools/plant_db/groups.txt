@@ -1,0 +1,274 @@
+# care group: catalog ids. Fields that sources describe per genus or crop are researched once per group.
+monstera: swiss-cheese-plant monstera-adansonii monstera-albo monstera-aurea monstera-esqueleto monstera-lechleriana monstera-peru monstera-siltepecana monstera-standleyana monstera-thai-constellation rhaphidophora-tetrasperma aroids
+philodendron: philodendron-heartleaf philodendron-brasil philodendron-micans philodendron-brandtianum philodendron-melanochrysum philodendron-verrucosum philodendron-florida-ghost philodendron-jose-buono philodendron-silver philodendron-pink-princess philodendron-white-princess philodendron-white-knight burle-marx-philodendron philodendron-ring-of-fire philodendron-birkin philodendron-congo philodendron-prince-of-orange philodendron-xanadu philodendron-selloum philodendron-red-moon philodendron-gloriosum philodendron-mamei philodendron-plowmanii
+pothos: golden-pothos marble-queen-pothos neon-pothos pothos pothos-cebu-blue pothos-jade shangri-la-pothos epipremnum-pinnatum-albo scindapsus scindapsus-pictus trailing-aroids vines-trailing
+syngonium: arrowhead-plant syngonium-albo syngonium-pink syngonium-white
+alocasia: alocasia-amazonica alocasia-black-velvet alocasia-cuprea alocasia-dragon-scale alocasia-frydek alocasia-maharani alocasia-polly alocasia-silver-dragon alocasia-stingray alocasia-zebrina alocasias
+colocasia: colocasia xanthosoma taro
+caladium: caladium
+anthurium: anthuriums anthurium-flamingo
+anthurium_foliage: anthurium-bird-nest anthurium-clarinervium anthurium-crystallinum anthurium-magnificum anthurium-veitchii anthurium-vittarifolium anthurium-warocqueanum
+dieffenbachia: dieffenbachia dieffenbachia-compact
+aglaonema: aglaonema aglaonema-pink-star aglaonema-red-valentine aglaonema-sparkling-sarah
+spathiphyllum: peace-lilies peace-lily-sensation spathiphyllum-domino
+zz: zz-plant zz-plant-raven zz-plant-zenzi
+cactus: barrel-cactus cacti echinopsis gymnocalycium mammillaria old-lady-cactus parodia star-cactus saguaro
+opuntia: opuntia-microdasys prickly-pear prickly-pear-fruit
+holiday_cactus: christmas-cactus easter-cactus thanksgiving-cactus forest-cacti
+rhipsalis: rhipsalis epiphyllum rat-tail-cactus
+fern: boston-ferns birds-nest-fern ferns nephrolepis-cordifolia pteris blechnum rabbits-foot-fern microsorum-diversifolium microsorum-musifolium phlebodium
+maidenhair: maidenhair-ferns
+button_fern: button-fern
+staghorn: staghorn-fern
+asparagus_fern: asparagus-setaceus
+ficus: ficus-altissima ficus-audrey ficus-benjamina ficus-elastica-tineke ficus-microcarpa fiddle-leaf-fig rubber-plant rubber-plant-burgundy rubber-plant-ruby
+african_violet: african-violets
+gloxinia: gloxinia
+streptocarpus: streptocarpus
+goldfish: goldfish-plant lipstick-plant
+begonia_cane: begonia-angel-wing begonia-maculata
+begonia_rex: begonia-rex begonia-ferox
+begonia_tuber: tuberous-begonias
+begonia_wax: begonia begonia-wax
+bromeliad: bromeliad-aechmea bromeliad-guzmania bromeliad-neoregelia bromeliads
+clivia: clivia
+coffee: coffee-plant coffee-arabica
+crown_thorns: crown-of-thorns
+cyclamen: cyclamen
+gardenia: gardenia
+gerbera: gerbera-daisy
+hibiscus_trop: hibiscus-tropical
+hoya: hoya-carnosa hoya-kerrii hoyas hoya-australis hoya-bella hoya-callistophylla hoya-compacta hoya-cumingiana hoya-curtisii hoya-krimson-queen hoya-linearis hoya-mathilde hoya-obovata hoya-pubicalyx hoya-wayetii dischidia
+ixora: ixora
+jasmine: jasmine
+kalanchoe: kalanchoe
+mandevilla: mandevilla
+medinilla: medinilla
+poinsettia: poinsettia
+stephanotis: stephanotis
+aphelandra: zebra-plant-aphelandra
+phalaenopsis: phalaenopsis-orchids orchids
+paphiopedilum: paphiopedilum
+cymbidium: cymbidium
+dendrobium: dendrobium-orchid
+oncidium: oncidium-orchid
+vanda: vanda-orchid
+vanilla: vanilla
+aralia: aralia-ming false-aralia
+aspidistra: cast-iron-plant aspidistra-variegated
+dracaena: dracaena-fragrans dracaena-goldieana dracaena-limelight dracaena-marginata dracaena-song-of-india dracaena-warneckii
+lucky_bamboo: lucky-bamboo
+sansevieria: sansevieria-cylindrica sansevieria-hahnii sansevieria-moonshine snake-plants
+peperomia: peperomia peperomia-caperata peperomia-ginny peperomia-obtusifolia peperomia-rosso peperomia-watermelon string-of-turtles
+pilea: pilea pilea-chinese-money-plant pilea-glauca pilea-involucrata
+schefflera: schefflera schefflera-dwarf
+chlorophytum: spider-plants
+yucca: yucca
+palm_in: areca-palm bamboo-palm chamaedorea-radicalis kentia-palm lady-palm majesty-palm palms parlor-palm phoenix-roebelenii
+palm_out: european-fan-palm windmill-palm
+cycad: cycas-revoluta cycads
+ponytail: ponytail-palm
+calathea: calathea-freddie calathea-makoyana calathea-medallion calathea-musaica calathea-orbifolia calathea-ornata calathea-rattlesnake calathea-roseopicta calathea-vittata calathea-white-fusion calathea-white-star calathea-zebrina prayer-plants stromanthe ctenanthe
+maranta: maranta-prayer-plant
+strelitzia: bird-of-paradise bird-of-paradise-white
+bonsai: bonsai
+coleus: coleus
+cordyline: cordyline
+corpse_flower: corpse-flower
+croton: croton croton-mammy
+fatsia: fatsia
+geogenanthus: geogenanthus
+heliconia: heliconia
+lemon_cypress: lemon-cypress
+pachira: money-tree
+fittonia: nerve-plant
+araucaria: norfolk-island-pine
+oxalis: oxalis oxalis-triangularis
+podocarpus: podocarpus
+hypoestes: polka-dot-plant
+welwitschia: welwitschia
+adenium: adenium
+aeonium: aeonium
+agave: agave
+aloe: aloe-vera aloes succulent-aloe-v-black
+haworthia: gasteria haworthia succulent-haworthia-cooperi
+cotyledon: bears-paw
+crassula: crassula-ovata-minor crassulas jade-plant
+echeveria: echeveria graptopetalum graptoveria pachyphytum succulent-echeveria-lola succulent-echeveria-perle succulents
+sedum_house: burros-tail sedum
+euphorbia: euphorbia-tirucalli euphorbia-trigona euphorbias
+kalanchoe_paddle: kalanchoe-luciae
+lithops: lithops split-rock
+portulacaria: portulacaria-afra
+sempervivum: sempervivum
+curio: senecio string-of-bananas string-of-dolphins string-of-pearls string-of-rubies
+ceropegia: string-of-hearts string-of-needles
+soleirolia: babys-tears
+cissus: cissus-discolor grape-ivy
+hedera: english-ivy ivy
+gynura: purple-passion-plant
+plectranthus: swedish-ivy
+tradescantia: tradescantia tradescantia-nanouk tradescantia-purple-heart
+flytrap: venus-flytrap carnivorous-plant
+sarracenia: sarracenia pitcher-plant
+darlingtonia: cobra-lily
+drosera: drosera-capensis sundew
+nepenthes: nepenthes
+pinguicula: butterwort
+tillandsia: air-plants tillandsia-xerographica spanish-moss epiphytes
+moss: mosses
+lichen: lichen
+resurrection_fern: resurrection-fern
+aquarium: amazon-sword anubias java-fern java-moss marimo-moss-ball hornwort
+indoor_aquatic: indoor-aquatics
+waterlily: aquatic-plants water-lily lotus giant-water-lily water-hawthorn
+marginal: arrowhead pickerelweed cattails papyrus umbrella-palm water-iris horsetail bog-plants
+floating: duckweed water-hyacinth water-lettuce
+alpine: alpine-aster alpine-plants aubrieta campanula-alpine dianthus-alpine edelweiss gentian lewisia primula-alpine saxifrage
+spring_bulb: allium bluebell bulbs camassia chionodoxa crocus daffodils fritillaria hyacinth iris-dutch muscari scilla snowdrop tulips
+saffron: crocus-sativus
+tender_bulb_spring: anemone ranunculus ranunculus-garden freesia
+calla: calla-lily lily-calla-mini
+canna: canna
+crocosmia: crocosmia
+dahlia: dahlia dahlia-annual
+gladiolus: gladiolus
+tuberose: tuberose
+lily: lilies lily-asiatic lily-oriental lily-tiger
+amaryllis: amaryllis
+annual_warm: ageratum angelonia celosia cleome cosmos four-o-clock gomphrena madagascar-periwinkle marigold-african marigolds pentas portulaca sunflower warm-season-annuals zinnia strawflower nicotiana sweet-potato-vine gazania verbena-hybrid
+annual_bedding: bacopa calibrachoa petunias petunia-grandiflora lobelia impatiens fuchsia african-daisy
+annual_cool: alyssum calendula cool-season-annuals dianthus-annual dusty-miller european-cornflower forget-me-not larkspur lisianthus nasturtium ornamental-kale pansy viola snapdragon statice stock sweet-pea
+pelargonium: geraniums
+groundcover: ajuga creeping-jenny creeping-phlox groundcovers lambs-ear lamium liriope mondo-grass pachysandra sweet-woodruff vinca creeping-thyme
+sedum_garden: ice-plant sedum-groundcover sedum-perennials
+grass: big-bluestem blue-fescue blue-grama grasses indian-grass japanese-forest-grass little-bluestem miscanthus pampas-grass pennisetum pink-muhly prairie-dropseed side-oats-grama switchgrass-prairie
+bamboo: bamboo
+lawn: lawn-turf
+perennial_sun: agastache alstroemeria asters bee-balm black-eyed-susan blazing-star butterfly-weed campanula-garden catmint common-milkweed compass-plant coreopsis culvers-root daisies delphinium dianthus dianthus-carnation echinacea false-indigo field-scabious foxglove gaillardia gaura goldenrod great-mullein helenium herbaceous-perennials hollyhock ironweed joe-pye-weed kniphofia lupine maximilian-sunflower meadow-sage mexican-hat new-england-aster oxeye-daisy painted-daisy penstemon phlox poppy prairie-coneflower prairie-dock rattlesnake-master salvia scabiosa shasta-daisy smooth-aster swamp-milkweed sweet-william thistle verbena veronica vipers-bugloss wild-bergamot yarrow yellow-coneflower
+perennial_shade: astilbe bleeding-heart columbine hardy-geranium meadow-cranesbill hellebore heuchera hostas japanese-anemone lily-of-the-valley primrose shade-perennials
+fern_garden: deer-fern japanese-painted-fern
+agapanthus: agapanthus
+chrysanthemum: chrysanthemums
+daylily: daylilies
+iris: irises
+peony: peony tree-peony
+hardy_hibiscus: hardy-hibiscus
+lantana: lantana
+shrub_spring: daphne flowering-quince flowering-shrubs forsythia lilac mock-orange weigela viburnum wintersweet witch-hazel loropetalum osmanthus cotoneaster pyracantha mahonia ninebark
+shrub_summer: abelia beautyberry butterfly-bush caryopteris rose-of-sharon spirea leadplant
+shrub_acid: azaleas rhododendrons camellia pieris mountain-laurel heather
+shrub_evergreen: arborvitae barberry boxwood burning-bush cold-hardy-evergreens euonymus evergreen-shrubs holly juniper nandina photinia privet yew
+hydrangea: hydrangeas limelight-hydrangea climbing-hydrangea
+rose: roses knockout-rose climbing-rose
+lavender: lavender lavender-herb russian-sage
+shrub_tender: bottlebrush oleander plumbago bougainvillea
+tree_deciduous: ash aspen beech black-locust catalpa chinese-elm deciduous-trees elm ginkgo hornbeam horse-chestnut linden oak poplar sweetgum sycamore tulip-tree weeping-willow willow
+tree_bleeder: birch river-birch maple
+japanese_maple: japanese-maple
+tree_flowering: cherry-blossom crabapple crepe-myrtle dogwood hawthorn magnolia magnolia-stellata plum-blossom redbud redbud-chinese serviceberry silk-tree smoke-tree
+conifer: bald-cypress bristlecone-pine cedar coast-redwood conifers dawn-redwood fir giant-sequoia italian-cypress larch monkey-puzzle-tree pine spruce wollemi-pine evergreen-trees
+tree_tropical: acacia banyan baobab bodhi-tree camphor-tree desert-trees dragon-blood-tree eucalyptus jacaranda joshua-tree kapok-tree mangrove moringa neem plumeria royal-poinciana
+vine_hardy: boston-ivy carolina-jessamine climbers crossvine honeysuckle japanese-wisteria star-jasmine trumpet-honeysuckle trumpet-vine virginia-creeper wisteria passion-flower
+vine_annual: black-eyed-susan-vine hyacinth-bean moonflower morning-glory
+clematis: clematis
+apple: apples pear quince fruit-trees
+stone_fruit: apricot cherries nectarine peach plum almond
+citrus: calamondin citrus-trees grapefruit kumquat lemon lime makrut-lime mandarin orange pomelo
+blueberry: blueberries cranberry
+bramble: blackberries raspberries
+currant: currant gooseberry
+elderberry: elderberry
+strawberry: strawberries
+grape: grapes
+kiwi: kiwi
+fig: fig
+goji: goji-berry
+mulberry: mulberry
+olive: olive
+pomegranate: pomegranate
+persimmon: persimmon
+pawpaw: pawpaw
+jujube: jujube
+loquat: loquat
+feijoa: feijoa
+banana: banana plantain
+pineapple: pineapple
+dragon_fruit: dragon-fruit
+passion_fruit: passion-fruit
+avocado: avocado
+mango: mango
+papaya: papaya
+guava: guava
+lychee: lychee longan rambutan
+tropical_fruit: cherimoya durian jackfruit starfruit tamarind
+date_palm: dates coconut oil-palm
+nut: chestnut hazelnut pecan walnut
+nut_tropical: cashew macadamia pistachio
+tomato: tomatoes cherry-tomato roma-tomato tomatillo cape-gooseberry ground-cherry fruiting-vegetables
+pepper: bell-peppers peppers habanero jalapeno poblano serrano
+eggplant: eggplant japanese-eggplant thai-eggplant
+cucumber: cucumbers lemon-cucumber armenian-cucumber
+summer_squash: zucchini squash pattypan-squash
+winter_squash: acorn-squash butternut-squash delicata-squash pumpkin spaghetti-squash
+melon: cantaloupe honeydew watermelon watermelon-yellow
+gourd: bitter-melon bottle-gourd chayote luffa winter-melon
+bean: beans green-beans adzuki-bean mung-bean yard-long-bean edamame mung-bean-field cowpea soybean-field
+fava: fava-bean
+pea: peas snap-peas snow-peas
+legume_field: chickpea lentil pigeon-pea peanut
+corn: corn corn-field
+okra: okra
+asparagus: asparagus
+artichoke: artichoke
+rhubarb: rhubarb
+celery: celery celeriac
+cole: broccoli brussels-sprouts cabbage cauliflower kohlrabi collard-greens kale gai-lan
+asian_greens: bok-choy choy-sum mizuna napa-cabbage tatsoi mustard-greens turnip-greens garland-chrysanthemum
+lettuce: lettuce arugula endive escarole radicchio leafy-greens dandelion-greens
+spinach: spinach
+chard: swiss-chard beet-greens
+summer_greens: amaranth malabar-spinach purslane water-spinach
+beet: beets sugar-beet
+carrot: carrots parsnip salsify root-vegetables
+radish: radishes daikon
+turnip: turnips rutabaga
+onion: onions-garlic leek scallion shallot
+garlic: garlic
+fennel: fennel fennel-herb
+horseradish: horseradish wasabi
+jerusalem_artichoke: jerusalem-artichoke
+potato: potatoes
+sweet_potato: sweet-potatoes sweet-potato-field
+yam: yam cassava
+basil: basil holy-basil
+mint: mint peppermint lemon-balm catnip
+herb_med: marjoram oregano thyme sage savory
+rosemary: rosemary
+bay: bay-laurel
+herb_annual: borage chamomile chervil cilantro cumin dill epazote shiso
+parsley: parsley
+chives: chives chinese-chives
+herb_perennial: comfrey lovage sorrel tarragon st-johns-wort ashwagandha
+indoor_herbs: indoor-herbs
+ginger: ginger turmeric cardamom
+ginseng: ginseng
+lemongrass: lemongrass
+lemon_verbena: lemon-verbena stevia
+curry_leaf: curry-leaf
+pandan: pandan
+tea: tea-plant yerba-mate
+vietnamese_coriander: vietnamese-coriander
+cereal_cool: barley oats rye wheat
+cereal_warm: millet sorghum teff
+rice: rice
+pseudocereal: amaranth-grain buckwheat-grain quinoa
+oilseed: canola mustard-field flax safflower sesame sunflower-oil
+forage: alfalfa clover-red clover-white
+fibre: cotton hemp jute sisal
+hops: hops
+sugarcane: sugarcane
+tobacco: tobacco
+spice_tree: black-pepper cacao cinnamon clove nutmeg rubber-tree-hevea
+sprouts: adzuki-sprouts alfalfa-sprouts broccoli-sprouts clover-sprouts fenugreek-sprouts lentil-sprouts mung-bean-sprouts soybean-sprouts leek-sprouts onion-sprouts sprouts-microgreens
+microgreens: amaranth-microgreens arugula-microgreens basil-microgreens beet-microgreens broccoli-raab-microgreens buckwheat-sprouts carrot-microgreens cilantro-microgreens cress-garden dill-microgreens kale-microgreens mizuna-microgreens mustard-microgreens pea-shoots radish-microgreens sesame-sprouts shiso-microgreens sunflower-sprouts tatsoi-microgreens turnip-microgreens watercress-sprouts wheatgrass

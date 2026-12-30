@@ -1,0 +1,6514 @@
+{
+"aglaonema": {
+"name": "Aglaonema",
+"latin": [
+"Aglaonema commutatum",
+"Aglaonema pictum"
+]
+},
+"aglaonema-pink-star": {
+"name": "Aglaonema Pink Star",
+"latin": [
+"Aglaonema"
+]
+},
+"aglaonema-red-valentine": {
+"name": "Red Valentine Aglaonema",
+"latin": [
+"Aglaonema"
+]
+},
+"aglaonema-sparkling-sarah": {
+"name": "Aglaonema Sparkling Sarah",
+"latin": [
+"Aglaonema"
+]
+},
+"aralia-ming": {
+"name": "Ming Aralia",
+"latin": [
+"Polyscias fruticosa"
+]
+},
+"aspidistra-variegated": {
+"name": "Variegated Cast Iron",
+"latin": [
+"Aspidistra elatior"
+]
+},
+"cast-iron-plant": {
+"name": "Cast Iron Plant",
+"latin": [
+"Aspidistra elatior"
+]
+},
+"dracaena-fragrans": {
+"name": "Dracaena Fragrans",
+"latin": [
+"Dracaena fragrans"
+]
+},
+"dracaena-goldieana": {
+"name": "Dracaena Goldieana",
+"latin": [
+"Dracaena goldieana"
+]
+},
+"dracaena-limelight": {
+"name": "Dracaena Limelight",
+"latin": [
+"Dracaena fragrans"
+]
+},
+"dracaena-marginata": {
+"name": "Dracaena Marginata",
+"latin": [
+"Dracaena reflexa var. angustifolia"
+]
+},
+"dracaena-song-of-india": {
+"name": "Song of India",
+"latin": [
+"Dracaena reflexa"
+]
+},
+"dracaena-warneckii": {
+"name": "Dracaena Warneckii",
+"latin": [
+"Dracaena fragrans"
+]
+},
+"false-aralia": {
+"name": "False Aralia",
+"latin": [
+"Plerandra elegantissima"
+]
+},
+"peace-lily-sensation": {
+"name": "Peace Lily Sensation",
+"latin": [
+"Spathiphyllum"
+]
+},
+"peperomia-ginny": {
+"name": "Peperomia Ginny",
+"latin": [
+"Peperomia clusiifolia"
+]
+},
+"philodendron-congo": {
+"name": "Philodendron Congo",
+"latin": [
+"Philodendron"
+]
+},
+"pilea-glauca": {
+"name": "Silver Sparkle Pilea",
+"latin": [
+"Pilea"
+]
+},
+"pothos": {
+"name": "Pothos",
+"latin": [
+"Epipremnum aureum",
+"Scindapsus pictus"
+]
+},
+"pothos-cebu-blue": {
+"name": "Cebu Blue Pothos",
+"latin": [
+"Epipremnum pinnatum"
+]
+},
+"pothos-jade": {
+"name": "Jade Pothos",
+"latin": [
+"Epipremnum aureum"
+]
+},
+"sansevieria-cylindrica": {
+"name": "Cylindrical Snake Plant",
+"latin": [
+"Dracaena angolensis"
+]
+},
+"sansevieria-hahnii": {
+"name": "Bird's Nest Snake Plant",
+"latin": [
+"Dracaena trifasciata"
+]
+},
+"sansevieria-moonshine": {
+"name": "Moonshine Snake Plant",
+"latin": [
+"Dracaena trifasciata"
+]
+},
+"schefflera": {
+"name": "Schefflera (Umbrella Tree)",
+"latin": [
+"Heptapleurum actinophyllum",
+"Heptapleurum arboricola"
+]
+},
+"schefflera-dwarf": {
+"name": "Dwarf Schefflera",
+"latin": [
+"Heptapleurum arboricola"
+]
+},
+"shangri-la-pothos": {
+"name": "Shangri La Pothos",
+"latin": [
+"Epipremnum aureum"
+]
+},
+"snake-plants": {
+"name": "Snake Plants",
+"latin": [
+"Dracaena trifasciata",
+"Dracaena angolensis"
+]
+},
+"spathiphyllum-domino": {
+"name": "Domino Peace Lily",
+"latin": [
+"Spathiphyllum"
+]
+},
+"spider-plants": {
+"name": "Spider Plants",
+"latin": [
+"Chlorophytum comosum"
+]
+},
+"yucca": {
+"name": "Yucca",
+"latin": [
+"Yucca gigantea",
+"Yucca aloifolia"
+]
+},
+"zz-plant": {
+"name": "ZZ Plant",
+"latin": [
+"Zamioculcas zamiifolia"
+]
+},
+"zz-plant-raven": {
+"name": "ZZ Plant Raven",
+"latin": [
+"Zamioculcas zamiifolia"
+]
+},
+"zz-plant-zenzi": {
+"name": "ZZ Plant Zenzi",
+"latin": [
+"Zamioculcas zamiifolia"
+]
+},
+"alocasia-amazonica": {
+"name": "Alocasia Amazonica",
+"latin": [
+"Alocasia × amazonica"
+]
+},
+"alocasia-black-velvet": {
+"name": "Black Velvet Alocasia",
+"latin": [
+"Alocasia reginula"
+]
+},
+"alocasia-cuprea": {
+"name": "Alocasia Cuprea",
+"latin": [
+"Alocasia cuprea"
+]
+},
+"alocasia-dragon-scale": {
+"name": "Dragon Scale Alocasia",
+"latin": [
+"Alocasia baginda"
+]
+},
+"alocasia-frydek": {
+"name": "Alocasia Frydek",
+"latin": [
+"Alocasia micholitziana"
+]
+},
+"alocasia-maharani": {
+"name": "Alocasia Maharani",
+"latin": [
+"Alocasia maharani"
+]
+},
+"alocasia-polly": {
+"name": "Alocasia Polly",
+"latin": [
+"Alocasia × amazonica"
+]
+},
+"alocasia-silver-dragon": {
+"name": "Silver Dragon Alocasia",
+"latin": [
+"Alocasia baginda"
+]
+},
+"alocasia-stingray": {
+"name": "Alocasia Stingray",
+"latin": [
+"Alocasia macrorrhizos"
+]
+},
+"alocasia-zebrina": {
+"name": "Alocasia Zebrina",
+"latin": [
+"Alocasia zebrina"
+]
+},
+"alocasias": {
+"name": "Alocasias",
+"latin": [
+"Alocasia × amazonica",
+"Alocasia macrorrhizos",
+"Alocasia zebrina",
+"Alocasia longiloba"
+]
+},
+"anthurium-bird-nest": {
+"name": "Bird's Nest Anthurium",
+"latin": [
+"Anthurium hookeri",
+"Anthurium superbum",
+"Anthurium plowmanii"
+]
+},
+"anthurium-clarinervium": {
+"name": "Velvet Cardboard Anthurium",
+"latin": [
+"Anthurium clarinervium"
+]
+},
+"anthurium-crystallinum": {
+"name": "Anthurium Crystallinum",
+"latin": [
+"Anthurium crystallinum"
+]
+},
+"anthurium-magnificum": {
+"name": "Anthurium Magnificum",
+"latin": [
+"Anthurium magnificum"
+]
+},
+"anthurium-veitchii": {
+"name": "Anthurium Veitchii",
+"latin": [
+"Anthurium veitchii"
+]
+},
+"anthurium-vittarifolium": {
+"name": "Strap Leaved Anthurium",
+"latin": [
+"Anthurium vittarifolium"
+]
+},
+"anthurium-warocqueanum": {
+"name": "Queen Anthurium",
+"latin": [
+"Anthurium warocqueanum"
+]
+},
+"anthuriums": {
+"name": "Anthuriums",
+"latin": [
+"Anthurium andraeanum",
+"Anthurium crystallinum",
+"Anthurium scherzerianum"
+]
+},
+"aroids": {
+"name": "Aroids",
+"latin": [
+"Monstera deliciosa",
+"Philodendron",
+"Epipremnum",
+"Anthurium",
+"Alocasia",
+"Spathiphyllum"
+]
+},
+"arrowhead-plant": {
+"name": "Arrowhead Plant",
+"latin": [
+"Syngonium podophyllum"
+]
+},
+"burle-marx-philodendron": {
+"name": "Philodendron Burle Marx",
+"latin": [
+"Philodendron burle-marxii"
+]
+},
+"caladium": {
+"name": "Caladium",
+"latin": [
+"Caladium bicolor"
+]
+},
+"colocasia": {
+"name": "Colocasia / Taro",
+"latin": [
+"Colocasia esculenta"
+]
+},
+"dieffenbachia": {
+"name": "Dieffenbachia",
+"latin": [
+"Dieffenbachia seguine",
+"Dieffenbachia amoena"
+]
+},
+"dieffenbachia-compact": {
+"name": "Compact Dumb Cane",
+"latin": [
+"Dieffenbachia"
+]
+},
+"epipremnum-pinnatum-albo": {
+"name": "Epipremnum Pinnatum Albo",
+"latin": [
+"Epipremnum pinnatum"
+]
+},
+"golden-pothos": {
+"name": "Golden Pothos",
+"latin": [
+"Epipremnum aureum"
+]
+},
+"marble-queen-pothos": {
+"name": "Marble Queen Pothos",
+"latin": [
+"Epipremnum aureum"
+]
+},
+"monstera-adansonii": {
+"name": "Monstera Adansonii",
+"latin": [
+"Monstera adansonii"
+]
+},
+"monstera-albo": {
+"name": "Monstera Albo",
+"latin": [
+"Monstera deliciosa"
+]
+},
+"monstera-aurea": {
+"name": "Monstera Aurea",
+"latin": [
+"Monstera deliciosa"
+]
+},
+"monstera-esqueleto": {
+"name": "Monstera Esqueleto",
+"latin": [
+"Monstera"
+]
+},
+"monstera-lechleriana": {
+"name": "Monstera Lechleriana",
+"latin": [
+"Monstera lechleriana"
+]
+},
+"monstera-peru": {
+"name": "Monstera Peru",
+"latin": [
+"Monstera"
+]
+},
+"monstera-siltepecana": {
+"name": "Monstera Siltepecana",
+"latin": [
+"Monstera siltepecana"
+]
+},
+"monstera-standleyana": {
+"name": "Monstera Standleyana",
+"latin": [
+"Monstera standleyana"
+]
+},
+"monstera-thai-constellation": {
+"name": "Thai Constellation Monstera",
+"latin": [
+"Monstera deliciosa"
+]
+},
+"neon-pothos": {
+"name": "Neon Pothos",
+"latin": [
+"Epipremnum aureum"
+]
+},
+"philodendron-birkin": {
+"name": "Philodendron Birkin",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-brandtianum": {
+"name": "Silver Leaf Philodendron",
+"latin": [
+"Philodendron brandtianum"
+]
+},
+"philodendron-florida-ghost": {
+"name": "Philodendron Florida Ghost",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-gloriosum": {
+"name": "Philodendron Gloriosum",
+"latin": [
+"Philodendron gloriosum"
+]
+},
+"philodendron-heartleaf": {
+"name": "Philodendron Heartleaf",
+"latin": [
+"Philodendron hederaceum"
+]
+},
+"philodendron-jose-buono": {
+"name": "Philodendron Jose Buono",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-mamei": {
+"name": "Philodendron Mamei",
+"latin": [
+"Philodendron mamei"
+]
+},
+"philodendron-melanochrysum": {
+"name": "Philodendron Melanochrysum",
+"latin": [
+"Philodendron melanochrysum"
+]
+},
+"philodendron-micans": {
+"name": "Philodendron Micans",
+"latin": [
+"Philodendron hederaceum var. hederaceum"
+]
+},
+"philodendron-pink-princess": {
+"name": "Philodendron Pink Princess",
+"latin": [
+"Philodendron erubescens"
+]
+},
+"philodendron-plowmanii": {
+"name": "Philodendron Plowmanii",
+"latin": [
+"Philodendron plowmanii"
+]
+},
+"philodendron-prince-of-orange": {
+"name": "Prince of Orange",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-red-moon": {
+"name": "Philodendron Red Moon",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-ring-of-fire": {
+"name": "Ring of Fire Philodendron",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-selloum": {
+"name": "Tree Philodendron",
+"latin": [
+"Thaumatophyllum bipinnatifidum"
+]
+},
+"philodendron-silver": {
+"name": "Silver Philodendron",
+"latin": [
+"Philodendron hastatum"
+]
+},
+"philodendron-verrucosum": {
+"name": "Philodendron Verrucosum",
+"latin": [
+"Philodendron verrucosum"
+]
+},
+"philodendron-white-knight": {
+"name": "White Variegated Philodendron",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-white-princess": {
+"name": "White Princess Philodendron",
+"latin": [
+"Philodendron"
+]
+},
+"philodendron-xanadu": {
+"name": "Philodendron Xanadu",
+"latin": [
+"Thaumatophyllum xanadu"
+]
+},
+"rhaphidophora-tetrasperma": {
+"name": "Mini Monstera",
+"latin": [
+"Rhaphidophora tetrasperma"
+]
+},
+"swiss-cheese-plant": {
+"name": "Swiss Cheese Plant",
+"latin": [
+"Monstera deliciosa",
+"Monstera adansonii"
+]
+},
+"syngonium-albo": {
+"name": "Syngonium Albo",
+"latin": [
+"Syngonium podophyllum"
+]
+},
+"syngonium-pink": {
+"name": "Pink Syngonium",
+"latin": [
+"Syngonium podophyllum"
+]
+},
+"syngonium-white": {
+"name": "White Butterfly",
+"latin": [
+"Syngonium podophyllum"
+]
+},
+"trailing-aroids": {
+"name": "Trailing Aroids",
+"latin": [
+"Epipremnum aureum",
+"Scindapsus pictus",
+"Philodendron hederaceum"
+]
+},
+"xanthosoma": {
+"name": "Xanthosoma",
+"latin": [
+"Xanthosoma sagittifolium",
+"Xanthosoma violaceum"
+]
+},
+"asparagus-setaceus": {
+"name": "Asparagus Fern",
+"latin": [
+"Asparagus setaceus"
+]
+},
+"birds-nest-fern": {
+"name": "Bird's Nest Fern",
+"latin": [
+"Asplenium nidus",
+"Asplenium antiquum"
+]
+},
+"blechnum": {
+"name": "Dwarf Tree Fern",
+"latin": [
+"Blechnum gibbum"
+]
+},
+"boston-ferns": {
+"name": "Boston Ferns",
+"latin": [
+"Nephrolepis exaltata",
+"Nephrolepis cordifolia"
+]
+},
+"button-fern": {
+"name": "Button Fern",
+"latin": [
+"Pellaea rotundifolia"
+]
+},
+"ferns": {
+"name": "Ferns",
+"latin": [
+"Nephrolepis exaltata",
+"Adiantum",
+"Pteris",
+"Asplenium",
+"Platycerium"
+]
+},
+"maidenhair-ferns": {
+"name": "Maidenhair Ferns",
+"latin": [
+"Adiantum raddianum",
+"Adiantum capillus-veneris",
+"Adiantum pedatum"
+]
+},
+"microsorum-diversifolium": {
+"name": "Kangaroo Paw Fern",
+"latin": [
+"Microsorum diversifolium"
+]
+},
+"microsorum-musifolium": {
+"name": "Crocodile Fern",
+"latin": [
+"Microsorum musifolium"
+]
+},
+"nephrolepis-cordifolia": {
+"name": "Lemon Button Fern",
+"latin": [
+"Nephrolepis cordifolia"
+]
+},
+"phlebodium": {
+"name": "Blue Star Fern",
+"latin": [
+"Phlebodium aureum"
+]
+},
+"pteris": {
+"name": "Brake Fern",
+"latin": [
+"Pteris cretica",
+"Pteris ensiformis",
+"Pteris vittata"
+]
+},
+"rabbits-foot-fern": {
+"name": "Rabbit's Foot Fern",
+"latin": [
+"Davallia fejeensis",
+"Davallia trichomanoides"
+]
+},
+"staghorn-fern": {
+"name": "Staghorn Fern",
+"latin": [
+"Platycerium bifurcatum",
+"Platycerium superbum",
+"Platycerium grande",
+"Platycerium alcicorne"
+]
+},
+"areca-palm": {
+"name": "Areca Palm",
+"latin": [
+"Dypsis lutescens"
+]
+},
+"bamboo-palm": {
+"name": "Bamboo Palm",
+"latin": [
+"Chamaedorea seifrizii"
+]
+},
+"chamaedorea-radicalis": {
+"name": "Radicalis Palm",
+"latin": [
+"Chamaedorea radicalis"
+]
+},
+"cycas-revoluta": {
+"name": "Sago Palm",
+"latin": [
+"Cycas revoluta",
+"Cycas circinalis"
+]
+},
+"european-fan-palm": {
+"name": "European Fan Palm",
+"latin": [
+"Chamaerops humilis"
+]
+},
+"kentia-palm": {
+"name": "Kentia Palm",
+"latin": [
+"Howea forsteriana"
+]
+},
+"lady-palm": {
+"name": "Lady Palm",
+"latin": [
+"Rhapis excelsa",
+"Rhapis humilis"
+]
+},
+"majesty-palm": {
+"name": "Majesty Palm",
+"latin": [
+"Ravenea rivularis"
+]
+},
+"palms": {
+"name": "Palms",
+"latin": [
+"Chamaedorea elegans",
+"Dypsis lutescens",
+"Howea forsteriana",
+"Rhapis excelsa"
+]
+},
+"parlor-palm": {
+"name": "Parlor Palm",
+"latin": [
+"Chamaedorea elegans"
+]
+},
+"phoenix-roebelenii": {
+"name": "Pygmy Date Palm",
+"latin": [
+"Phoenix roebelenii"
+]
+},
+"ponytail-palm": {
+"name": "Ponytail Palm",
+"latin": [
+"Beaucarnea recurvata"
+]
+},
+"adenium": {
+"name": "Adenium",
+"latin": [
+"Adenium obesum",
+"Adenium arabicum",
+"Adenium multiflorum"
+]
+},
+"aeonium": {
+"name": "Aeonium",
+"latin": [
+"Aeonium arboreum",
+"Aeonium haworthii"
+]
+},
+"agave": {
+"name": "Agave",
+"latin": [
+"Agave americana",
+"Agave attenuata",
+"Agave victoriae-reginae",
+"Agave parryi"
+]
+},
+"aloe-vera": {
+"name": "Aloe Vera",
+"latin": [
+"Aloe vera"
+]
+},
+"aloes": {
+"name": "Aloes",
+"latin": [
+"Aloe vera",
+"Aloe arborescens",
+"Aloe polyphylla",
+"Aloe aristata"
+]
+},
+"bears-paw": {
+"name": "Bear's Paw",
+"latin": [
+"Cotyledon tomentosa",
+"Cotyledon tomentosa subsp. ladismithiensis"
+]
+},
+"burros-tail": {
+"name": "Burro's Tail",
+"latin": [
+"Sedum morganianum"
+]
+},
+"crassula-ovata-minor": {
+"name": "Dwarf Jade",
+"latin": [
+"Crassula ovata"
+]
+},
+"crassulas": {
+"name": "Crassulas",
+"latin": [
+"Crassula ovata",
+"Crassula perforata",
+"Crassula tetragona",
+"Crassula arborescens"
+]
+},
+"echeveria": {
+"name": "Echeveria",
+"latin": [
+"Echeveria elegans",
+"Echeveria agavoides",
+"Echeveria pulidonis"
+]
+},
+"euphorbia-tirucalli": {
+"name": "Pencil Cactus",
+"latin": [
+"Euphorbia tirucalli"
+]
+},
+"euphorbia-trigona": {
+"name": "African Milk Tree",
+"latin": [
+"Euphorbia trigona"
+]
+},
+"euphorbias": {
+"name": "Euphorbias",
+"latin": [
+"Euphorbia trigona",
+"Euphorbia milii",
+"Euphorbia obesa"
+]
+},
+"gasteria": {
+"name": "Gasteria",
+"latin": [
+"Gasteria bicolor",
+"Gasteria verrucosa"
+]
+},
+"graptopetalum": {
+"name": "Graptopetalum",
+"latin": [
+"Graptopetalum paraguayense"
+]
+},
+"graptoveria": {
+"name": "Graptoveria",
+"latin": [
+"Graptoveria"
+]
+},
+"haworthia": {
+"name": "Haworthia",
+"latin": [
+"Haworthia cooperi",
+"Haworthiopsis fasciata",
+"Haworthiopsis attenuata",
+"Haworthiopsis limifolia"
+]
+},
+"jade-plant": {
+"name": "Jade Plant",
+"latin": [
+"Crassula ovata"
+]
+},
+"kalanchoe-luciae": {
+"name": "Paddle Plant",
+"latin": [
+"Kalanchoe luciae"
+]
+},
+"lithops": {
+"name": "Lithops",
+"latin": [
+"Lithops"
+]
+},
+"pachyphytum": {
+"name": "Pachyphytum",
+"latin": [
+"Pachyphytum oviferum",
+"Pachyphytum compactum",
+"Pachyphytum bracteosum"
+]
+},
+"portulacaria-afra": {
+"name": "Elephant Bush",
+"latin": [
+"Portulacaria afra"
+]
+},
+"sedum": {
+"name": "Sedum",
+"latin": [
+"Sedum morganianum",
+"Sedum rubrotinctum",
+"Sedum adolphii"
+]
+},
+"sempervivum": {
+"name": "Sempervivum",
+"latin": [
+"Sempervivum tectorum",
+"Sempervivum arachnoideum"
+]
+},
+"senecio": {
+"name": "Senecio",
+"latin": [
+"Curio rowleyanus",
+"Curio radicans",
+"Curio repens",
+"Curio talinoides subsp. mandraliscae"
+]
+},
+"split-rock": {
+"name": "Split Rock",
+"latin": [
+"Pleiospilos nelii"
+]
+},
+"string-of-bananas": {
+"name": "String of Bananas",
+"latin": [
+"Curio radicans"
+]
+},
+"string-of-dolphins": {
+"name": "String of Dolphins",
+"latin": [
+"Curio × peregrinus"
+]
+},
+"string-of-hearts": {
+"name": "String of Hearts",
+"latin": [
+"Ceropegia woodii"
+]
+},
+"string-of-needles": {
+"name": "String of Needles",
+"latin": [
+"Ceropegia linearis"
+]
+},
+"string-of-pearls": {
+"name": "String of Pearls",
+"latin": [
+"Curio rowleyanus",
+"Curio herreanus"
+]
+},
+"string-of-rubies": {
+"name": "String of Rubies",
+"latin": [
+"Othonna capensis"
+]
+},
+"string-of-turtles": {
+"name": "String of Turtles",
+"latin": [
+"Peperomia prostrata"
+]
+},
+"succulent-aloe-v-black": {
+"name": "Black Gem Aloe",
+"latin": [
+"Aloe"
+]
+},
+"succulent-echeveria-lola": {
+"name": "Echeveria Lola",
+"latin": [
+"Echeveria"
+]
+},
+"succulent-echeveria-perle": {
+"name": "Echeveria Perle von Nürnberg",
+"latin": [
+"Echeveria"
+]
+},
+"succulent-haworthia-cooperi": {
+"name": "Haworthia Cooperi",
+"latin": [
+"Haworthia cooperi"
+]
+},
+"succulents": {
+"name": "Succulents",
+"latin": [
+"Echeveria",
+"Sedum",
+"Graptopetalum",
+"Graptoveria"
+]
+},
+"barrel-cactus": {
+"name": "Barrel Cactus",
+"latin": [
+"Kroenleinia grusonii",
+"Ferocactus"
+]
+},
+"cacti": {
+"name": "Cacti",
+"latin": [
+"Kroenleinia",
+"Opuntia",
+"Mammillaria",
+"Ferocactus"
+]
+},
+"christmas-cactus": {
+"name": "Christmas Cactus",
+"latin": [
+"Schlumbergera × buckleyi",
+"Schlumbergera truncata"
+]
+},
+"easter-cactus": {
+"name": "Easter Cactus",
+"latin": [
+"Rhipsalidopsis gaertneri"
+]
+},
+"echinopsis": {
+"name": "Easter Lily Cactus",
+"latin": [
+"Echinopsis"
+]
+},
+"epiphyllum": {
+"name": "Orchid Cactus",
+"latin": [
+"Epiphyllum"
+]
+},
+"forest-cacti": {
+"name": "Forest Cacti",
+"latin": [
+"Schlumbergera",
+"Rhipsalis",
+"Epiphyllum"
+]
+},
+"gymnocalycium": {
+"name": "Chin Cactus",
+"latin": [
+"Gymnocalycium mihanovichii"
+]
+},
+"mammillaria": {
+"name": "Pincushion Cactus",
+"latin": [
+"Mammillaria"
+]
+},
+"old-lady-cactus": {
+"name": "Old Lady Cactus",
+"latin": [
+"Mammillaria hahniana",
+"Mammillaria bocasana"
+]
+},
+"opuntia-microdasys": {
+"name": "Bunny Ears Cactus",
+"latin": [
+"Opuntia microdasys"
+]
+},
+"parodia": {
+"name": "Ball Cactus",
+"latin": [
+"Parodia leninghausii",
+"Parodia magnifica"
+]
+},
+"prickly-pear": {
+"name": "Prickly Pear",
+"latin": [
+"Opuntia ficus-indica",
+"Opuntia microdasys",
+"Opuntia humifusa"
+]
+},
+"rat-tail-cactus": {
+"name": "Rat Tail Cactus",
+"latin": [
+"Aporocactus flagelliformis"
+]
+},
+"rhipsalis": {
+"name": "Rhipsalis",
+"latin": [
+"Rhipsalis baccifera",
+"Rhipsalis cereuscula",
+"Rhipsalis pilocarpa",
+"Rhipsalis ewaldiana",
+"Rhipsalis mesembryanthemoides"
+]
+},
+"saguaro": {
+"name": "Saguaro Cactus",
+"latin": [
+"Carnegiea gigantea"
+]
+},
+"star-cactus": {
+"name": "Star Cactus",
+"latin": [
+"Astrophytum asterias"
+]
+},
+"thanksgiving-cactus": {
+"name": "Thanksgiving Cactus",
+"latin": [
+"Schlumbergera truncata"
+]
+},
+"african-violets": {
+"name": "African Violets",
+"latin": [
+"Streptocarpus ionanthus"
+]
+},
+"anthurium-flamingo": {
+"name": "Flamingo Flower",
+"latin": [
+"Anthurium andraeanum",
+"Anthurium scherzerianum"
+]
+},
+"begonia-angel-wing": {
+"name": "Angel Wing Begonia",
+"latin": [
+"Begonia coccinea"
+]
+},
+"begonia-ferox": {
+"name": "Begonia Ferox",
+"latin": [
+"Begonia ferox"
+]
+},
+"begonia-maculata": {
+"name": "Polka Dot Begonia",
+"latin": [
+"Begonia maculata"
+]
+},
+"begonia-rex": {
+"name": "Rex Begonia",
+"latin": [
+"Begonia rex-cultorum"
+]
+},
+"bromeliad-aechmea": {
+"name": "Aechmea Bromeliads",
+"latin": [
+"Aechmea fasciata"
+]
+},
+"bromeliad-guzmania": {
+"name": "Guzmania Bromeliads",
+"latin": [
+"Guzmania lingulata"
+]
+},
+"bromeliad-neoregelia": {
+"name": "Neoregelia Bromeliad",
+"latin": [
+"Neoregelia"
+]
+},
+"bromeliads": {
+"name": "Bromeliads",
+"latin": [
+"Guzmania",
+"Tillandsia",
+"Aechmea",
+"Neoregelia"
+]
+},
+"clivia": {
+"name": "Clivia",
+"latin": [
+"Clivia miniata",
+"Clivia nobilis"
+]
+},
+"coffee-plant": {
+"name": "Coffee Plant",
+"latin": [
+"Coffea arabica"
+]
+},
+"crown-of-thorns": {
+"name": "Crown of Thorns",
+"latin": [
+"Euphorbia milii"
+]
+},
+"cyclamen": {
+"name": "Cyclamen",
+"latin": [
+"Cyclamen persicum",
+"Cyclamen hederifolium"
+]
+},
+"cymbidium": {
+"name": "Cymbidium",
+"latin": [
+"Cymbidium goeringii",
+"Cymbidium ensifolium",
+"Cymbidium sinense",
+"Cymbidium kanran"
+]
+},
+"gardenia": {
+"name": "Gardenia",
+"latin": [
+"Gardenia jasminoides"
+]
+},
+"gerbera-daisy": {
+"name": "Gerbera Daisy",
+"latin": [
+"Gerbera jamesonii"
+]
+},
+"gloxinia": {
+"name": "Gloxinia",
+"latin": [
+"Sinningia speciosa"
+]
+},
+"goldfish-plant": {
+"name": "Goldfish Plant",
+"latin": [
+"Columnea gloriosa",
+"Nematanthus gregarius",
+"Columnea microphylla"
+]
+},
+"hibiscus-tropical": {
+"name": "Tropical Hibiscus",
+"latin": [
+"Hibiscus rosa-sinensis"
+]
+},
+"hoya-carnosa": {
+"name": "Hoya Carnosa",
+"latin": [
+"Hoya carnosa"
+]
+},
+"hoya-kerrii": {
+"name": "Hoya Kerrii",
+"latin": [
+"Hoya kerrii"
+]
+},
+"hoyas": {
+"name": "Hoyas",
+"latin": [
+"Hoya carnosa",
+"Hoya pubicalyx",
+"Hoya kerrii"
+]
+},
+"ixora": {
+"name": "Ixora",
+"latin": [
+"Ixora coccinea",
+"Ixora chinensis"
+]
+},
+"jasmine": {
+"name": "Jasmine",
+"latin": [
+"Jasminum polyanthum",
+"Jasminum sambac",
+"Jasminum officinale"
+]
+},
+"kalanchoe": {
+"name": "Kalanchoe",
+"latin": [
+"Kalanchoe blossfeldiana",
+"Kalanchoe tomentosa",
+"Kalanchoe daigremontiana",
+"Kalanchoe pinnata"
+]
+},
+"lipstick-plant": {
+"name": "Lipstick Plant",
+"latin": [
+"Aeschynanthus radicans"
+]
+},
+"mandevilla": {
+"name": "Mandevilla",
+"latin": [
+"Mandevilla sanderi"
+]
+},
+"medinilla": {
+"name": "Medinilla",
+"latin": [
+"Medinilla magnifica"
+]
+},
+"paphiopedilum": {
+"name": "Slipper Orchid",
+"latin": [
+"Paphiopedilum maudiae",
+"Paphiopedilum delenatii",
+"Paphiopedilum rothschildianum",
+"Paphiopedilum insigne"
+]
+},
+"peace-lilies": {
+"name": "Peace Lilies",
+"latin": [
+"Spathiphyllum wallisii",
+"Spathiphyllum floribundum"
+]
+},
+"phalaenopsis-orchids": {
+"name": "Phalaenopsis Orchids",
+"latin": [
+"Phalaenopsis"
+]
+},
+"poinsettia": {
+"name": "Poinsettia",
+"latin": [
+"Euphorbia pulcherrima"
+]
+},
+"stephanotis": {
+"name": "Stephanotis",
+"latin": [
+"Stephanotis floribunda"
+]
+},
+"streptocarpus": {
+"name": "Cape Primrose",
+"latin": [
+"Streptocarpus"
+]
+},
+"tuberous-begonias": {
+"name": "Tuberous Begonias",
+"latin": [
+"Begonia × tuberhybrida"
+]
+},
+"zebra-plant-aphelandra": {
+"name": "Zebra Plant",
+"latin": [
+"Aphelandra squarrosa"
+]
+},
+"calathea-freddie": {
+"name": "Calathea Freddie",
+"latin": [
+"Goeppertia concinna"
+]
+},
+"calathea-makoyana": {
+"name": "Calathea Makoyana",
+"latin": [
+"Goeppertia makoyana",
+"Calathea makoyana"
+]
+},
+"calathea-medallion": {
+"name": "Calathea Medallion",
+"latin": [
+"Goeppertia roseopicta"
+]
+},
+"calathea-musaica": {
+"name": "Calathea Musaica",
+"latin": [
+"Goeppertia kegeljanii"
+]
+},
+"calathea-orbifolia": {
+"name": "Calathea Orbifolia",
+"latin": [
+"Goeppertia orbifolia"
+]
+},
+"calathea-ornata": {
+"name": "Pin-stripe Calathea",
+"latin": [
+"Goeppertia ornata"
+]
+},
+"calathea-rattlesnake": {
+"name": "Calathea Rattlesnake",
+"latin": [
+"Goeppertia insignis"
+]
+},
+"calathea-roseopicta": {
+"name": "Calathea Roseopicta",
+"latin": [
+"Goeppertia roseopicta"
+]
+},
+"calathea-vittata": {
+"name": "Calathea Vittata",
+"latin": [
+"Goeppertia elliptica"
+]
+},
+"calathea-white-fusion": {
+"name": "Calathea White Fusion",
+"latin": [
+"Goeppertia lietzei"
+]
+},
+"calathea-white-star": {
+"name": "Calathea White Star",
+"latin": [
+"Goeppertia majestica"
+]
+},
+"calathea-zebrina": {
+"name": "Zebra Calathea",
+"latin": [
+"Goeppertia zebrina"
+]
+},
+"ctenanthe": {
+"name": "Ctenanthe",
+"latin": [
+"Ctenanthe burle-marxii",
+"Ctenanthe setosa",
+"Ctenanthe oppenheimiana",
+"Ctenanthe lubbersiana"
+]
+},
+"maranta-prayer-plant": {
+"name": "Maranta Prayer Plant",
+"latin": [
+"Maranta leuconeura",
+"Maranta leuconeura var. erythroneura",
+"Maranta leuconeura var. kerchoveana"
+]
+},
+"prayer-plants": {
+"name": "Prayer Plants",
+"latin": [
+"Calathea",
+"Maranta leuconeura",
+"Stromanthe thalia"
+]
+},
+"stromanthe": {
+"name": "Stromanthe",
+"latin": [
+"Stromanthe thalia"
+]
+},
+"babys-tears": {
+"name": "Baby's Tears",
+"latin": [
+"Soleirolia soleirolii"
+]
+},
+"cissus-discolor": {
+"name": "Rex Begonia Vine",
+"latin": [
+"Cissus discolor"
+]
+},
+"dischidia": {
+"name": "Dischidia",
+"latin": [
+"Dischidia nummularia",
+"Dischidia ruscifolia"
+]
+},
+"english-ivy": {
+"name": "English Ivy",
+"latin": [
+"Hedera helix"
+]
+},
+"grape-ivy": {
+"name": "Grape Ivy",
+"latin": [
+"Cissus rhombifolia",
+"Cissus alata"
+]
+},
+"hoya-australis": {
+"name": "Hoya Australis",
+"latin": [
+"Hoya australis"
+]
+},
+"hoya-bella": {
+"name": "Hoya Bella",
+"latin": [
+"Hoya lanceolata subsp. bella"
+]
+},
+"hoya-callistophylla": {
+"name": "Hoya Callistophylla",
+"latin": [
+"Hoya callistophylla"
+]
+},
+"hoya-compacta": {
+"name": "Hoya Compacta",
+"latin": [
+"Hoya carnosa"
+]
+},
+"hoya-cumingiana": {
+"name": "Hoya Cumingiana",
+"latin": [
+"Hoya cumingiana"
+]
+},
+"hoya-curtisii": {
+"name": "Hoya Curtisii",
+"latin": [
+"Hoya curtisii"
+]
+},
+"hoya-krimson-queen": {
+"name": "Hoya Krimson Queen",
+"latin": [
+"Hoya carnosa"
+]
+},
+"hoya-linearis": {
+"name": "Hoya Linearis",
+"latin": [
+"Hoya linearis"
+]
+},
+"hoya-mathilde": {
+"name": "Hoya Mathilde",
+"latin": [
+"Hoya mathilde"
+]
+},
+"hoya-obovata": {
+"name": "Hoya Obovata",
+"latin": [
+"Hoya obovata"
+]
+},
+"hoya-pubicalyx": {
+"name": "Hoya Pubicalyx",
+"latin": [
+"Hoya pubicalyx"
+]
+},
+"hoya-wayetii": {
+"name": "Hoya Wayetii",
+"latin": [
+"Hoya wayetii"
+]
+},
+"philodendron-brasil": {
+"name": "Philodendron Brasil",
+"latin": [
+"Philodendron hederaceum"
+]
+},
+"purple-passion-plant": {
+"name": "Purple Passion Plant",
+"latin": [
+"Gynura aurantiaca",
+"Gynura sarmentosa"
+]
+},
+"scindapsus": {
+"name": "Scindapsus",
+"latin": [
+"Scindapsus pictus",
+"Scindapsus treubii"
+]
+},
+"scindapsus-pictus": {
+"name": "Satin Pothos",
+"latin": [
+"Scindapsus pictus"
+]
+},
+"swedish-ivy": {
+"name": "Swedish Ivy",
+"latin": [
+"Plectranthus verticillatus",
+"Plectranthus oertendahlii",
+"Plectranthus australis"
+]
+},
+"tradescantia": {
+"name": "Tradescantia",
+"latin": [
+"Tradescantia zebrina",
+"Tradescantia pallida",
+"Tradescantia fluminensis",
+"Tradescantia spathacea"
+]
+},
+"tradescantia-nanouk": {
+"name": "Tradescantia Nanouk",
+"latin": [
+"Tradescantia"
+]
+},
+"tradescantia-purple-heart": {
+"name": "Purple Heart",
+"latin": [
+"Tradescantia pallida"
+]
+},
+"vines-trailing": {
+"name": "Vines & Trailing Plants",
+"latin": [
+"Epipremnum aureum",
+"Hedera helix",
+"Tradescantia",
+"Hoya",
+"Ceropegia woodii"
+]
+},
+"ficus-altissima": {
+"name": "Ficus Altissima",
+"latin": [
+"Ficus altissima"
+]
+},
+"ficus-audrey": {
+"name": "Ficus Audrey",
+"latin": [
+"Ficus benghalensis"
+]
+},
+"ficus-benjamina": {
+"name": "Weeping Fig",
+"latin": [
+"Ficus benjamina"
+]
+},
+"ficus-elastica-tineke": {
+"name": "Ficus Tineke",
+"latin": [
+"Ficus elastica"
+]
+},
+"ficus-microcarpa": {
+"name": "Chinese Banyan",
+"latin": [
+"Ficus microcarpa"
+]
+},
+"fiddle-leaf-fig": {
+"name": "Fiddle-Leaf Fig",
+"latin": [
+"Ficus lyrata"
+]
+},
+"rubber-plant": {
+"name": "Rubber Plant",
+"latin": [
+"Ficus elastica"
+]
+},
+"rubber-plant-burgundy": {
+"name": "Burgundy Rubber Plant",
+"latin": [
+"Ficus elastica"
+]
+},
+"rubber-plant-ruby": {
+"name": "Ruby Rubber Plant",
+"latin": [
+"Ficus elastica"
+]
+},
+"bird-of-paradise": {
+"name": "Bird of Paradise",
+"latin": [
+"Strelitzia reginae",
+"Strelitzia nicolai"
+]
+},
+"bird-of-paradise-white": {
+"name": "White Bird of Paradise",
+"latin": [
+"Strelitzia nicolai"
+]
+},
+"bonsai": {
+"name": "Bonsai",
+"latin": [
+"Juniperus",
+"Ficus",
+"Acer",
+"Pinus"
+]
+},
+"coleus": {
+"name": "Coleus",
+"latin": [
+"Coleus scutellarioides"
+]
+},
+"cordyline": {
+"name": "Cordyline",
+"latin": [
+"Cordyline fruticosa",
+"Cordyline australis"
+]
+},
+"corpse-flower": {
+"name": "Corpse Flower",
+"latin": [
+"Amorphophallus titanum"
+]
+},
+"croton": {
+"name": "Croton",
+"latin": [
+"Codiaeum variegatum"
+]
+},
+"croton-mammy": {
+"name": "Croton Mammy",
+"latin": [
+"Codiaeum variegatum"
+]
+},
+"cycads": {
+"name": "Cycads",
+"latin": [
+"Cycas revoluta",
+"Zamia",
+"Dioon",
+"Macrozamia"
+]
+},
+"fatsia": {
+"name": "Fatsia",
+"latin": [
+"Fatsia japonica"
+]
+},
+"geogenanthus": {
+"name": "Geogenanthus",
+"latin": [
+"Geogenanthus ciliatus"
+]
+},
+"heliconia": {
+"name": "Heliconia",
+"latin": [
+"Heliconia rostrata",
+"Heliconia psittacorum",
+"Heliconia bihai",
+"Heliconia caribaea"
+]
+},
+"lemon-cypress": {
+"name": "Lemon Cypress",
+"latin": [
+"Cupressus macrocarpa"
+]
+},
+"lucky-bamboo": {
+"name": "Lucky Bamboo",
+"latin": [
+"Dracaena sanderiana"
+]
+},
+"money-tree": {
+"name": "Money Tree",
+"latin": [
+"Pachira aquatica"
+]
+},
+"nerve-plant": {
+"name": "Nerve Plant",
+"latin": [
+"Fittonia albivenis",
+"Fittonia verschaffeltii"
+]
+},
+"norfolk-island-pine": {
+"name": "Norfolk Island Pine",
+"latin": [
+"Araucaria heterophylla"
+]
+},
+"oxalis": {
+"name": "Oxalis (Shamrock Plant)",
+"latin": [
+"Oxalis triangularis",
+"Oxalis regnellii"
+]
+},
+"oxalis-triangularis": {
+"name": "Purple Shamrock",
+"latin": [
+"Oxalis triangularis"
+]
+},
+"peperomia": {
+"name": "Peperomia",
+"latin": [
+"Peperomia obtusifolia",
+"Peperomia caperata",
+"Peperomia argyreia"
+]
+},
+"peperomia-caperata": {
+"name": "Emerald Ripple",
+"latin": [
+"Peperomia caperata"
+]
+},
+"peperomia-obtusifolia": {
+"name": "Baby Rubber Plant",
+"latin": [
+"Peperomia obtusifolia"
+]
+},
+"peperomia-rosso": {
+"name": "Peperomia Rosso",
+"latin": [
+"Peperomia caperata"
+]
+},
+"peperomia-watermelon": {
+"name": "Peperomia Watermelon",
+"latin": [
+"Peperomia argyreia"
+]
+},
+"pilea": {
+"name": "Pilea",
+"latin": [
+"Pilea peperomioides",
+"Pilea cadierei",
+"Pilea involucrata"
+]
+},
+"pilea-chinese-money-plant": {
+"name": "Chinese Money Plant",
+"latin": [
+"Pilea peperomioides"
+]
+},
+"pilea-involucrata": {
+"name": "Friendship Plant",
+"latin": [
+"Pilea involucrata"
+]
+},
+"podocarpus": {
+"name": "Buddhist Pine",
+"latin": [
+"Podocarpus macrophyllus",
+"Podocarpus henkelii"
+]
+},
+"polka-dot-plant": {
+"name": "Polka Dot Plant",
+"latin": [
+"Hypoestes phyllostachya"
+]
+},
+"welwitschia": {
+"name": "Welwitschia",
+"latin": [
+"Welwitschia mirabilis"
+]
+},
+"acacia": {
+"name": "Acacia",
+"latin": [
+"Vachellia tortilis",
+"Acacia pycnantha",
+"Acacia dealbata",
+"Senegalia senegal"
+]
+},
+"ash": {
+"name": "Ash",
+"latin": [
+"Fraxinus excelsior",
+"Fraxinus americana",
+"Fraxinus pennsylvanica"
+]
+},
+"aspen": {
+"name": "Aspen",
+"latin": [
+"Populus tremuloides",
+"Populus tremula"
+]
+},
+"bald-cypress": {
+"name": "Bald Cypress",
+"latin": [
+"Taxodium distichum"
+]
+},
+"banyan": {
+"name": "Banyan Tree",
+"latin": [
+"Ficus benghalensis",
+"Ficus macrophylla",
+"Ficus citrifolia"
+]
+},
+"baobab": {
+"name": "Baobab",
+"latin": [
+"Adansonia digitata",
+"Adansonia grandidieri",
+"Adansonia madagascariensis"
+]
+},
+"beech": {
+"name": "Beech",
+"latin": [
+"Fagus sylvatica",
+"Fagus grandifolia"
+]
+},
+"birch": {
+"name": "Birch",
+"latin": [
+"Betula papyrifera",
+"Betula nigra",
+"Betula pendula",
+"Betula alleghaniensis"
+]
+},
+"black-locust": {
+"name": "Black Locust",
+"latin": [
+"Robinia pseudoacacia",
+"Robinia hispida"
+]
+},
+"bodhi-tree": {
+"name": "Bodhi Tree",
+"latin": [
+"Ficus religiosa"
+]
+},
+"bristlecone-pine": {
+"name": "Bristlecone Pine",
+"latin": [
+"Pinus longaeva",
+"Pinus aristata"
+]
+},
+"camphor-tree": {
+"name": "Camphor Tree",
+"latin": [
+"Cinnamomum camphora"
+]
+},
+"catalpa": {
+"name": "Catalpa",
+"latin": [
+"Catalpa bignonioides",
+"Catalpa speciosa"
+]
+},
+"cedar": {
+"name": "Cedar",
+"latin": [
+"Cedrus libani",
+"Cedrus deodara",
+"Cedrus atlantica"
+]
+},
+"cherry-blossom": {
+"name": "Flowering Cherry",
+"latin": [
+"Prunus serrulata"
+]
+},
+"chinese-elm": {
+"name": "Chinese Elm",
+"latin": [
+"Ulmus parvifolia"
+]
+},
+"citrus-trees": {
+"name": "Citrus Trees",
+"latin": [
+"Citrus limon",
+"Citrus sinensis",
+"Citrus × aurantifolia",
+"Citrus reticulata"
+]
+},
+"coast-redwood": {
+"name": "Coast Redwood",
+"latin": [
+"Sequoia sempervirens"
+]
+},
+"conifers": {
+"name": "Conifers",
+"latin": [
+"Pinus",
+"Picea",
+"Abies",
+"Cedrus",
+"Juniperus"
+]
+},
+"crabapple": {
+"name": "Crabapple",
+"latin": [
+"Malus"
+]
+},
+"crepe-myrtle": {
+"name": "Crepe Myrtle",
+"latin": [
+"Lagerstroemia indica"
+]
+},
+"dawn-redwood": {
+"name": "Dawn Redwood",
+"latin": [
+"Metasequoia glyptostroboides"
+]
+},
+"deciduous-trees": {
+"name": "Deciduous Trees",
+"latin": [
+"Acer",
+"Quercus",
+"Betula",
+"Fraxinus",
+"Ulmus"
+]
+},
+"desert-trees": {
+"name": "Desert Trees",
+"latin": [
+"Prosopis",
+"Acacia",
+"Parkinsonia",
+"Olneya"
+]
+},
+"dogwood": {
+"name": "Dogwood",
+"latin": [
+"Cornus florida",
+"Cornus kousa",
+"Cornus nuttallii",
+"Cornus mas",
+"Cornus sericea"
+]
+},
+"dragon-blood-tree": {
+"name": "Dragon Blood Tree",
+"latin": [
+"Dracaena cinnabari"
+]
+},
+"elm": {
+"name": "Elm",
+"latin": [
+"Ulmus americana",
+"Ulmus parvifolia"
+]
+},
+"eucalyptus": {
+"name": "Eucalyptus",
+"latin": [
+"Eucalyptus gunnii",
+"Eucalyptus cinerea",
+"Eucalyptus pauciflora subsp. niphophila",
+"Eucalyptus deglupta"
+]
+},
+"evergreen-trees": {
+"name": "Evergreen Trees",
+"latin": [
+"Magnolia grandiflora",
+"Quercus virginiana",
+"Ilex opaca",
+"Olea europaea",
+"Cinnamomum camphora",
+"Eucalyptus"
+]
+},
+"fir": {
+"name": "Fir",
+"latin": [
+"Abies balsamea",
+"Abies nordmanniana",
+"Abies concolor",
+"Abies procera"
+]
+},
+"fruit-trees": {
+"name": "Fruit Trees",
+"latin": [
+"Malus domestica",
+"Prunus persica",
+"Pyrus",
+"Prunus avium"
+]
+},
+"giant-sequoia": {
+"name": "Giant Sequoia",
+"latin": [
+"Sequoiadendron giganteum"
+]
+},
+"ginkgo": {
+"name": "Ginkgo",
+"latin": [
+"Ginkgo biloba"
+]
+},
+"hawthorn": {
+"name": "Hawthorn",
+"latin": [
+"Crataegus monogyna",
+"Crataegus laevigata",
+"Crataegus phaenopyrum",
+"Crataegus pinnatifida",
+"Crataegus crus-galli"
+]
+},
+"hornbeam": {
+"name": "Hornbeam",
+"latin": [
+"Carpinus betulus"
+]
+},
+"horse-chestnut": {
+"name": "Horse Chestnut",
+"latin": [
+"Aesculus hippocastanum",
+"Aesculus × carnea",
+"Aesculus pavia",
+"Aesculus glabra",
+"Aesculus parviflora"
+]
+},
+"italian-cypress": {
+"name": "Italian Cypress",
+"latin": [
+"Cupressus sempervirens"
+]
+},
+"jacaranda": {
+"name": "Jacaranda",
+"latin": [
+"Jacaranda mimosifolia"
+]
+},
+"japanese-maple": {
+"name": "Japanese Maple",
+"latin": [
+"Acer palmatum"
+]
+},
+"joshua-tree": {
+"name": "Joshua Tree",
+"latin": [
+"Yucca brevifolia"
+]
+},
+"kapok-tree": {
+"name": "Kapok Tree",
+"latin": [
+"Ceiba pentandra"
+]
+},
+"larch": {
+"name": "Larch",
+"latin": [
+"Larix decidua",
+"Larix kaempferi",
+"Larix laricina"
+]
+},
+"linden": {
+"name": "Linden",
+"latin": [
+"Tilia cordata",
+"Tilia platyphyllos",
+"Tilia × europaea",
+"Tilia americana"
+]
+},
+"magnolia": {
+"name": "Magnolia",
+"latin": [
+"Magnolia grandiflora",
+"Magnolia × soulangeana",
+"Magnolia stellata",
+"Magnolia liliiflora"
+]
+},
+"magnolia-stellata": {
+"name": "Star Magnolia",
+"latin": [
+"Magnolia stellata"
+]
+},
+"mangrove": {
+"name": "Mangrove",
+"latin": [
+"Rhizophora mangle",
+"Avicennia germinans",
+"Laguncularia racemosa"
+]
+},
+"maple": {
+"name": "Maple",
+"latin": [
+"Acer saccharum",
+"Acer rubrum",
+"Acer palmatum",
+"Acer platanoides",
+"Acer saccharinum"
+]
+},
+"monkey-puzzle-tree": {
+"name": "Monkey Puzzle Tree",
+"latin": [
+"Araucaria araucana",
+"Araucaria heterophylla"
+]
+},
+"moringa": {
+"name": "Moringa",
+"latin": [
+"Moringa oleifera"
+]
+},
+"neem": {
+"name": "Neem Tree",
+"latin": [
+"Azadirachta indica"
+]
+},
+"oak": {
+"name": "Oak",
+"latin": [
+"Quercus rubra",
+"Quercus alba",
+"Quercus virginiana",
+"Quercus palustris",
+"Quercus robur"
+]
+},
+"pine": {
+"name": "Pine",
+"latin": [
+"Pinus sylvestris",
+"Pinus strobus",
+"Pinus ponderosa",
+"Pinus mugo",
+"Pinus nigra"
+]
+},
+"plum-blossom": {
+"name": "Plum Blossom",
+"latin": [
+"Prunus mume"
+]
+},
+"plumeria": {
+"name": "Plumeria",
+"latin": [
+"Plumeria rubra",
+"Plumeria obtusa"
+]
+},
+"poplar": {
+"name": "Poplar",
+"latin": [
+"Populus nigra",
+"Populus deltoides",
+"Populus tremula",
+"Populus alba"
+]
+},
+"redbud": {
+"name": "Redbud",
+"latin": [
+"Cercis canadensis"
+]
+},
+"redbud-chinese": {
+"name": "Chinese Redbud",
+"latin": [
+"Cercis chinensis"
+]
+},
+"river-birch": {
+"name": "River Birch",
+"latin": [
+"Betula nigra"
+]
+},
+"royal-poinciana": {
+"name": "Royal Poinciana",
+"latin": [
+"Delonix regia",
+"Delonix regia var. flavida"
+]
+},
+"serviceberry": {
+"name": "Serviceberry",
+"latin": [
+"Amelanchier"
+]
+},
+"silk-tree": {
+"name": "Silk Tree",
+"latin": [
+"Albizia julibrissin"
+]
+},
+"smoke-tree": {
+"name": "Smoke Tree",
+"latin": [
+"Cotinus coggygria"
+]
+},
+"spruce": {
+"name": "Spruce",
+"latin": [
+"Picea abies",
+"Picea pungens",
+"Picea glauca",
+"Picea engelmannii"
+]
+},
+"sweetgum": {
+"name": "Sweetgum",
+"latin": [
+"Liquidambar styraciflua"
+]
+},
+"sycamore": {
+"name": "Sycamore",
+"latin": [
+"Platanus × hispanica",
+"Platanus occidentalis",
+"Platanus orientalis"
+]
+},
+"tulip-tree": {
+"name": "Tulip Tree",
+"latin": [
+"Liriodendron tulipifera"
+]
+},
+"weeping-willow": {
+"name": "Weeping Willow",
+"latin": [
+"Salix babylonica",
+"Salix × sepulcralis",
+"Salix alba"
+]
+},
+"willow": {
+"name": "Willows",
+"latin": [
+"Salix alba",
+"Salix caprea",
+"Salix matsudana",
+"Salix integra",
+"Salix babylonica"
+]
+},
+"windmill-palm": {
+"name": "Windmill Palm",
+"latin": [
+"Trachycarpus fortunei"
+]
+},
+"wollemi-pine": {
+"name": "Wollemi Pine",
+"latin": [
+"Wollemia nobilis"
+]
+},
+"abelia": {
+"name": "Abelia",
+"latin": [
+"Abelia × grandiflora"
+]
+},
+"arborvitae": {
+"name": "Arborvitae",
+"latin": [
+"Thuja occidentalis",
+"Thuja plicata"
+]
+},
+"azaleas": {
+"name": "Azaleas",
+"latin": [
+"Rhododendron indicum",
+"Rhododendron kiusianum"
+]
+},
+"barberry": {
+"name": "Barberry",
+"latin": [
+"Berberis thunbergii"
+]
+},
+"beautyberry": {
+"name": "Beautyberry",
+"latin": [
+"Callicarpa americana",
+"Callicarpa bodinieri var. giraldii",
+"Callicarpa dichotoma",
+"Callicarpa japonica"
+]
+},
+"bottlebrush": {
+"name": "Bottlebrush",
+"latin": [
+"Callistemon citrinus",
+"Callistemon viminalis",
+"Melaleuca"
+]
+},
+"boxwood": {
+"name": "Boxwood",
+"latin": [
+"Buxus sempervirens",
+"Buxus microphylla",
+"Buxus sinica"
+]
+},
+"burning-bush": {
+"name": "Burning Bush",
+"latin": [
+"Euonymus alatus"
+]
+},
+"butterfly-bush": {
+"name": "Butterfly Bush",
+"latin": [
+"Buddleja davidii"
+]
+},
+"camellia": {
+"name": "Camellia",
+"latin": [
+"Camellia japonica",
+"Camellia sinensis",
+"Camellia sasanqua"
+]
+},
+"caryopteris": {
+"name": "Caryopteris",
+"latin": [
+"Caryopteris × clandonensis"
+]
+},
+"cold-hardy-evergreens": {
+"name": "Cold-Hardy Evergreens",
+"latin": [
+"Buxus",
+"Ilex",
+"Taxus",
+"Juniperus",
+"Thuja"
+]
+},
+"cotoneaster": {
+"name": "Cotoneaster",
+"latin": [
+"Cotoneaster horizontalis",
+"Cotoneaster dammeri"
+]
+},
+"daphne": {
+"name": "Daphne",
+"latin": [
+"Daphne odora",
+"Daphne × burkwoodii",
+"Daphne mezereum",
+"Daphne cneorum"
+]
+},
+"euonymus": {
+"name": "Euonymus",
+"latin": [
+"Euonymus japonicus",
+"Euonymus fortunei",
+"Euonymus alatus",
+"Euonymus europaeus"
+]
+},
+"evergreen-shrubs": {
+"name": "Evergreen Shrubs",
+"latin": [
+"Buxus",
+"Ligustrum",
+"Ilex",
+"Taxus",
+"Camellia"
+]
+},
+"flowering-quince": {
+"name": "Flowering Quince",
+"latin": [
+"Chaenomeles speciosa",
+"Chaenomeles japonica",
+"Chaenomeles × superba"
+]
+},
+"flowering-shrubs": {
+"name": "Flowering Shrubs",
+"latin": [
+"Hydrangea",
+"Rhododendron",
+"Syringa",
+"Forsythia"
+]
+},
+"forsythia": {
+"name": "Forsythia",
+"latin": [
+"Forsythia × intermedia",
+"Forsythia suspensa"
+]
+},
+"heather": {
+"name": "Heather",
+"latin": [
+"Calluna vulgaris"
+]
+},
+"holly": {
+"name": "Holly",
+"latin": [
+"Ilex"
+]
+},
+"hydrangeas": {
+"name": "Hydrangeas",
+"latin": [
+"Hydrangea macrophylla",
+"Hydrangea paniculata",
+"Hydrangea arborescens",
+"Hydrangea quercifolia"
+]
+},
+"juniper": {
+"name": "Juniper",
+"latin": [
+"Juniperus horizontalis",
+"Juniperus chinensis",
+"Juniperus virginiana",
+"Juniperus scopulorum"
+]
+},
+"knockout-rose": {
+"name": "Knock Out Rose",
+"latin": [
+"Rosa"
+]
+},
+"lavender": {
+"name": "Lavender",
+"latin": [
+"Lavandula angustifolia",
+"Lavandula stoechas",
+"Lavandula × intermedia"
+]
+},
+"leadplant": {
+"name": "Leadplant",
+"latin": [
+"Amorpha canescens"
+]
+},
+"lilac": {
+"name": "Lilac",
+"latin": [
+"Syringa vulgaris",
+"Syringa × persica",
+"Syringa reticulata"
+]
+},
+"limelight-hydrangea": {
+"name": "Limelight Hydrangea",
+"latin": [
+"Hydrangea paniculata"
+]
+},
+"loropetalum": {
+"name": "Loropetalum",
+"latin": [
+"Loropetalum chinense"
+]
+},
+"mahonia": {
+"name": "Mahonia",
+"latin": [
+"Mahonia aquifolium",
+"Mahonia × media",
+"Mahonia eurybracteata",
+"Mahonia japonica",
+"Mahonia repens"
+]
+},
+"mock-orange": {
+"name": "Mock Orange",
+"latin": [
+"Philadelphus coronarius",
+"Philadelphus × virginalis",
+"Philadelphus lewisii"
+]
+},
+"mountain-laurel": {
+"name": "Mountain Laurel",
+"latin": [
+"Kalmia latifolia"
+]
+},
+"nandina": {
+"name": "Nandina",
+"latin": [
+"Nandina domestica"
+]
+},
+"ninebark": {
+"name": "Ninebark",
+"latin": [
+"Physocarpus opulifolius"
+]
+},
+"oleander": {
+"name": "Oleander",
+"latin": [
+"Nerium oleander"
+]
+},
+"osmanthus": {
+"name": "Osmanthus",
+"latin": [
+"Osmanthus fragrans",
+"Osmanthus × fortunei"
+]
+},
+"photinia": {
+"name": "Photinia",
+"latin": [
+"Photinia × fraseri",
+"Photinia serratifolia",
+"Photinia glabra"
+]
+},
+"pieris": {
+"name": "Pieris",
+"latin": [
+"Pieris japonica"
+]
+},
+"plumbago": {
+"name": "Plumbago",
+"latin": [
+"Plumbago auriculata"
+]
+},
+"privet": {
+"name": "Privet",
+"latin": [
+"Ligustrum vulgare",
+"Ligustrum ovalifolium",
+"Ligustrum japonicum",
+"Ligustrum lucidum"
+]
+},
+"pyracantha": {
+"name": "Firethorn",
+"latin": [
+"Pyracantha coccinea",
+"Pyracantha angustifolia"
+]
+},
+"rhododendrons": {
+"name": "Rhododendrons",
+"latin": [
+"Rhododendron catawbiense",
+"Rhododendron maximum",
+"Rhododendron yakushimanum"
+]
+},
+"rose-of-sharon": {
+"name": "Rose of Sharon",
+"latin": [
+"Hibiscus syriacus"
+]
+},
+"roses": {
+"name": "Roses",
+"latin": [
+"Rosa",
+"Climbing roses"
+]
+},
+"russian-sage": {
+"name": "Russian Sage",
+"latin": [
+"Salvia yangii"
+]
+},
+"spirea": {
+"name": "Spirea",
+"latin": [
+"Spiraea japonica",
+"Spiraea prunifolia"
+]
+},
+"tree-peony": {
+"name": "Tree Peony",
+"latin": [
+"Paeonia suffruticosa",
+"Paeonia rockii",
+"Paeonia × lemoinei"
+]
+},
+"viburnum": {
+"name": "Viburnum",
+"latin": [
+"Viburnum opulus",
+"Viburnum dentatum",
+"Viburnum plicatum",
+"Viburnum carlesii"
+]
+},
+"weigela": {
+"name": "Weigela",
+"latin": [
+"Weigela florida"
+]
+},
+"wintersweet": {
+"name": "Wintersweet",
+"latin": [
+"Chimonanthus praecox"
+]
+},
+"witch-hazel": {
+"name": "Witch Hazel",
+"latin": [
+"Hamamelis virginiana",
+"Hamamelis × intermedia",
+"Hamamelis mollis"
+]
+},
+"yew": {
+"name": "Yew",
+"latin": [
+"Taxus baccata",
+"Taxus cuspidata",
+"Taxus × media"
+]
+},
+"agapanthus": {
+"name": "Agapanthus",
+"latin": [
+"Agapanthus africanus",
+"Agapanthus praecox"
+]
+},
+"agastache": {
+"name": "Agastache",
+"latin": [
+"Agastache foeniculum",
+"Agastache rupestris",
+"Agastache aurantiaca"
+]
+},
+"alstroemeria": {
+"name": "Alstroemeria",
+"latin": [
+"Alstroemeria aurea",
+"Alstroemeria psittacina"
+]
+},
+"asters": {
+"name": "Asters",
+"latin": [
+"Symphyotrichum novae-angliae",
+"Symphyotrichum novi-belgii",
+"Callistephus"
+]
+},
+"astilbe": {
+"name": "Astilbe",
+"latin": [
+"Astilbe × arendsii"
+]
+},
+"bee-balm": {
+"name": "Bee Balm",
+"latin": [
+"Monarda didyma"
+]
+},
+"black-eyed-susan": {
+"name": "Black-Eyed Susan",
+"latin": [
+"Rudbeckia hirta",
+"Rudbeckia fulgida",
+"Rudbeckia laciniata",
+"Rudbeckia triloba"
+]
+},
+"blazing-star": {
+"name": "Blazing Star",
+"latin": [
+"Liatris spicata"
+]
+},
+"bleeding-heart": {
+"name": "Bleeding Heart",
+"latin": [
+"Lamprocapnos spectabilis"
+]
+},
+"butterfly-weed": {
+"name": "Butterfly Weed",
+"latin": [
+"Asclepias tuberosa"
+]
+},
+"campanula-garden": {
+"name": "Canterbury Bells",
+"latin": [
+"Campanula medium",
+"Campanula persicifolia",
+"Campanula lactiflora",
+"Campanula glomerata"
+]
+},
+"catmint": {
+"name": "Catmint",
+"latin": [
+"Nepeta × faassenii"
+]
+},
+"chrysanthemums": {
+"name": "Chrysanthemums",
+"latin": [
+"Chrysanthemum × morifolium",
+"Chrysanthemum indicum"
+]
+},
+"columbine": {
+"name": "Columbine",
+"latin": [
+"Aquilegia vulgaris"
+]
+},
+"common-milkweed": {
+"name": "Common Milkweed",
+"latin": [
+"Asclepias syriaca"
+]
+},
+"compass-plant": {
+"name": "Compass Plant",
+"latin": [
+"Silphium laciniatum"
+]
+},
+"coreopsis": {
+"name": "Coreopsis",
+"latin": [
+"Coreopsis grandiflora",
+"Coreopsis tinctoria"
+]
+},
+"creeping-thyme": {
+"name": "Creeping Thyme",
+"latin": [
+"Thymus serpyllum"
+]
+},
+"culvers-root": {
+"name": "Culver's Root",
+"latin": [
+"Veronicastrum virginicum"
+]
+},
+"daisies": {
+"name": "Daisies",
+"latin": [
+"Leucanthemum vulgare",
+"Leucanthemum × superbum",
+"Gerbera",
+"Bellis perennis",
+"Argyranthemum"
+]
+},
+"daylilies": {
+"name": "Daylilies",
+"latin": [
+"Hemerocallis fulva"
+]
+},
+"deer-fern": {
+"name": "Deer Fern",
+"latin": [
+"Blechnum spicant"
+]
+},
+"delphinium": {
+"name": "Delphinium",
+"latin": [
+"Delphinium elatum"
+]
+},
+"dianthus": {
+"name": "Dianthus",
+"latin": [
+"Dianthus plumarius"
+]
+},
+"dianthus-carnation": {
+"name": "Carnation",
+"latin": [
+"Dianthus caryophyllus"
+]
+},
+"echinacea": {
+"name": "Echinacea",
+"latin": [
+"Echinacea purpurea",
+"Echinacea pallida",
+"Echinacea angustifolia"
+]
+},
+"false-indigo": {
+"name": "False Indigo",
+"latin": [
+"Baptisia australis",
+"Baptisia tinctoria",
+"Baptisia alba"
+]
+},
+"field-scabious": {
+"name": "Field Scabious",
+"latin": [
+"Knautia arvensis"
+]
+},
+"foxglove": {
+"name": "Foxglove",
+"latin": [
+"Digitalis purpurea"
+]
+},
+"gaillardia": {
+"name": "Gaillardia",
+"latin": [
+"Gaillardia × grandiflora",
+"Gaillardia pulchella",
+"Gaillardia aristata"
+]
+},
+"gaura": {
+"name": "Gaura",
+"latin": [
+"Oenothera lindheimeri"
+]
+},
+"goldenrod": {
+"name": "Goldenrod",
+"latin": [
+"Solidago speciosa",
+"Solidago rugosa",
+"Solidago canadensis",
+"Solidago sempervirens"
+]
+},
+"great-mullein": {
+"name": "Great Mullein",
+"latin": [
+"Verbascum thapsus"
+]
+},
+"hardy-geranium": {
+"name": "Hardy Geranium",
+"latin": [
+"Geranium"
+]
+},
+"hardy-hibiscus": {
+"name": "Hardy Hibiscus",
+"latin": [
+"Hibiscus moscheutos",
+"Hibiscus coccineus"
+]
+},
+"helenium": {
+"name": "Sneezeweed",
+"latin": [
+"Helenium autumnale"
+]
+},
+"hellebore": {
+"name": "Hellebore",
+"latin": [
+"Helleborus orientalis",
+"Helleborus niger",
+"Helleborus × hybridus",
+"Helleborus foetidus"
+]
+},
+"herbaceous-perennials": {
+"name": "Herbaceous Perennials",
+"latin": [
+"Hemerocallis",
+"Hosta",
+"Echinacea",
+"Rudbeckia",
+"Salvia"
+]
+},
+"heuchera": {
+"name": "Heuchera",
+"latin": [
+"Heuchera villosa"
+]
+},
+"hollyhock": {
+"name": "Hollyhock",
+"latin": [
+"Alcea rosea"
+]
+},
+"hostas": {
+"name": "Hostas",
+"latin": [
+"Hosta"
+]
+},
+"irises": {
+"name": "Irises",
+"latin": [
+"Iris germanica",
+"Iris sibirica",
+"Iris ensata",
+"Iris reticulata",
+"Iris pseudacorus"
+]
+},
+"ironweed": {
+"name": "Ironweed",
+"latin": [
+"Vernonia noveboracensis"
+]
+},
+"japanese-anemone": {
+"name": "Japanese Anemone",
+"latin": [
+"Eriocapitella hupehensis",
+"Eriocapitella × hybrida",
+"Eriocapitella tomentosa"
+]
+},
+"japanese-painted-fern": {
+"name": "Japanese Painted Fern",
+"latin": [
+"Athyrium niponicum"
+]
+},
+"joe-pye-weed": {
+"name": "Joe Pye Weed",
+"latin": [
+"Eutrochium purpureum"
+]
+},
+"kniphofia": {
+"name": "Red Hot Poker",
+"latin": [
+"Kniphofia uvaria",
+"Kniphofia rooperi"
+]
+},
+"lantana": {
+"name": "Lantana",
+"latin": [
+"Lantana camara"
+]
+},
+"lily-of-the-valley": {
+"name": "Lily of the Valley",
+"latin": [
+"Convallaria majalis"
+]
+},
+"lupine": {
+"name": "Lupine",
+"latin": [
+"Lupinus"
+]
+},
+"maximilian-sunflower": {
+"name": "Maximilian Sunflower",
+"latin": [
+"Helianthus maximiliani"
+]
+},
+"meadow-cranesbill": {
+"name": "Meadow Cranesbill",
+"latin": [
+"Geranium pratense"
+]
+},
+"meadow-sage": {
+"name": "Meadow Sage",
+"latin": [
+"Salvia pratensis"
+]
+},
+"mexican-hat": {
+"name": "Mexican Hat",
+"latin": [
+"Ratibida columnifera"
+]
+},
+"new-england-aster": {
+"name": "New England Aster",
+"latin": [
+"Symphyotrichum novae-angliae"
+]
+},
+"oxeye-daisy": {
+"name": "Oxeye Daisy",
+"latin": [
+"Leucanthemum vulgare"
+]
+},
+"painted-daisy": {
+"name": "Painted Daisy",
+"latin": [
+"Tanacetum coccineum"
+]
+},
+"penstemon": {
+"name": "Penstemon",
+"latin": [
+"Penstemon digitalis"
+]
+},
+"peony": {
+"name": "Peony",
+"latin": [
+"Paeonia lactiflora",
+"Paeonia suffruticosa",
+"Paeonia officinalis",
+"Paeonia tenuifolia"
+]
+},
+"phlox": {
+"name": "Phlox",
+"latin": [
+"Phlox paniculata"
+]
+},
+"poppy": {
+"name": "Poppy",
+"latin": [
+"Papaver rhoeas",
+"Papaver orientale",
+"Eschscholzia californica",
+"Papaver nudicaule"
+]
+},
+"prairie-coneflower": {
+"name": "Prairie Coneflower",
+"latin": [
+"Ratibida pinnata"
+]
+},
+"prairie-dock": {
+"name": "Prairie Dock",
+"latin": [
+"Silphium terebinthinaceum"
+]
+},
+"primrose": {
+"name": "Primrose",
+"latin": [
+"Primula vulgaris",
+"Primula × polyantha",
+"Primula veris",
+"Primula elatior",
+"Primula obconica"
+]
+},
+"rattlesnake-master": {
+"name": "Rattlesnake Master",
+"latin": [
+"Eryngium yuccifolium"
+]
+},
+"salvia": {
+"name": "Salvia",
+"latin": [
+"Salvia nemorosa",
+"Salvia × sylvestris",
+"Salvia guaranitica",
+"Salvia greggii",
+"Salvia farinacea",
+"Salvia splendens"
+]
+},
+"scabiosa": {
+"name": "Scabiosa",
+"latin": [
+"Scabiosa columbaria",
+"Scabiosa caucasica",
+"Scabiosa atropurpurea"
+]
+},
+"sedum-perennials": {
+"name": "Sedum (Perennials)",
+"latin": [
+"Hylotelephium spectabile",
+"Phedimus spurius"
+]
+},
+"shade-perennials": {
+"name": "Shade Perennials",
+"latin": [
+"Hosta",
+"Astilbe",
+"Helleborus",
+"Dicentra",
+"Pulmonaria"
+]
+},
+"shasta-daisy": {
+"name": "Shasta Daisy",
+"latin": [
+"Leucanthemum × superbum"
+]
+},
+"smooth-aster": {
+"name": "Smooth Blue Aster",
+"latin": [
+"Symphyotrichum laeve"
+]
+},
+"swamp-milkweed": {
+"name": "Swamp Milkweed",
+"latin": [
+"Asclepias incarnata"
+]
+},
+"sweet-william": {
+"name": "Sweet William",
+"latin": [
+"Dianthus barbatus"
+]
+},
+"thistle": {
+"name": "Globe Thistle",
+"latin": [
+"Echinops ritro",
+"Echinops bannaticus",
+"Cirsium",
+"Onopordum acanthium"
+]
+},
+"verbena": {
+"name": "Verbena",
+"latin": [
+"Verbena bonariensis",
+"Glandularia"
+]
+},
+"veronica": {
+"name": "Speedwell",
+"latin": [
+"Veronica spicata",
+"Veronica longifolia",
+"Veronica gentianoides"
+]
+},
+"vipers-bugloss": {
+"name": "Viper's Bugloss",
+"latin": [
+"Echium vulgare"
+]
+},
+"wild-bergamot": {
+"name": "Wild Bergamot",
+"latin": [
+"Monarda fistulosa"
+]
+},
+"yarrow": {
+"name": "Yarrow",
+"latin": [
+"Achillea millefolium",
+"Achillea filipendulina"
+]
+},
+"yellow-coneflower": {
+"name": "Yellow Coneflower",
+"latin": [
+"Echinacea paradoxa"
+]
+},
+"african-daisy": {
+"name": "African Daisy",
+"latin": [
+"Osteospermum ecklonis",
+"Osteospermum jucundum"
+]
+},
+"ageratum": {
+"name": "Ageratum",
+"latin": [
+"Ageratum houstonianum"
+]
+},
+"alyssum": {
+"name": "Alyssum",
+"latin": [
+"Lobularia maritima"
+]
+},
+"angelonia": {
+"name": "Angelonia",
+"latin": [
+"Angelonia angustifolia"
+]
+},
+"bacopa": {
+"name": "Bacopa",
+"latin": [
+"Chaenostoma cordatum"
+]
+},
+"begonia": {
+"name": "Begonia",
+"latin": [
+"Begonia × semperflorens-cultorum",
+"Begonia × tuberhybrida",
+"Begonia boliviensis",
+"Begonia rex"
+]
+},
+"begonia-wax": {
+"name": "Wax Begonia",
+"latin": [
+"Begonia × semperflorens-cultorum"
+]
+},
+"calendula": {
+"name": "Calendula",
+"latin": [
+"Calendula officinalis"
+]
+},
+"calibrachoa": {
+"name": "Calibrachoa",
+"latin": [
+"Calibrachoa × hybrida"
+]
+},
+"celosia": {
+"name": "Celosia",
+"latin": [
+"Celosia argentea var. cristata",
+"Celosia argentea var. plumosa",
+"Celosia spicata"
+]
+},
+"cleome": {
+"name": "Cleome",
+"latin": [
+"Cleome houtteana"
+]
+},
+"cool-season-annuals": {
+"name": "Cool Season Annuals",
+"latin": [
+"Viola × wittrockiana",
+"Calendula",
+"Primula",
+"Dianthus"
+]
+},
+"cosmos": {
+"name": "Cosmos",
+"latin": [
+"Cosmos bipinnatus",
+"Cosmos sulphureus",
+"Cosmos atrosanguineus"
+]
+},
+"dahlia-annual": {
+"name": "Annual Dahlia",
+"latin": [
+"Dahlia pinnata"
+]
+},
+"dianthus-annual": {
+"name": "China Pink",
+"latin": [
+"Dianthus chinensis"
+]
+},
+"dusty-miller": {
+"name": "Dusty Miller",
+"latin": [
+"Jacobaea maritima",
+"Centaurea cineraria",
+"Silene coronaria"
+]
+},
+"european-cornflower": {
+"name": "Cornflower",
+"latin": [
+"Centaurea cyanus"
+]
+},
+"forget-me-not": {
+"name": "Forget-Me-Not",
+"latin": [
+"Myosotis sylvatica",
+"Myosotis scorpioides",
+"Myosotis alpestris"
+]
+},
+"four-o-clock": {
+"name": "Four O'Clock",
+"latin": [
+"Mirabilis jalapa"
+]
+},
+"fuchsia": {
+"name": "Fuchsia",
+"latin": [
+"Fuchsia magellanica",
+"Fuchsia × hybrida",
+"Fuchsia triphylla",
+"Fuchsia boliviana"
+]
+},
+"gazania": {
+"name": "Gazania",
+"latin": [
+"Gazania rigens",
+"Gazania linearis"
+]
+},
+"geraniums": {
+"name": "Geraniums",
+"latin": [
+"Pelargonium × hortorum",
+"Pelargonium peltatum",
+"Geranium"
+]
+},
+"gomphrena": {
+"name": "Globe Amaranth",
+"latin": [
+"Gomphrena globosa",
+"Gomphrena haageana",
+"Gomphrena pulchella"
+]
+},
+"impatiens": {
+"name": "Impatiens",
+"latin": [
+"Impatiens walleriana",
+"Impatiens balsamina",
+"Impatiens hawkeri"
+]
+},
+"larkspur": {
+"name": "Larkspur",
+"latin": [
+"Delphinium ajacis",
+"Delphinium consolida"
+]
+},
+"lisianthus": {
+"name": "Lisianthus",
+"latin": [
+"Eustoma grandiflorum"
+]
+},
+"lobelia": {
+"name": "Lobelia",
+"latin": [
+"Lobelia erinus"
+]
+},
+"madagascar-periwinkle": {
+"name": "Madagascar Periwinkle",
+"latin": [
+"Catharanthus roseus"
+]
+},
+"marigold-african": {
+"name": "African Marigold",
+"latin": [
+"Tagetes erecta"
+]
+},
+"marigolds": {
+"name": "Marigolds",
+"latin": [
+"Tagetes patula",
+"Tagetes erecta",
+"Tagetes tenuifolia",
+"Calendula"
+]
+},
+"nasturtium": {
+"name": "Nasturtium",
+"latin": [
+"Tropaeolum majus",
+"Tropaeolum minus",
+"Tropaeolum peregrinum"
+]
+},
+"nicotiana": {
+"name": "Nicotiana",
+"latin": [
+"Nicotiana alata",
+"Nicotiana sylvestris",
+"Nicotiana × sanderae",
+"Nicotiana langsdorffii",
+"Nicotiana mutabilis"
+]
+},
+"ornamental-kale": {
+"name": "Ornamental Kale",
+"latin": [
+"Brassica oleracea"
+]
+},
+"pansy": {
+"name": "Pansy",
+"latin": [
+"Viola × wittrockiana"
+]
+},
+"pentas": {
+"name": "Pentas",
+"latin": [
+"Pentas lanceolata"
+]
+},
+"petunia-grandiflora": {
+"name": "Grandiflora Petunia",
+"latin": [
+"Petunia × hybrida"
+]
+},
+"petunias": {
+"name": "Petunias",
+"latin": [
+"Petunia × hybrida",
+"Petunia integrifolia"
+]
+},
+"portulaca": {
+"name": "Moss Rose",
+"latin": [
+"Portulaca grandiflora"
+]
+},
+"snapdragon": {
+"name": "Snapdragon",
+"latin": [
+"Antirrhinum majus"
+]
+},
+"statice": {
+"name": "Statice",
+"latin": [
+"Limonium sinuatum",
+"Limonium perezii",
+"Limonium latifolium"
+]
+},
+"stock": {
+"name": "Stock",
+"latin": [
+"Matthiola incana",
+"Matthiola longipetala"
+]
+},
+"strawflower": {
+"name": "Strawflower",
+"latin": [
+"Xerochrysum bracteatum"
+]
+},
+"sunflower": {
+"name": "Sunflower",
+"latin": [
+"Helianthus annuus",
+"Helianthus debilis",
+"Helianthus maximiliani"
+]
+},
+"sweet-pea": {
+"name": "Sweet Pea",
+"latin": [
+"Lathyrus odoratus"
+]
+},
+"sweet-potato-vine": {
+"name": "Sweet Potato Vine",
+"latin": [
+"Ipomoea batatas"
+]
+},
+"verbena-hybrid": {
+"name": "Garden Verbena",
+"latin": [
+"Verbena × hybrida"
+]
+},
+"viola": {
+"name": "Viola",
+"latin": [
+"Viola tricolor"
+]
+},
+"warm-season-annuals": {
+"name": "Warm Season Annuals",
+"latin": [
+"Petunia",
+"Tagetes",
+"Zinnia",
+"Impatiens",
+"Portulaca"
+]
+},
+"zinnia": {
+"name": "Zinnia",
+"latin": [
+"Zinnia elegans",
+"Zinnia haageana",
+"Zinnia angustifolia"
+]
+},
+"black-eyed-susan-vine": {
+"name": "Black-eyed Susan Vine",
+"latin": [
+"Thunbergia alata"
+]
+},
+"boston-ivy": {
+"name": "Boston Ivy",
+"latin": [
+"Parthenocissus tricuspidata"
+]
+},
+"bougainvillea": {
+"name": "Bougainvillea",
+"latin": [
+"Bougainvillea glabra",
+"Bougainvillea spectabilis"
+]
+},
+"carolina-jessamine": {
+"name": "Carolina Jessamine",
+"latin": [
+"Gelsemium sempervirens"
+]
+},
+"clematis": {
+"name": "Clematis",
+"latin": [
+"Clematis × jackmanii",
+"Clematis terniflora",
+"Clematis montana",
+"Clematis viticella"
+]
+},
+"climbers": {
+"name": "Climbers",
+"latin": [
+"Jasminum",
+"Clematis",
+"Lonicera",
+"Wisteria",
+"Parthenocissus"
+]
+},
+"climbing-hydrangea": {
+"name": "Climbing Hydrangea",
+"latin": [
+"Hydrangea anomala subsp. petiolaris"
+]
+},
+"climbing-rose": {
+"name": "Climbing Rose",
+"latin": [
+"Rosa"
+]
+},
+"crossvine": {
+"name": "Crossvine",
+"latin": [
+"Bignonia capreolata"
+]
+},
+"honeysuckle": {
+"name": "Honeysuckle",
+"latin": [
+"Lonicera japonica",
+"Lonicera sempervirens",
+"Lonicera periclymenum",
+"Lonicera × brownii"
+]
+},
+"hyacinth-bean": {
+"name": "Hyacinth Bean",
+"latin": [
+"Lablab purpureus"
+]
+},
+"ivy": {
+"name": "Ivy",
+"latin": [
+"Hedera helix",
+"Hedera hibernica"
+]
+},
+"japanese-wisteria": {
+"name": "Japanese Wisteria",
+"latin": [
+"Wisteria floribunda"
+]
+},
+"moonflower": {
+"name": "Moonflower",
+"latin": [
+"Ipomoea alba"
+]
+},
+"morning-glory": {
+"name": "Morning Glory",
+"latin": [
+"Ipomoea purpurea",
+"Ipomoea tricolor",
+"Ipomoea alba",
+"Ipomoea quamoclit"
+]
+},
+"passion-flower": {
+"name": "Passion Flower",
+"latin": [
+"Passiflora caerulea"
+]
+},
+"star-jasmine": {
+"name": "Star Jasmine",
+"latin": [
+"Trachelospermum jasminoides",
+"Trachelospermum asiaticum"
+]
+},
+"trumpet-honeysuckle": {
+"name": "Trumpet Honeysuckle",
+"latin": [
+"Lonicera sempervirens"
+]
+},
+"trumpet-vine": {
+"name": "Trumpet Vine",
+"latin": [
+"Campsis radicans"
+]
+},
+"virginia-creeper": {
+"name": "Virginia Creeper",
+"latin": [
+"Parthenocissus quinquefolia"
+]
+},
+"wisteria": {
+"name": "Wisteria",
+"latin": [
+"Wisteria sinensis",
+"Wisteria floribunda",
+"Wisteria frutescens",
+"Wisteria macrostachya"
+]
+},
+"ajuga": {
+"name": "Ajuga",
+"latin": [
+"Ajuga reptans"
+]
+},
+"bamboo": {
+"name": "Bamboo",
+"latin": [
+"Bambusa",
+"Phyllostachys",
+"Fargesia",
+"Pseudosasa japonica"
+]
+},
+"big-bluestem": {
+"name": "Big Bluestem",
+"latin": [
+"Andropogon gerardii"
+]
+},
+"blue-fescue": {
+"name": "Blue Fescue",
+"latin": [
+"Festuca glauca"
+]
+},
+"blue-grama": {
+"name": "Blue Grama",
+"latin": [
+"Bouteloua gracilis"
+]
+},
+"creeping-jenny": {
+"name": "Creeping Jenny",
+"latin": [
+"Lysimachia nummularia"
+]
+},
+"creeping-phlox": {
+"name": "Creeping Phlox",
+"latin": [
+"Phlox subulata",
+"Phlox stolonifera"
+]
+},
+"grasses": {
+"name": "Grasses",
+"latin": [
+"Pennisetum",
+"Miscanthus",
+"Festuca",
+"Panicum",
+"Calamagrostis"
+]
+},
+"groundcovers": {
+"name": "Groundcovers",
+"latin": [
+"Thymus",
+"Vinca",
+"Ajuga",
+"Pachysandra",
+"Sedum"
+]
+},
+"ice-plant": {
+"name": "Ice Plant",
+"latin": [
+"Delosperma cooperi",
+"Delosperma nubigenum",
+"Carpobrotus edulis"
+]
+},
+"indian-grass": {
+"name": "Indian Grass",
+"latin": [
+"Sorghastrum nutans"
+]
+},
+"japanese-forest-grass": {
+"name": "Japanese Forest Grass",
+"latin": [
+"Hakonechloa macra"
+]
+},
+"lambs-ear": {
+"name": "Lamb's Ear",
+"latin": [
+"Stachys byzantina"
+]
+},
+"lamium": {
+"name": "Dead Nettle",
+"latin": [
+"Lamium maculatum",
+"Lamium galeobdolon"
+]
+},
+"lawn-turf": {
+"name": "Lawn/Turf",
+"latin": [
+"Cynodon dactylon",
+"Festuca",
+"Lolium",
+"Poa",
+"Zoysia"
+]
+},
+"liriope": {
+"name": "Liriope",
+"latin": [
+"Liriope muscari",
+"Liriope spicata"
+]
+},
+"little-bluestem": {
+"name": "Little Bluestem",
+"latin": [
+"Schizachyrium scoparium"
+]
+},
+"miscanthus": {
+"name": "Miscanthus",
+"latin": [
+"Miscanthus sinensis"
+]
+},
+"mondo-grass": {
+"name": "Mondo Grass",
+"latin": [
+"Ophiopogon japonicus",
+"Ophiopogon planiscapus"
+]
+},
+"pachysandra": {
+"name": "Pachysandra",
+"latin": [
+"Pachysandra terminalis",
+"Pachysandra procumbens"
+]
+},
+"pampas-grass": {
+"name": "Pampas Grass",
+"latin": [
+"Cortaderia selloana"
+]
+},
+"pennisetum": {
+"name": "Fountain Grass",
+"latin": [
+"Pennisetum alopecuroides"
+]
+},
+"pink-muhly": {
+"name": "Pink Muhly Grass",
+"latin": [
+"Muhlenbergia capillaris"
+]
+},
+"prairie-dropseed": {
+"name": "Prairie Dropseed",
+"latin": [
+"Sporobolus heterolepis"
+]
+},
+"sedum-groundcover": {
+"name": "Creeping Sedum",
+"latin": [
+"Sedum acre",
+"Phedimus kamtschaticus",
+"Phedimus spurius"
+]
+},
+"side-oats-grama": {
+"name": "Side Oats Grama",
+"latin": [
+"Bouteloua curtipendula"
+]
+},
+"sweet-woodruff": {
+"name": "Sweet Woodruff",
+"latin": [
+"Galium odoratum"
+]
+},
+"switchgrass-prairie": {
+"name": "Switchgrass",
+"latin": [
+"Panicum virgatum"
+]
+},
+"vinca": {
+"name": "Vinca",
+"latin": [
+"Vinca minor",
+"Vinca major"
+]
+},
+"amaranth": {
+"name": "Amaranth",
+"latin": [
+"Amaranthus"
+]
+},
+"arugula": {
+"name": "Arugula",
+"latin": [
+"Eruca sativa",
+"Eruca vesicaria",
+"Diplotaxis tenuifolia"
+]
+},
+"beet-greens": {
+"name": "Beet Greens",
+"latin": [
+"Beta vulgaris"
+]
+},
+"bok-choy": {
+"name": "Bok Choy",
+"latin": [
+"Brassica rapa subsp. chinensis"
+]
+},
+"cabbage": {
+"name": "Cabbage",
+"latin": [
+"Brassica oleracea var. capitata"
+]
+},
+"choy-sum": {
+"name": "Choy Sum",
+"latin": [
+"Brassica rapa var. parachinensis"
+]
+},
+"collard-greens": {
+"name": "Collard Greens",
+"latin": [
+"Brassica oleracea var. viridis"
+]
+},
+"dandelion-greens": {
+"name": "Dandelion Greens",
+"latin": [
+"Taraxacum officinale"
+]
+},
+"endive": {
+"name": "Endive",
+"latin": [
+"Cichorium endivia"
+]
+},
+"escarole": {
+"name": "Escarole",
+"latin": [
+"Cichorium endivia var. latifolia"
+]
+},
+"gai-lan": {
+"name": "Gai Lan",
+"latin": [
+"Brassica oleracea var. alboglabra"
+]
+},
+"garland-chrysanthemum": {
+"name": "Garland Chrysanthemum",
+"latin": [
+"Glebionis coronaria"
+]
+},
+"kale": {
+"name": "Kale",
+"latin": [
+"Brassica oleracea var. acephala"
+]
+},
+"leafy-greens": {
+"name": "Leafy Greens",
+"latin": [
+"Lactuca sativa",
+"Spinacia oleracea",
+"Brassica oleracea",
+"Beta vulgaris",
+"Eruca vesicaria"
+]
+},
+"lettuce": {
+"name": "Lettuce",
+"latin": [
+"Lactuca sativa"
+]
+},
+"malabar-spinach": {
+"name": "Malabar Spinach",
+"latin": [
+"Basella alba"
+]
+},
+"mizuna": {
+"name": "Mizuna",
+"latin": [
+"Brassica rapa var. nipposinica"
+]
+},
+"mustard-greens": {
+"name": "Mustard Greens",
+"latin": [
+"Brassica juncea"
+]
+},
+"napa-cabbage": {
+"name": "Napa Cabbage",
+"latin": [
+"Brassica rapa subsp. pekinensis"
+]
+},
+"purslane": {
+"name": "Purslane",
+"latin": [
+"Portulaca oleracea"
+]
+},
+"radicchio": {
+"name": "Radicchio",
+"latin": [
+"Cichorium intybus var. foliosum"
+]
+},
+"spinach": {
+"name": "Spinach",
+"latin": [
+"Spinacia oleracea"
+]
+},
+"swiss-chard": {
+"name": "Swiss Chard",
+"latin": [
+"Beta vulgaris subsp. cicla"
+]
+},
+"tatsoi": {
+"name": "Tatsoi",
+"latin": [
+"Brassica rapa var. rosularis"
+]
+},
+"turnip-greens": {
+"name": "Turnip Greens",
+"latin": [
+"Brassica rapa var. rapa"
+]
+},
+"water-spinach": {
+"name": "Water Spinach",
+"latin": [
+"Ipomoea aquatica"
+]
+},
+"acorn-squash": {
+"name": "Acorn Squash",
+"latin": [
+"Cucurbita pepo var. turbinata"
+]
+},
+"adzuki-bean": {
+"name": "Adzuki Bean",
+"latin": [
+"Vigna angularis"
+]
+},
+"armenian-cucumber": {
+"name": "Armenian Cucumber",
+"latin": [
+"Cucumis melo var. flexuosus"
+]
+},
+"artichoke": {
+"name": "Artichoke",
+"latin": [
+"Cynara cardunculus var. scolymus"
+]
+},
+"asparagus": {
+"name": "Asparagus",
+"latin": [
+"Asparagus officinalis"
+]
+},
+"beans": {
+"name": "Beans",
+"latin": [
+"Phaseolus vulgaris",
+"Phaseolus lunatus",
+"Phaseolus coccineus"
+]
+},
+"bell-peppers": {
+"name": "Bell Peppers",
+"latin": [
+"Capsicum annuum"
+]
+},
+"bitter-melon": {
+"name": "Bitter Melon",
+"latin": [
+"Momordica charantia"
+]
+},
+"bottle-gourd": {
+"name": "Bottle Gourd",
+"latin": [
+"Lagenaria siceraria"
+]
+},
+"broccoli": {
+"name": "Broccoli",
+"latin": [
+"Brassica oleracea var. italica"
+]
+},
+"brussels-sprouts": {
+"name": "Brussels Sprouts",
+"latin": [
+"Brassica oleracea var. gemmifera"
+]
+},
+"butternut-squash": {
+"name": "Butternut Squash",
+"latin": [
+"Cucurbita moschata"
+]
+},
+"cantaloupe": {
+"name": "Cantaloupe",
+"latin": [
+"Cucumis melo"
+]
+},
+"cape-gooseberry": {
+"name": "Cape Gooseberry",
+"latin": [
+"Physalis peruviana"
+]
+},
+"cauliflower": {
+"name": "Cauliflower",
+"latin": [
+"Brassica oleracea var. botrytis"
+]
+},
+"celery": {
+"name": "Celery",
+"latin": [
+"Apium graveolens var. dulce"
+]
+},
+"chayote": {
+"name": "Chayote",
+"latin": [
+"Sechium edule"
+]
+},
+"cherry-tomato": {
+"name": "Cherry Tomato",
+"latin": [
+"Solanum lycopersicum var. cerasiforme"
+]
+},
+"corn": {
+"name": "Corn",
+"latin": [
+"Zea mays"
+]
+},
+"cucumbers": {
+"name": "Cucumbers",
+"latin": [
+"Cucumis sativus"
+]
+},
+"delicata-squash": {
+"name": "Delicata Squash",
+"latin": [
+"Cucurbita pepo"
+]
+},
+"edamame": {
+"name": "Edamame",
+"latin": [
+"Glycine max"
+]
+},
+"eggplant": {
+"name": "Eggplant",
+"latin": [
+"Solanum melongena"
+]
+},
+"fruiting-vegetables": {
+"name": "Fruiting Vegetables",
+"latin": [
+"Solanum lycopersicum",
+"Capsicum",
+"Cucumis sativus",
+"Cucurbita",
+"Solanum melongena"
+]
+},
+"green-beans": {
+"name": "Green Beans",
+"latin": [
+"Phaseolus vulgaris"
+]
+},
+"ground-cherry": {
+"name": "Ground Cherry",
+"latin": [
+"Physalis pruinosa"
+]
+},
+"habanero": {
+"name": "Habanero",
+"latin": [
+"Capsicum chinense"
+]
+},
+"honeydew": {
+"name": "Honeydew",
+"latin": [
+"Cucumis melo"
+]
+},
+"jalapeno": {
+"name": "Jalapeño",
+"latin": [
+"Capsicum annuum"
+]
+},
+"japanese-eggplant": {
+"name": "Asian Eggplant",
+"latin": [
+"Solanum melongena"
+]
+},
+"lemon-cucumber": {
+"name": "Lemon Cucumber",
+"latin": [
+"Cucumis sativus"
+]
+},
+"luffa": {
+"name": "Luffa",
+"latin": [
+"Luffa aegyptiaca"
+]
+},
+"mung-bean": {
+"name": "Mung Bean",
+"latin": [
+"Vigna radiata"
+]
+},
+"okra": {
+"name": "Okra",
+"latin": [
+"Abelmoschus esculentus"
+]
+},
+"pattypan-squash": {
+"name": "Pattypan Squash",
+"latin": [
+"Cucurbita pepo"
+]
+},
+"peas": {
+"name": "Peas",
+"latin": [
+"Pisum sativum"
+]
+},
+"peppers": {
+"name": "Peppers",
+"latin": [
+"Capsicum annuum"
+]
+},
+"poblano": {
+"name": "Poblano Pepper",
+"latin": [
+"Capsicum annuum"
+]
+},
+"pumpkin": {
+"name": "Pumpkin",
+"latin": [
+"Cucurbita pepo",
+"Cucurbita maxima"
+]
+},
+"rhubarb": {
+"name": "Rhubarb",
+"latin": [
+"Rheum rhabarbarum"
+]
+},
+"roma-tomato": {
+"name": "Roma Tomato",
+"latin": [
+"Solanum lycopersicum"
+]
+},
+"serrano": {
+"name": "Serrano Pepper",
+"latin": [
+"Capsicum annuum"
+]
+},
+"snap-peas": {
+"name": "Snap Peas",
+"latin": [
+"Pisum sativum var. macrocarpon"
+]
+},
+"snow-peas": {
+"name": "Snow Peas",
+"latin": [
+"Pisum sativum var. saccharatum"
+]
+},
+"spaghetti-squash": {
+"name": "Spaghetti Squash",
+"latin": [
+"Cucurbita pepo"
+]
+},
+"squash": {
+"name": "Squash",
+"latin": [
+"Cucurbita pepo",
+"Cucurbita maxima",
+"Cucurbita moschata"
+]
+},
+"thai-eggplant": {
+"name": "Thai Eggplant",
+"latin": [
+"Solanum melongena",
+"Solanum torvum"
+]
+},
+"tomatillo": {
+"name": "Tomatillo",
+"latin": [
+"Physalis philadelphica"
+]
+},
+"tomatoes": {
+"name": "Tomatoes",
+"latin": [
+"Solanum lycopersicum"
+]
+},
+"watermelon": {
+"name": "Watermelon",
+"latin": [
+"Citrullus lanatus"
+]
+},
+"watermelon-yellow": {
+"name": "Yellow Watermelon",
+"latin": [
+"Citrullus lanatus"
+]
+},
+"winter-melon": {
+"name": "Winter Melon",
+"latin": [
+"Benincasa hispida"
+]
+},
+"yard-long-bean": {
+"name": "Yard Long Bean",
+"latin": [
+"Vigna unguiculata subsp. sesquipedalis"
+]
+},
+"zucchini": {
+"name": "Zucchini",
+"latin": [
+"Cucurbita pepo"
+]
+},
+"beets": {
+"name": "Beets",
+"latin": [
+"Beta vulgaris subsp. vulgaris"
+]
+},
+"carrots": {
+"name": "Carrots",
+"latin": [
+"Daucus carota subsp. sativus"
+]
+},
+"celeriac": {
+"name": "Celeriac",
+"latin": [
+"Apium graveolens var. rapaceum"
+]
+},
+"daikon": {
+"name": "Daikon",
+"latin": [
+"Raphanus sativus var. longipinnatus"
+]
+},
+"fennel": {
+"name": "Fennel",
+"latin": [
+"Foeniculum vulgare var. azoricum"
+]
+},
+"garlic": {
+"name": "Garlic",
+"latin": [
+"Allium sativum var. ophioscorodon",
+"Allium sativum var. sativum",
+"Allium sativum"
+]
+},
+"horseradish": {
+"name": "Horseradish",
+"latin": [
+"Armoracia rusticana"
+]
+},
+"jerusalem-artichoke": {
+"name": "Jerusalem Artichoke",
+"latin": [
+"Helianthus tuberosus"
+]
+},
+"kohlrabi": {
+"name": "Kohlrabi",
+"latin": [
+"Brassica oleracea var. gongylodes"
+]
+},
+"leek": {
+"name": "Leek",
+"latin": [
+"Allium ampeloprasum var. porrum"
+]
+},
+"onions-garlic": {
+"name": "Onions & Garlic",
+"latin": [
+"Allium cepa",
+"Allium sativum",
+"Allium fistulosum"
+]
+},
+"parsnip": {
+"name": "Parsnip",
+"latin": [
+"Pastinaca sativa"
+]
+},
+"potatoes": {
+"name": "Potatoes",
+"latin": [
+"Solanum tuberosum"
+]
+},
+"radishes": {
+"name": "Radishes",
+"latin": [
+"Raphanus sativus"
+]
+},
+"root-vegetables": {
+"name": "Root Vegetables",
+"latin": [
+"Daucus carota",
+"Beta vulgaris",
+"Raphanus",
+"Pastinaca sativa"
+]
+},
+"rutabaga": {
+"name": "Rutabaga",
+"latin": [
+"Brassica napus subsp. rapifera"
+]
+},
+"salsify": {
+"name": "Salsify",
+"latin": [
+"Tragopogon porrifolius"
+]
+},
+"scallion": {
+"name": "Scallion / Green Onion",
+"latin": [
+"Allium fistulosum",
+"Allium cepa"
+]
+},
+"shallot": {
+"name": "Shallot",
+"latin": [
+"Allium cepa var. aggregatum",
+"Allium cepa",
+"Allium oschaninii"
+]
+},
+"sweet-potatoes": {
+"name": "Sweet Potatoes",
+"latin": [
+"Ipomoea batatas"
+]
+},
+"taro": {
+"name": "Taro",
+"latin": [
+"Colocasia esculenta"
+]
+},
+"turnips": {
+"name": "Turnips",
+"latin": [
+"Brassica rapa subsp. rapa"
+]
+},
+"yam": {
+"name": "Yam",
+"latin": [
+"Dioscorea alata",
+"Dioscorea rotundata",
+"Dioscorea polystachya",
+"Dioscorea esculenta",
+"Dioscorea cayenensis"
+]
+},
+"apples": {
+"name": "Apples",
+"latin": [
+"Malus domestica"
+]
+},
+"apricot": {
+"name": "Apricot",
+"latin": [
+"Prunus armeniaca"
+]
+},
+"avocado": {
+"name": "Avocado",
+"latin": [
+"Persea americana"
+]
+},
+"banana": {
+"name": "Banana",
+"latin": [
+"Musa"
+]
+},
+"blackberries": {
+"name": "Blackberries",
+"latin": [
+"Rubus fruticosus"
+]
+},
+"blueberries": {
+"name": "Blueberries",
+"latin": [
+"Vaccinium corymbosum",
+"Vaccinium angustifolium",
+"Vaccinium ashei"
+]
+},
+"calamondin": {
+"name": "Calamondin",
+"latin": [
+"Citrus × microcarpa"
+]
+},
+"cherimoya": {
+"name": "Cherimoya",
+"latin": [
+"Annona cherimola"
+]
+},
+"cherries": {
+"name": "Cherries",
+"latin": [
+"Prunus avium",
+"Prunus cerasus"
+]
+},
+"coconut": {
+"name": "Coconut",
+"latin": [
+"Cocos nucifera"
+]
+},
+"cranberry": {
+"name": "Cranberry",
+"latin": [
+"Vaccinium macrocarpon",
+"Vaccinium oxycoccos"
+]
+},
+"currant": {
+"name": "Currant",
+"latin": [
+"Ribes rubrum",
+"Ribes nigrum"
+]
+},
+"dates": {
+"name": "Dates",
+"latin": [
+"Phoenix dactylifera"
+]
+},
+"dragon-fruit": {
+"name": "Dragon Fruit",
+"latin": [
+"Selenicereus undatus",
+"Selenicereus costaricensis",
+"Selenicereus megalanthus"
+]
+},
+"durian": {
+"name": "Durian",
+"latin": [
+"Durio zibethinus"
+]
+},
+"elderberry": {
+"name": "Elderberry",
+"latin": [
+"Sambucus canadensis",
+"Sambucus nigra"
+]
+},
+"feijoa": {
+"name": "Feijoa",
+"latin": [
+"Feijoa sellowiana"
+]
+},
+"fig": {
+"name": "Fig",
+"latin": [
+"Ficus carica"
+]
+},
+"goji-berry": {
+"name": "Goji Berry",
+"latin": [
+"Lycium barbarum",
+"Lycium chinense"
+]
+},
+"gooseberry": {
+"name": "Gooseberry",
+"latin": [
+"Ribes uva-crispa"
+]
+},
+"grapefruit": {
+"name": "Grapefruit",
+"latin": [
+"Citrus × paradisi"
+]
+},
+"grapes": {
+"name": "Grapes",
+"latin": [
+"Vitis vinifera",
+"Vitis labrusca",
+"Vitis rotundifolia"
+]
+},
+"guava": {
+"name": "Guava",
+"latin": [
+"Psidium guajava"
+]
+},
+"jackfruit": {
+"name": "Jackfruit",
+"latin": [
+"Artocarpus heterophyllus"
+]
+},
+"jujube": {
+"name": "Jujube",
+"latin": [
+"Ziziphus jujuba"
+]
+},
+"kiwi": {
+"name": "Kiwi",
+"latin": [
+"Actinidia deliciosa"
+]
+},
+"kumquat": {
+"name": "Kumquat",
+"latin": [
+"Citrus japonica"
+]
+},
+"lemon": {
+"name": "Lemon Tree",
+"latin": [
+"Citrus limon"
+]
+},
+"lime": {
+"name": "Lime Tree",
+"latin": [
+"Citrus × aurantiifolia",
+"Citrus × latifolia"
+]
+},
+"longan": {
+"name": "Longan",
+"latin": [
+"Dimocarpus longan"
+]
+},
+"loquat": {
+"name": "Loquat",
+"latin": [
+"Eriobotrya japonica"
+]
+},
+"lychee": {
+"name": "Lychee",
+"latin": [
+"Litchi chinensis"
+]
+},
+"makrut-lime": {
+"name": "Makrut Lime",
+"latin": [
+"Citrus hystrix"
+]
+},
+"mandarin": {
+"name": "Mandarin",
+"latin": [
+"Citrus reticulata",
+"Citrus × clementina",
+"Citrus unshiu"
+]
+},
+"mango": {
+"name": "Mango",
+"latin": [
+"Mangifera indica"
+]
+},
+"mulberry": {
+"name": "Mulberry",
+"latin": [
+"Morus alba",
+"Morus nigra"
+]
+},
+"nectarine": {
+"name": "Nectarine",
+"latin": [
+"Prunus persica var. nucipersica"
+]
+},
+"olive": {
+"name": "Olive",
+"latin": [
+"Olea europaea"
+]
+},
+"orange": {
+"name": "Orange Tree",
+"latin": [
+"Citrus × sinensis"
+]
+},
+"papaya": {
+"name": "Papaya",
+"latin": [
+"Carica papaya"
+]
+},
+"passion-fruit": {
+"name": "Passion Fruit",
+"latin": [
+"Passiflora edulis"
+]
+},
+"pawpaw": {
+"name": "Pawpaw",
+"latin": [
+"Asimina triloba"
+]
+},
+"peach": {
+"name": "Peach",
+"latin": [
+"Prunus persica"
+]
+},
+"pear": {
+"name": "Pear",
+"latin": [
+"Pyrus communis",
+"Pyrus pyrifolia"
+]
+},
+"persimmon": {
+"name": "Persimmon",
+"latin": [
+"Diospyros kaki",
+"Diospyros virginiana"
+]
+},
+"pineapple": {
+"name": "Pineapple",
+"latin": [
+"Ananas comosus"
+]
+},
+"plantain": {
+"name": "Plantain",
+"latin": [
+"Musa × paradisiaca",
+"Musa acuminata",
+"Musa balbisiana"
+]
+},
+"plum": {
+"name": "Plum",
+"latin": [
+"Prunus domestica",
+"Prunus salicina"
+]
+},
+"pomegranate": {
+"name": "Pomegranate",
+"latin": [
+"Punica granatum"
+]
+},
+"pomelo": {
+"name": "Pomelo",
+"latin": [
+"Citrus maxima"
+]
+},
+"prickly-pear-fruit": {
+"name": "Prickly Pear Fruit",
+"latin": [
+"Opuntia ficus-indica"
+]
+},
+"quince": {
+"name": "Quince",
+"latin": [
+"Cydonia oblonga"
+]
+},
+"rambutan": {
+"name": "Rambutan",
+"latin": [
+"Nephelium lappaceum"
+]
+},
+"raspberries": {
+"name": "Raspberries",
+"latin": [
+"Rubus idaeus",
+"Rubus occidentalis",
+"Rubus leucodermis"
+]
+},
+"starfruit": {
+"name": "Starfruit",
+"latin": [
+"Averrhoa carambola"
+]
+},
+"strawberries": {
+"name": "Strawberries",
+"latin": [
+"Fragaria × ananassa"
+]
+},
+"tamarind": {
+"name": "Tamarind",
+"latin": [
+"Tamarindus indica"
+]
+},
+"almond": {
+"name": "Almond",
+"latin": [
+"Prunus amygdalus",
+"Prunus amygdalus var. amara"
+]
+},
+"cashew": {
+"name": "Cashew",
+"latin": [
+"Anacardium occidentale"
+]
+},
+"chestnut": {
+"name": "Chestnut",
+"latin": [
+"Castanea sativa",
+"Castanea mollissima",
+"Castanea dentata"
+]
+},
+"hazelnut": {
+"name": "Hazelnut",
+"latin": [
+"Corylus avellana",
+"Corylus maxima",
+"Corylus americana"
+]
+},
+"macadamia": {
+"name": "Macadamia",
+"latin": [
+"Macadamia integrifolia",
+"Macadamia tetraphylla"
+]
+},
+"pecan": {
+"name": "Pecan",
+"latin": [
+"Carya illinoinensis"
+]
+},
+"pistachio": {
+"name": "Pistachio",
+"latin": [
+"Pistacia vera"
+]
+},
+"walnut": {
+"name": "Walnut",
+"latin": [
+"Juglans regia",
+"Juglans nigra",
+"Juglans cinerea"
+]
+},
+"ashwagandha": {
+"name": "Ashwagandha",
+"latin": [
+"Withania somnifera",
+"Withania coagulans"
+]
+},
+"basil": {
+"name": "Basil",
+"latin": [
+"Ocimum basilicum",
+"Ocimum tenuiflorum"
+]
+},
+"bay-laurel": {
+"name": "Bay Laurel",
+"latin": [
+"Laurus nobilis"
+]
+},
+"borage": {
+"name": "Borage",
+"latin": [
+"Borago officinalis"
+]
+},
+"cardamom": {
+"name": "Cardamom",
+"latin": [
+"Elettaria cardamomum",
+"Amomum subulatum"
+]
+},
+"catnip": {
+"name": "Catnip",
+"latin": [
+"Nepeta cataria"
+]
+},
+"chamomile": {
+"name": "Chamomile",
+"latin": [
+"Matricaria chamomilla",
+"Chamaemelum nobile"
+]
+},
+"chervil": {
+"name": "Chervil",
+"latin": [
+"Anthriscus cerefolium"
+]
+},
+"chinese-chives": {
+"name": "Chinese Chives",
+"latin": [
+"Allium tuberosum"
+]
+},
+"chives": {
+"name": "Chives",
+"latin": [
+"Allium schoenoprasum"
+]
+},
+"cilantro": {
+"name": "Cilantro",
+"latin": [
+"Coriandrum sativum"
+]
+},
+"comfrey": {
+"name": "Comfrey",
+"latin": [
+"Symphytum officinale"
+]
+},
+"cumin": {
+"name": "Cumin",
+"latin": [
+"Cuminum cyminum"
+]
+},
+"curry-leaf": {
+"name": "Curry Leaf",
+"latin": [
+"Bergera koenigii"
+]
+},
+"dill": {
+"name": "Dill",
+"latin": [
+"Anethum graveolens"
+]
+},
+"epazote": {
+"name": "Epazote",
+"latin": [
+"Dysphania ambrosioides"
+]
+},
+"fennel-herb": {
+"name": "Herb Fennel",
+"latin": [
+"Foeniculum vulgare",
+"Foeniculum vulgare var. azoricum"
+]
+},
+"ginger": {
+"name": "Ginger",
+"latin": [
+"Zingiber officinale"
+]
+},
+"ginseng": {
+"name": "Ginseng",
+"latin": [
+"Panax ginseng",
+"Panax quinquefolius",
+"Panax notoginseng"
+]
+},
+"holy-basil": {
+"name": "Holy Basil",
+"latin": [
+"Ocimum tenuiflorum"
+]
+},
+"indoor-herbs": {
+"name": "Indoor Herbs",
+"latin": [
+"Ocimum basilicum",
+"Mentha",
+"Thymus",
+"Salvia rosmarinus",
+"Petroselinum"
+]
+},
+"lavender-herb": {
+"name": "Culinary Lavender",
+"latin": [
+"Lavandula angustifolia",
+"Lavandula stoechas",
+"Lavandula × intermedia"
+]
+},
+"lemon-balm": {
+"name": "Lemon Balm",
+"latin": [
+"Melissa officinalis"
+]
+},
+"lemon-verbena": {
+"name": "Lemon Verbena",
+"latin": [
+"Aloysia citrodora"
+]
+},
+"lemongrass": {
+"name": "Lemongrass",
+"latin": [
+"Cymbopogon citratus",
+"Cymbopogon flexuosus"
+]
+},
+"lovage": {
+"name": "Lovage",
+"latin": [
+"Levisticum officinale"
+]
+},
+"marjoram": {
+"name": "Marjoram",
+"latin": [
+"Origanum majorana"
+]
+},
+"mint": {
+"name": "Mint",
+"latin": [
+"Mentha spicata",
+"Mentha × piperita",
+"Mentha suaveolens",
+"Mentha × villosa"
+]
+},
+"oregano": {
+"name": "Oregano",
+"latin": [
+"Origanum vulgare",
+"Origanum vulgare subsp. hirtum"
+]
+},
+"pandan": {
+"name": "Pandan",
+"latin": [
+"Pandanus amaryllifolius",
+"Pandanus tectorius",
+"Pandanus veitchii"
+]
+},
+"parsley": {
+"name": "Parsley",
+"latin": [
+"Petroselinum crispum",
+"Petroselinum crispum var. neapolitanum"
+]
+},
+"peppermint": {
+"name": "Peppermint",
+"latin": [
+"Mentha × piperita"
+]
+},
+"rosemary": {
+"name": "Rosemary",
+"latin": [
+"Salvia rosmarinus"
+]
+},
+"sage": {
+"name": "Sage",
+"latin": [
+"Salvia officinalis"
+]
+},
+"savory": {
+"name": "Savory",
+"latin": [
+"Satureja hortensis"
+]
+},
+"shiso": {
+"name": "Shiso",
+"latin": [
+"Perilla frutescens"
+]
+},
+"sorrel": {
+"name": "Sorrel",
+"latin": [
+"Rumex acetosa"
+]
+},
+"st-johns-wort": {
+"name": "St. John's Wort",
+"latin": [
+"Hypericum perforatum",
+"Hypericum calycinum"
+]
+},
+"stevia": {
+"name": "Stevia",
+"latin": [
+"Stevia rebaudiana"
+]
+},
+"tarragon": {
+"name": "Tarragon",
+"latin": [
+"Artemisia dracunculus"
+]
+},
+"tea-plant": {
+"name": "Tea Plant",
+"latin": [
+"Camellia sinensis",
+"Camellia sinensis var. assamica"
+]
+},
+"thyme": {
+"name": "Thyme",
+"latin": [
+"Thymus vulgaris",
+"Thymus citriodorus",
+"Thymus serpyllum"
+]
+},
+"turmeric": {
+"name": "Turmeric",
+"latin": [
+"Curcuma longa"
+]
+},
+"vietnamese-coriander": {
+"name": "Vietnamese Coriander",
+"latin": [
+"Persicaria odorata"
+]
+},
+"wasabi": {
+"name": "Wasabi",
+"latin": [
+"Eutrema japonicum"
+]
+},
+"alfalfa": {
+"name": "Alfalfa",
+"latin": [
+"Medicago sativa"
+]
+},
+"amaranth-grain": {
+"name": "Grain Amaranth",
+"latin": [
+"Amaranthus cruentus"
+]
+},
+"barley": {
+"name": "Barley",
+"latin": [
+"Hordeum vulgare"
+]
+},
+"black-pepper": {
+"name": "Black Pepper",
+"latin": [
+"Piper nigrum"
+]
+},
+"buckwheat-grain": {
+"name": "Buckwheat",
+"latin": [
+"Fagopyrum esculentum"
+]
+},
+"cacao": {
+"name": "Cacao",
+"latin": [
+"Theobroma cacao"
+]
+},
+"canola": {
+"name": "Canola",
+"latin": [
+"Brassica napus",
+"Brassica rapa"
+]
+},
+"cassava": {
+"name": "Cassava",
+"latin": [
+"Manihot esculenta"
+]
+},
+"chickpea": {
+"name": "Chickpea",
+"latin": [
+"Cicer arietinum"
+]
+},
+"cinnamon": {
+"name": "Cinnamon",
+"latin": [
+"Cinnamomum verum",
+"Cinnamomum cassia"
+]
+},
+"clove": {
+"name": "Clove",
+"latin": [
+"Syzygium aromaticum"
+]
+},
+"clover-red": {
+"name": "Red Clover",
+"latin": [
+"Trifolium pratense"
+]
+},
+"clover-white": {
+"name": "White Clover",
+"latin": [
+"Trifolium repens"
+]
+},
+"coffee-arabica": {
+"name": "Arabica Coffee",
+"latin": [
+"Coffea arabica"
+]
+},
+"corn-field": {
+"name": "Field Corn",
+"latin": [
+"Zea mays"
+]
+},
+"cotton": {
+"name": "Cotton",
+"latin": [
+"Gossypium hirsutum"
+]
+},
+"cowpea": {
+"name": "Cowpea",
+"latin": [
+"Vigna unguiculata"
+]
+},
+"fava-bean": {
+"name": "Fava Bean",
+"latin": [
+"Vicia faba"
+]
+},
+"flax": {
+"name": "Flax",
+"latin": [
+"Linum usitatissimum"
+]
+},
+"hemp": {
+"name": "Hemp",
+"latin": [
+"Cannabis sativa"
+]
+},
+"hops": {
+"name": "Hops",
+"latin": [
+"Humulus lupulus"
+]
+},
+"jute": {
+"name": "Jute",
+"latin": [
+"Corchorus capsularis",
+"Corchorus olitorius"
+]
+},
+"lentil": {
+"name": "Lentil",
+"latin": [
+"Lens culinaris"
+]
+},
+"millet": {
+"name": "Millet",
+"latin": [
+"Panicum miliaceum"
+]
+},
+"mung-bean-field": {
+"name": "Green Gram",
+"latin": [
+"Vigna radiata"
+]
+},
+"mustard-field": {
+"name": "Mustard",
+"latin": [
+"Brassica juncea"
+]
+},
+"nutmeg": {
+"name": "Nutmeg",
+"latin": [
+"Myristica fragrans"
+]
+},
+"oats": {
+"name": "Oats",
+"latin": [
+"Avena sativa"
+]
+},
+"oil-palm": {
+"name": "Oil Palm",
+"latin": [
+"Elaeis guineensis",
+"Elaeis oleifera"
+]
+},
+"peanut": {
+"name": "Peanut",
+"latin": [
+"Arachis hypogaea"
+]
+},
+"pigeon-pea": {
+"name": "Pigeon Pea",
+"latin": [
+"Cajanus cajan"
+]
+},
+"quinoa": {
+"name": "Quinoa",
+"latin": [
+"Chenopodium quinoa"
+]
+},
+"rice": {
+"name": "Rice",
+"latin": [
+"Oryza sativa"
+]
+},
+"rubber-tree-hevea": {
+"name": "Rubber Tree (Hevea)",
+"latin": [
+"Hevea brasiliensis"
+]
+},
+"rye": {
+"name": "Rye",
+"latin": [
+"Secale cereale"
+]
+},
+"safflower": {
+"name": "Safflower",
+"latin": [
+"Carthamus tinctorius"
+]
+},
+"sesame": {
+"name": "Sesame",
+"latin": [
+"Sesamum indicum"
+]
+},
+"sisal": {
+"name": "Sisal",
+"latin": [
+"Agave sisalana"
+]
+},
+"sorghum": {
+"name": "Sorghum",
+"latin": [
+"Sorghum bicolor"
+]
+},
+"soybean-field": {
+"name": "Soya Bean",
+"latin": [
+"Glycine max"
+]
+},
+"sugar-beet": {
+"name": "Sugar Beet",
+"latin": [
+"Beta vulgaris subsp. vulgaris"
+]
+},
+"sugarcane": {
+"name": "Sugarcane",
+"latin": [
+"Saccharum officinarum"
+]
+},
+"sunflower-oil": {
+"name": "Oil Sunflower",
+"latin": [
+"Helianthus annuus"
+]
+},
+"sweet-potato-field": {
+"name": "Sweet Potato",
+"latin": [
+"Ipomoea batatas"
+]
+},
+"teff": {
+"name": "Teff",
+"latin": [
+"Eragrostis tef"
+]
+},
+"tobacco": {
+"name": "Tobacco",
+"latin": [
+"Nicotiana tabacum"
+]
+},
+"wheat": {
+"name": "Wheat",
+"latin": [
+"Triticum aestivum"
+]
+},
+"yerba-mate": {
+"name": "Yerba Mate",
+"latin": [
+"Ilex paraguariensis"
+]
+},
+"adzuki-sprouts": {
+"name": "Adzuki Sprouts",
+"latin": [
+"Vigna angularis"
+]
+},
+"alfalfa-sprouts": {
+"name": "Alfalfa Sprouts",
+"latin": [
+"Medicago sativa"
+]
+},
+"amaranth-microgreens": {
+"name": "Amaranth Microgreens",
+"latin": [
+"Amaranthus"
+]
+},
+"arugula-microgreens": {
+"name": "Arugula Microgreens",
+"latin": [
+"Eruca vesicaria"
+]
+},
+"basil-microgreens": {
+"name": "Basil Microgreens",
+"latin": [
+"Ocimum basilicum"
+]
+},
+"beet-microgreens": {
+"name": "Beet Microgreens",
+"latin": [
+"Beta vulgaris"
+]
+},
+"broccoli-raab-microgreens": {
+"name": "Broccoli Raab Microgreens",
+"latin": [
+"Brassica rapa var. ruvo"
+]
+},
+"broccoli-sprouts": {
+"name": "Broccoli Sprouts",
+"latin": [
+"Brassica oleracea var. italica"
+]
+},
+"buckwheat-sprouts": {
+"name": "Buckwheat Sprouts",
+"latin": [
+"Fagopyrum esculentum"
+]
+},
+"carrot-microgreens": {
+"name": "Carrot Microgreens",
+"latin": [
+"Daucus carota"
+]
+},
+"cilantro-microgreens": {
+"name": "Cilantro Microgreens",
+"latin": [
+"Coriandrum sativum"
+]
+},
+"clover-sprouts": {
+"name": "Clover Sprouts",
+"latin": [
+"Trifolium"
+]
+},
+"cress-garden": {
+"name": "Garden Cress",
+"latin": [
+"Lepidium sativum"
+]
+},
+"dill-microgreens": {
+"name": "Dill Microgreens",
+"latin": [
+"Anethum graveolens"
+]
+},
+"fenugreek-sprouts": {
+"name": "Fenugreek Sprouts",
+"latin": [
+"Trigonella foenum-graecum"
+]
+},
+"kale-microgreens": {
+"name": "Kale Microgreens",
+"latin": [
+"Brassica oleracea var. acephala"
+]
+},
+"leek-sprouts": {
+"name": "Leek Sprouts",
+"latin": [
+"Allium ampeloprasum"
+]
+},
+"lentil-sprouts": {
+"name": "Lentil Sprouts",
+"latin": [
+"Lens culinaris"
+]
+},
+"mizuna-microgreens": {
+"name": "Mizuna Microgreens",
+"latin": [
+"Brassica rapa var. nipposinica"
+]
+},
+"mung-bean-sprouts": {
+"name": "Mung Bean Sprouts",
+"latin": [
+"Vigna radiata"
+]
+},
+"mustard-microgreens": {
+"name": "Mustard Microgreens",
+"latin": [
+"Brassica juncea"
+]
+},
+"onion-sprouts": {
+"name": "Onion Sprouts",
+"latin": [
+"Allium cepa"
+]
+},
+"pea-shoots": {
+"name": "Pea Shoots",
+"latin": [
+"Pisum sativum"
+]
+},
+"radish-microgreens": {
+"name": "Radish Microgreens",
+"latin": [
+"Raphanus sativus"
+]
+},
+"sesame-sprouts": {
+"name": "Sesame Sprouts",
+"latin": [
+"Sesamum indicum"
+]
+},
+"shiso-microgreens": {
+"name": "Shiso Microgreens",
+"latin": [
+"Perilla frutescens"
+]
+},
+"soybean-sprouts": {
+"name": "Soybean Sprouts",
+"latin": [
+"Glycine max"
+]
+},
+"sprouts-microgreens": {
+"name": "Sprouts & Microgreens",
+"latin": []
+},
+"sunflower-sprouts": {
+"name": "Sunflower Sprouts",
+"latin": [
+"Helianthus annuus"
+]
+},
+"tatsoi-microgreens": {
+"name": "Tatsoi Microgreens",
+"latin": [
+"Brassica rapa var. rosularis"
+]
+},
+"turnip-microgreens": {
+"name": "Turnip Microgreens",
+"latin": [
+"Brassica rapa"
+]
+},
+"watercress-sprouts": {
+"name": "Watercress Sprouts",
+"latin": [
+"Nasturtium officinale"
+]
+},
+"wheatgrass": {
+"name": "Wheatgrass",
+"latin": [
+"Triticum aestivum"
+]
+},
+"allium": {
+"name": "Allium",
+"latin": [
+"Allium giganteum",
+"Allium cristophii",
+"Allium sphaerocephalon"
+]
+},
+"amaryllis": {
+"name": "Amaryllis",
+"latin": [
+"Hippeastrum"
+]
+},
+"anemone": {
+"name": "Anemone",
+"latin": [
+"Anemone coronaria",
+"Anemone blanda"
+]
+},
+"bluebell": {
+"name": "Bluebell",
+"latin": [
+"Hyacinthoides non-scripta",
+"Hyacinthoides hispanica",
+"Hyacinthoides × massartiana"
+]
+},
+"bulbs": {
+"name": "Bulbs",
+"latin": [
+"Tulipa",
+"Narcissus",
+"Crocus",
+"Hyacinthus",
+"Lilium",
+"Allium"
+]
+},
+"calla-lily": {
+"name": "Calla Lily",
+"latin": [
+"Zantedeschia"
+]
+},
+"camassia": {
+"name": "Camassia",
+"latin": [
+"Camassia quamash",
+"Camassia leichtlinii"
+]
+},
+"canna": {
+"name": "Canna",
+"latin": [
+"Canna × generalis"
+]
+},
+"chionodoxa": {
+"name": "Glory of the Snow",
+"latin": [
+"Scilla forbesii"
+]
+},
+"crocosmia": {
+"name": "Crocosmia",
+"latin": [
+"Crocosmia × crocosmiiflora",
+"Crocosmia masoniorum"
+]
+},
+"crocus": {
+"name": "Crocus",
+"latin": [
+"Crocus vernus",
+"Crocus chrysanthus",
+"Crocus sativus",
+"Crocus tommasinianus"
+]
+},
+"crocus-sativus": {
+"name": "Saffron Crocus",
+"latin": [
+"Crocus sativus"
+]
+},
+"daffodils": {
+"name": "Daffodils",
+"latin": [
+"Narcissus pseudonarcissus"
+]
+},
+"dahlia": {
+"name": "Dahlia",
+"latin": [
+"Dahlia pinnata"
+]
+},
+"freesia": {
+"name": "Freesia",
+"latin": [
+"Freesia × hybrida"
+]
+},
+"fritillaria": {
+"name": "Fritillaria",
+"latin": [
+"Fritillaria meleagris",
+"Fritillaria imperialis"
+]
+},
+"gladiolus": {
+"name": "Gladiolus",
+"latin": [
+"Gladiolus × hortulanus"
+]
+},
+"hyacinth": {
+"name": "Hyacinth",
+"latin": [
+"Hyacinthus orientalis"
+]
+},
+"iris-dutch": {
+"name": "Dutch Iris",
+"latin": [
+"Iris × hollandica"
+]
+},
+"lilies": {
+"name": "Lilies",
+"latin": [
+"Lilium longiflorum",
+"Lilium candidum"
+]
+},
+"lily-asiatic": {
+"name": "Asiatic Lily",
+"latin": [
+"Lilium"
+]
+},
+"lily-calla-mini": {
+"name": "Mini Calla Lily",
+"latin": [
+"Zantedeschia rehmannii"
+]
+},
+"lily-oriental": {
+"name": "Oriental Lily",
+"latin": [
+"Lilium"
+]
+},
+"lily-tiger": {
+"name": "Tiger Lily",
+"latin": [
+"Lilium lancifolium"
+]
+},
+"muscari": {
+"name": "Muscari",
+"latin": [
+"Muscari armeniacum"
+]
+},
+"ranunculus": {
+"name": "Ranunculus",
+"latin": [
+"Ranunculus asiaticus"
+]
+},
+"ranunculus-garden": {
+"name": "Garden Ranunculus",
+"latin": [
+"Ranunculus asiaticus"
+]
+},
+"scilla": {
+"name": "Scilla",
+"latin": [
+"Scilla siberica"
+]
+},
+"snowdrop": {
+"name": "Snowdrop",
+"latin": [
+"Galanthus nivalis",
+"Galanthus elwesii",
+"Galanthus plicatus"
+]
+},
+"tuberose": {
+"name": "Tuberose",
+"latin": [
+"Agave amica"
+]
+},
+"tulips": {
+"name": "Tulips",
+"latin": [
+"Tulipa gesneriana"
+]
+},
+"amazon-sword": {
+"name": "Amazon Sword",
+"latin": [
+"Aquarius grisebachii"
+]
+},
+"anubias": {
+"name": "Anubias",
+"latin": [
+"Anubias barteri",
+"Anubias barteri var. nana",
+"Anubias hastifolia"
+]
+},
+"aquatic-plants": {
+"name": "Aquatic Plants",
+"latin": [
+"Nymphaea",
+"Nelumbo",
+"Pontederia crassipes",
+"Pistia"
+]
+},
+"arrowhead": {
+"name": "Arrowhead",
+"latin": [
+"Sagittaria latifolia"
+]
+},
+"bog-plants": {
+"name": "Bog Plants",
+"latin": [
+"Cyperus papyrus",
+"Canna",
+"Iris pseudacorus",
+"Sagittaria"
+]
+},
+"cattails": {
+"name": "Cattails",
+"latin": [
+"Typha latifolia",
+"Typha angustifolia",
+"Typha domingensis"
+]
+},
+"duckweed": {
+"name": "Duckweed",
+"latin": [
+"Lemna minor"
+]
+},
+"giant-water-lily": {
+"name": "Giant Water Lily",
+"latin": [
+"Victoria amazonica",
+"Victoria cruziana"
+]
+},
+"hornwort": {
+"name": "Hornwort",
+"latin": [
+"Ceratophyllum demersum",
+"Ceratophyllum submersum"
+]
+},
+"horsetail": {
+"name": "Horsetail",
+"latin": [
+"Equisetum hyemale",
+"Equisetum arvense",
+"Equisetum japonicum"
+]
+},
+"indoor-aquatics": {
+"name": "Indoor Aquatics",
+"latin": [
+"Dracaena sanderiana",
+"Philodendron"
+]
+},
+"java-fern": {
+"name": "Java Fern",
+"latin": [
+"Microsorum pteropus"
+]
+},
+"java-moss": {
+"name": "Java Moss",
+"latin": [
+"Taxiphyllum barbieri",
+"Vesicularia dubyana",
+"Vesicularia montagnei"
+]
+},
+"lotus": {
+"name": "Lotus",
+"latin": [
+"Nelumbo nucifera"
+]
+},
+"marimo-moss-ball": {
+"name": "Marimo Moss Ball",
+"latin": [
+"Aegagropila brownii"
+]
+},
+"papyrus": {
+"name": "Papyrus",
+"latin": [
+"Cyperus papyrus"
+]
+},
+"pickerelweed": {
+"name": "Pickerelweed",
+"latin": [
+"Pontederia cordata"
+]
+},
+"umbrella-palm": {
+"name": "Umbrella Palm",
+"latin": [
+"Cyperus alternifolius subsp. flabelliformis"
+]
+},
+"water-hawthorn": {
+"name": "Water Hawthorn",
+"latin": [
+"Aponogeton distachyos"
+]
+},
+"water-hyacinth": {
+"name": "Water Hyacinth",
+"latin": [
+"Pontederia crassipes"
+]
+},
+"water-iris": {
+"name": "Water Iris",
+"latin": [
+"Iris laevigata",
+"Iris pseudacorus",
+"Iris versicolor"
+]
+},
+"water-lettuce": {
+"name": "Water Lettuce",
+"latin": [
+"Pistia stratiotes"
+]
+},
+"water-lily": {
+"name": "Water Lily",
+"latin": [
+"Nymphaea"
+]
+},
+"butterwort": {
+"name": "Butterwort",
+"latin": [
+"Pinguicula moranensis",
+"Pinguicula agnata",
+"Pinguicula gigantea",
+"Pinguicula vulgaris",
+"Pinguicula esseriana"
+]
+},
+"carnivorous-plant": {
+"name": "Carnivorous Plant",
+"latin": [
+"Dionaea muscipula",
+"Drosera",
+"Nepenthes",
+"Sarracenia",
+"Pinguicula"
+]
+},
+"cobra-lily": {
+"name": "Cobra Lily",
+"latin": [
+"Darlingtonia californica"
+]
+},
+"drosera-capensis": {
+"name": "Cape Sundew",
+"latin": [
+"Drosera capensis"
+]
+},
+"nepenthes": {
+"name": "Nepenthes",
+"latin": [
+"Nepenthes"
+]
+},
+"pitcher-plant": {
+"name": "Pitcher Plant",
+"latin": [
+"Sarracenia",
+"Nepenthes",
+"Darlingtonia"
+]
+},
+"sarracenia": {
+"name": "Sarracenia",
+"latin": [
+"Sarracenia"
+]
+},
+"sundew": {
+"name": "Sundew",
+"latin": [
+"Drosera capensis",
+"Drosera rotundifolia"
+]
+},
+"venus-flytrap": {
+"name": "Venus Flytrap",
+"latin": [
+"Dionaea muscipula"
+]
+},
+"air-plants": {
+"name": "Air Plants",
+"latin": [
+"Tillandsia ionantha",
+"Tillandsia xerographica",
+"Tillandsia usneoides",
+"Tillandsia stricta",
+"Tillandsia brachycaulos"
+]
+},
+"dendrobium-orchid": {
+"name": "Dendrobium Orchid",
+"latin": [
+"Dendrobium"
+]
+},
+"epiphytes": {
+"name": "Epiphytes (General)",
+"latin": [
+"Platycerium",
+"Tillandsia"
+]
+},
+"lichen": {
+"name": "Lichen",
+"latin": []
+},
+"mosses": {
+"name": "Mosses",
+"latin": []
+},
+"oncidium-orchid": {
+"name": "Oncidium Orchid",
+"latin": [
+"Oncidium"
+]
+},
+"orchids": {
+"name": "Orchids",
+"latin": [
+"Phalaenopsis",
+"Cattleya",
+"Dendrobium",
+"Oncidium",
+"Paphiopedilum"
+]
+},
+"resurrection-fern": {
+"name": "Resurrection Fern",
+"latin": [
+"Pleopeltis polypodioides"
+]
+},
+"spanish-moss": {
+"name": "Spanish Moss",
+"latin": [
+"Tillandsia usneoides"
+]
+},
+"tillandsia-xerographica": {
+"name": "Xerographica Air Plant",
+"latin": [
+"Tillandsia xerographica"
+]
+},
+"vanda-orchid": {
+"name": "Vanda Orchid",
+"latin": [
+"Vanda"
+]
+},
+"vanilla": {
+"name": "Vanilla",
+"latin": [
+"Vanilla planifolia",
+"Vanilla tahitensis",
+"Vanilla pompona"
+]
+},
+"alpine-aster": {
+"name": "Alpine Aster",
+"latin": [
+"Aster alpinus"
+]
+},
+"alpine-plants": {
+"name": "Alpine Plants",
+"latin": [
+"Saxifraga",
+"Sempervivum",
+"Dianthus",
+"Gentiana",
+"Androsace"
+]
+},
+"aubrieta": {
+"name": "Aubrieta",
+"latin": [
+"Aubrieta deltoidea"
+]
+},
+"campanula-alpine": {
+"name": "Alpine Bellflower",
+"latin": [
+"Campanula alpina"
+]
+},
+"dianthus-alpine": {
+"name": "Alpine Pink",
+"latin": [
+"Dianthus alpinus"
+]
+},
+"edelweiss": {
+"name": "Edelweiss",
+"latin": [
+"Leontopodium nivale subsp. alpinum"
+]
+},
+"gentian": {
+"name": "Gentian",
+"latin": [
+"Gentiana acaulis",
+"Gentiana septemfida",
+"Gentiana sino-ornata"
+]
+},
+"lewisia": {
+"name": "Lewisia",
+"latin": [
+"Lewisia cotyledon"
+]
+},
+"primula-alpine": {
+"name": "Alpine Primrose",
+"latin": [
+"Primula auricula",
+"Primula marginata",
+"Primula hirsuta",
+"Primula allionii"
+]
+},
+"saxifrage": {
+"name": "Saxifrage",
+"latin": [
+"Saxifraga"
+]
+}
+}

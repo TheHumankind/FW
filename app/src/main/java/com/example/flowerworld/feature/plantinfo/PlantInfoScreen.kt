@@ -59,6 +59,7 @@ import com.example.flowerworld.ui.components.PhotoPager
 import com.example.flowerworld.ui.components.photoPageCount
 import com.example.flowerworld.ui.components.rememberPhotoPicker
 import com.example.flowerworld.ui.formatDateTime
+import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalDate
@@ -331,16 +332,20 @@ private fun SpeciesBlock(
     onUnlinkClick: () -> Unit,
     onUseRecommendedClick: () -> Unit
 ) {
-    val recommended = species.wateringDaysFor(Season.of(LocalDate.now().month))
+    val season = Season.of(LocalDate.now().month)
+    val recommended = species.watering.days[season]
+    val suggested = species.watering.suggestedDays(season)
     InfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
-    if (recommended != null) {
-        InfoRow(
-            stringResource(R.string.guide_recommended),
-            pluralStringResource(R.plurals.every_n_days, recommended, recommended)
+    InfoRow(
+        stringResource(R.string.guide_recommended),
+        recommended?.let { everyDaysText(it) } ?: stringResource(R.string.species_no_watering)
+    )
+    // any interval inside the recommended range is fine; in a season without watering there is nothing to set
+    if (recommended != null && suggested != null && !recommended.fits(plant.wateringIntervalHours)) {
+        AppTextButton(
+            text = stringResource(R.string.guide_use_recommended, pluralStringResource(R.plurals.days_count, suggested, suggested)),
+            onClick = onUseRecommendedClick
         )
-        if (plant.wateringIntervalHours != recommended * HoursInDay) {
-            AppTextButton(text = stringResource(R.string.guide_use_recommended), onClick = onUseRecommendedClick)
-        }
     }
     SpeciesCareGuide(species)
     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -348,6 +353,9 @@ private fun SpeciesBlock(
         AppTextButton(text = stringResource(R.string.guide_unlink), onClick = onUnlinkClick)
     }
 }
+
+/** True when an interval of [hours] lies in this range of days. */
+private fun IntRange.fits(hours: Int): Boolean = hours in first * HoursInDay..last * HoursInDay
 
 @Composable
 private fun DeletePhotoDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {

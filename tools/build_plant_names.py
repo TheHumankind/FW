@@ -1,6 +1,6 @@
 """Builds app/src/main/assets/plant_names.json: localized names of the bundled plant catalog.
 
-The catalog (assets/plant_catalog.json) is English. This script writes names in Russian, Ukrainian, Polish and
+The catalog (tools/plant_db/names.json) is English. This script writes names in Russian, Ukrainian, Polish and
 Belarusian for the all entries. Format of the output: {"<id>": {"ru": "Main name|alias|alias", ...}};
 the part before the first "|" is shown, the aliases are only searched ("щучий хвост", "money tree", ...).
 
@@ -320,8 +320,8 @@ EXPLICIT = {
 
 def main() -> None:
     root = Path(__file__).resolve().parent.parent
-    catalog = json.loads((root / "app/src/main/assets/plant_catalog.json").read_text(encoding="utf-8"))
-    ids = [p["id"] for p in catalog]
+    catalog = json.loads((root / "tools/plant_db/names.json").read_text(encoding="utf-8"))
+    ids = list(catalog)
     names: dict[str, dict[str, str]] = {}
     # the other plants (garden, edible, ...) live in a plain text table: "id = ru ; uk ; pl ; be"
     other: dict[str, tuple[str, ...]] = {}
@@ -332,7 +332,7 @@ def main() -> None:
         parts = tuple(part.strip() for part in rest.split(" ; "))
         assert len(parts) == 4, line
         other[key.strip()] = parts
-    unknown = [k for k in other if k not in {p["id"] for p in catalog}]
+    unknown = [k for k in other if k not in catalog]
     assert not unknown, f"ids not in the catalog: {unknown}"
     for plant_id in ids:
         if plant_id in EXPLICIT:

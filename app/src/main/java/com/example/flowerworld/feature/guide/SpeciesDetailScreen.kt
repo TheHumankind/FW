@@ -19,13 +19,9 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
-import com.example.flowerworld.domain.model.HumidityLevel
-import com.example.flowerworld.domain.model.LightLevel
+import com.example.flowerworld.data.fake.TestSpecies
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
-import com.example.flowerworld.domain.model.SpeciesGroup
-import com.example.flowerworld.domain.model.SpeciesGrowthRate
-import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppButton
 import com.example.flowerworld.ui.components.AppCenteredMessage
@@ -61,7 +57,7 @@ fun SpeciesDetailScreen(
                 language = language,
                 onBackClick = onBackClick,
                 onAddClick = {
-                    val days = current.species.wateringDaysFor(Season.of(LocalDate.now().month))
+                    val days = current.species.watering.suggestedDays(Season.of(LocalDate.now().month))
                     onAddClick(current.species.displayName(language), days, current.species.id)
                 }
             )
@@ -105,15 +101,7 @@ private fun SpeciesDetailPreview() {
     FlowerWorldTheme {
         AppScreen {
             SpeciesDetailContent(
-                species = PlantSpecies(
-                    id = "aglaonema", name = "Aglaonema", names = mapOf("ru" to "Аглаонема"),
-                    description = "Low-light tolerant aroids with variegated foliage.", examples = "A. commutatum",
-                    careTips = "Water when the top soil feels dry.", origin = "Tropical Asia",
-                    wateringDays = mapOf(Season.Spring to 7, Season.Summer to 7, Season.Autumn to 10, Season.Winter to 14),
-                    light = LightLevel.LowIndirect, humidity = HumidityLevel.Medium, temperatureC = 18..27,
-                    toxicity = ToxicityLevel.Toxic, growthRate = SpeciesGrowthRate.Moderate,
-                    group = SpeciesGroup.Foliage, isHouseplant = true
-                ),
+                species = TestSpecies,
                 language = "ru", onBackClick = {}, onAddClick = {}
             )
         }

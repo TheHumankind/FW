@@ -1,0 +1,365 @@
+@apple || (^|/|-)(apples?|pears?|malus-dom|pyrus|quince|cydonia|fruit-trees?)(-|$)(?!.*(crab|cedar|prickly|cactus|flower|custard|mint))
+soil loam
+water 7 7-10 7-14 0 week25
+light sun 6-8
+pot bed w45-60
+dis fireblight scab rust pmildew canker
+fert bal 1/y 3-4
+prune 1-3 thin,fruitwood
+repot plant 0 3-4,10-11
+temp 15-27
+ease medium
+@stone_fruit || (^|/|-)(peach(es)?|nectarines?|apricots?|plums?|cherr(y|ies)|almonds?|prunus-(per|arm|dom|avi|cer|dul|sal))(-|$)(?!.*(flower|laurel|ground|jerusalem|purple-leaf))
+soil sandyloam
+water 7 7 7-14 0 week25
+light sun 6-10
+pot bed w45-50 c30-57
+dis brownrot leafspot canker curl rootrot
+fert bal 1-2/y 3-6
+prune 2-4 thin,fruitwood
+repot plant 0 3-4
+temp 15-27
+ease hard
+@citrus || citrus|lemons?(-|$)(?!.*(balm|cypress|verbena|grass))|limes?(-|$)|oranges?(-|$)(?!.*(mock|osage|jasmine))|mandarin|kumquat|grapefruit|pummelo|calamondin
+soil acid
+water 5-10 3-7 7-10 10-14 top5
+light sun 6-10
+pot 30-45 up1
+dis rootrot canker scab leafspot sooty
+fert citrus 14-30 3-9
+prune 2-4 shape,suckers
+repot repot 1-3 3-4
+temp 13-29 4
+ease medium
+@blueberry || blueberr|vaccinium|cranberr
+soil acid
+water 3-7 3-7 7 0 week25
+light sun 6-8
+pot bed w30-60
+dis mummy rootrot chlorosis canker botrytis
+fert acid 1-2/y 3-6
+prune 2-3 oldwood
+repot plant 0 3-4,9-10
+temp 15-27
+ease medium
+@bramble || blackberr(?!y-lil)|raspberr|bramble|rubus
+soil loam
+water 7 5-7 7-14 0 week25
+light sun 6-8
+pot bed w30-45 c19-25
+dis botrytis anthrac rust virus rootrot
+fert bal 1/y 3-4
+prune 2-3,7-8 oldwood
+repot plant 0 3-4
+temp 14-24
+ease easy
+@currant || currant|gooseberr|ribes
+soil loam
+water 7 7-14 14 0 week25
+light sun_part 4-8
+pot bed w40-45
+dis pmildew leafspot rust anthrac
+fert bal 1/y 3-4
+prune 2-3 oldwood
+repot plant 0 3-4,10-11
+temp 12-24
+ease easy
+@elderberry || elderberr|sambucus
+soil loam
+water 7 7 7-14 0 week25
+light sun_part 4-8
+pot bed w60
+dis pmildew leafspot canker
+fert bal 1/y 3-4
+prune 2-3 oldwood
+repot plant 0 3-4
+temp 13-24
+ease easy
+@strawberry || strawberr|fragaria
+soil sandyloam
+water 7 3-7 7 0 week25
+light sun 6-10
+pot bed s30-45 w25-40
+dis botrytis leafspot rootrot anthrac vertic
+fert bal 1-2/y 4-8
+prune 4-9 runners,dead
+repot divide 3-5 3-5
+temp 15-25
+ease easy
+@grape || (^|/|-)grapes?(-|$)(?!.*(hyacinth|holly|ivy))|vitis|muscadine
+soil sandyloam
+water 7 7-10 14 0 week25
+light sun 7-10
+pot bed w30-50 c57
+dis pmildew blackrot dmildew botrytis
+fert bal 1/y 3-4
+prune 1-3 hard,fruitwood
+repot plant 0 3-4
+temp 18-30
+ease medium
+@kiwi || kiwi|actinidia
+soil loam
+water 7 3-7 7-14 0 week25
+light sun_part 6-8
+pot bed c95
+dis rootrot phytoph
+fert bal 1/y 3-4
+prune 1-2,6-7 fruitwood,train
+repot plant 0 3-4
+temp 15-25
+ease medium
+@fig || (^|/|-)figs?(-|$)(?!.*(fiddle|weep|creep|rubber))|ficus-carica
+soil loam
+water 7 5-7 7-14 21-30 surface
+light sun 6-10
+pot bed w30-45 c57
+dis rust leafspot nemat rootrot
+fert bal 30 4-7
+prune 1-3 shape,dead
+repot repot 2-3 2-3
+temp 18-32 -9
+ease easy
+@goji || goji|lycium
+soil sandyloam
+water 7-14 7-14 14 0 drought
+light sun 6-8
+pot bed w45-60
+dis pmildew endrot
+fert compost 1/y 3-4
+prune 2-3 shape,suckers
+repot plant 0 3-4
+temp 15-25
+ease easy
+@mulberry || mulberr|morus
+soil loam
+water 7 7-10 14 0 week25 est
+light sun 6-8
+pot bed w50
+dis canker bactspot leafspot pmildew
+fert bal 1/y 3-4
+prune 12-2 shape,dead
+repot plant 0 3-4
+temp 20-28
+ease easy
+@olive || (^|/|-)olives?(-|$)|olea
+soil sandyloam
+water 7-14 7-10 14 21-28 top5
+light sun 6-10
+pot bed w30-45
+dis leafspot vertic rootrot
+fert bal 30 3-8
+prune 2-4 shape,thin
+repot repot 2-3 3-4
+temp 15-29 -7
+ease easy
+@pomegranate || pomegranate|punica
+soil loam
+water 7-10 7-10 10-14 0 week25
+light sun 6-10
+pot bed w45-60 c38
+dis leafspot canker botrytis rootrot
+fert bal 1-2/y 3-7
+prune 1-3 suckers,shape
+repot repot 2-3 3-4
+temp 18-35 -10
+ease easy
+@persimmon || persimmon|diospyros
+soil loam
+water 7 7-10 14 0 week25 est
+light sun 6-8
+pot bed w45
+dis leafspot anthrac gall
+fert bal 1/y 3
+prune 1-3 thin,shape
+repot plant 0 3-4,11
+temp 20-30
+ease easy
+@pawpaw || pawpaw|asimina
+soil loam
+water 7 7 7-14 0 week25
+light sun_part 4-8
+pot bed
+dis noserious
+fert bal 1/y 3-4
+prune 1-3 dead,suckers
+repot plant 0 3-4 dislikes
+temp 15-25
+ease easy
+@jujube || jujube|ziziphus
+soil sandyloam
+water 7 3-7 7 0 drought est
+light sun 6-10
+pot bed
+dis noserious
+fert bal 1-2/y 3-9
+prune 12-3 shape
+repot plant 0 2-3
+temp 18-30
+ease easy
+@loquat || loquat|eriobotrya
+soil loam
+water 7 7 7-14 14 week25 est
+light sun 6-8
+pot bed w60
+dis fireblight leafspot canker scab
+fert bal 3/y 3-8
+prune 6-7 shape,thin
+repot plant 0 3-4
+temp 15-28 -10
+ease easy
+@feijoa || feijoa|acca-sel|pineapple-guava
+soil loam
+water 7 7 14 14-21 week25 est
+light sun_part 5-8
+pot bed w60
+dis noserious
+fert bal 60 4-10
+prune 10-12 shape,thin
+repot plant 0 3-4
+temp 18-28 -10
+ease easy
+@banana || banana|musa(-|$)|plantain
+soil humus
+water 3-7 2-5 5-7 7-14 surface
+light sun 6-10
+pot 40-60 up1
+dis rootrot leafspot fusarium virus anthrac
+fert highK 14-30 3-10
+prune 1-12 dead,suckers
+repot repot 1-2 3-5
+temp 24-32 10
+bloom once
+ease medium
+@pineapple || pineapple(?!-(lily|guava|sage))|ananas
+soil airy
+water 7 7 7-14 14-21 top5
+light sun 6-10
+pot 20-35 snug
+dis rootrot phytoph blackrot fusarium
+fert bal 14-30 3-9
+prune 1-12 dead
+repot repot 2-3 3-8
+temp 20-30 15
+bloom once
+ease easy
+@dragon_fruit || dragon-?fruit|pitaya|hylocereus|selenicereus-und
+soil cactus
+water 7-10 5-7 10-14 14-21 top5
+light sun 6-8
+pot 30-50 up1
+dis rootrot anthrac bactspot
+fert bal 30-60 3-9
+prune 11-3 shape,thin
+repot repot 2-3 3-4
+temp 18-32 5
+ease easy
+@passion_fruit || passion-?fruit|passiflora-edu
+soil loam
+water 3-5 2-4 4-7 7-10 moist
+light sun 6-10
+pot bed w60
+dis rootrot fusarium virus nemat
+fert highK 30 3-9
+prune 2-4 hard,thin
+repot plant 0 3-5
+temp 20-30 0
+ease medium
+@avocado || avocado|persea
+soil airy
+water 5-7 5-7 7-10 10-14 top5
+light sun 6-10
+pot 25-45 up1
+dis rootrot phytoph anthrac scab canker
+fert bal 14-30 3-9
+prune 1-3 pinch,shape
+repot repot 1-2 3-4
+temp 16-29 16
+ease medium
+@mango || mango(?!steen|ld)|mangifera
+soil sandyloam
+water 3-5 3-4 5-7 14 moist
+light sun 8-10
+pot 40-60 up1
+dis anthrac pmildew rootrot
+fert bal 3/y 3-10
+prune 8-10 shape,dead
+repot repot 1-2 3-4
+temp 24-30 5
+ease medium
+@papaya || papaya|carica-pap
+soil sandyloam
+water 3-5 2-4 4-7 7-10 moist
+light sun 6-10
+pot bed s200-300 c57-76
+dis ringspot anthrac pmildew rootrot
+fert bal 14-30 3-10
+prune 0 none
+repot plant 0 3-5 dislikes
+temp 21-32 15
+ease medium
+@guava || guava(?!.*pine)|psidium
+soil loam
+water 7 7-14 7-14 28-30 drought
+light sun 6-10
+pot bed w45-60
+dis anthrac rootrot nemat
+fert bal 30-60 3-9
+prune 2-4 shape,suckers
+repot repot 1-2 3-4
+temp 23-28 -2
+ease easy
+@lychee || lychee|litchi|longan|rambutan
+soil acid
+water 7 5-7 7 14 surface
+light sun 6-10
+pot bed
+dis anthrac rootrot canker leafspot
+fert bal 60 3-9
+prune 2-4 shape,thin
+repot plant 0 3-8
+temp 20-32 2
+ease medium
+@tropical_fruit || cherimoya|annona|durian|jackfruit|star-?fruit|carambola|averrhoa|tamarind
+soil loam
+water 4-7 3-7 7 14 moist
+light sun 6-10
+pot bed
+dis rootrot leafspot anthrac
+fert bal 60 3-9
+prune 2-4 shape,thin
+repot plant 0 4-8
+temp 20-34 13
+ease medium
+@date_palm || phoenix-dact|date-palm|coconut|cocos|elaeis|date-palm
+soil sandyloam
+water 7 5-7 7-10 14 top5
+light sun 6-10
+pot bed
+dis rootrot yellows leafspot
+fert palm 2-4/y 3-9
+prune 4-9 dead
+repot plant 0 4-8
+temp 21-32 15
+ease medium
+@nut || chestnut(?!.*horse)|castanea|hazel|filbert|corylus|pecan|carya|walnut|juglans
+soil loam
+water 7 7-10 14 0 week25 est
+light sun 6-10
+pot bed
+dis scab leafspot canker anthrac pmildew
+fert bal 1/y 3-4
+prune 1-3 dead,train
+repot plant 0 3-4,11
+temp 15-30
+ease medium
+@nut_tropical || cashew|anacardium|macadamia|pistachio|pistacia
+soil sandyloam
+water 7 5-14 7-14 14 drought est
+light sun 6-10
+pot bed
+dis rootrot vertic leafspot canker
+fert bal 1-2/y 3-9
+prune 1-3 shape,dead
+repot plant 0 3-5
+temp 18-32 7
+ease medium

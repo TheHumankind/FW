@@ -26,7 +26,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -36,17 +35,16 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
-import com.example.flowerworld.domain.model.HumidityLevel
 import com.example.flowerworld.domain.model.LightLevel
+import com.example.flowerworld.data.fake.TestSpecies
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.domain.model.SpeciesGroup
-import com.example.flowerworld.domain.model.SpeciesGrowthRate
-import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCenteredMessage
 import com.example.flowerworld.ui.components.AppDropdown
 import com.example.flowerworld.ui.components.AppTextField
+import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -117,7 +115,7 @@ fun GuideSearch(
             }
         }
         Text(
-            text = stringResource(R.string.species_attribution),
+            text = stringResource(R.string.guide_attribution),
             style = MaterialTheme.typography.bodySmall,
             modifier = Modifier.fillMaxWidth().padding(8.dp)
         )
@@ -142,7 +140,6 @@ private fun SpeciesList(species: List<PlantSpecies>, onSpeciesClick: (PlantSpeci
 @Composable
 private fun SpeciesCard(species: PlantSpecies, language: String, season: Season, onClick: () -> Unit) {
     val title = species.displayName(language)
-    val days = species.wateringDaysFor(season)
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -179,7 +176,7 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
             Text(
                 text = listOfNotNull(
                     stringResource(species.light.nameRes),
-                    days?.let { pluralStringResource(R.plurals.every_n_days, it, it) }
+                    species.watering.days[season]?.let { everyDaysText(it) }
                 ).joinToString(" · "),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -195,13 +192,7 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
 private fun SpeciesCardPreview() {
     FlowerWorldTheme {
         SpeciesCard(
-            species = PlantSpecies(
-                id = "aglaonema", name = "Aglaonema", names = mapOf("ru" to "Аглаонема"),
-                description = "", examples = "", careTips = "", origin = "Tropical Asia",
-                wateringDays = mapOf(Season.Spring to 7), light = LightLevel.LowIndirect,
-                humidity = HumidityLevel.Medium, temperatureC = 18..27, toxicity = ToxicityLevel.Toxic,
-                growthRate = SpeciesGrowthRate.Moderate, group = SpeciesGroup.Foliage, isHouseplant = true
-            ),
+            species = TestSpecies,
             language = "ru",
             season = Season.Spring,
             onClick = {}

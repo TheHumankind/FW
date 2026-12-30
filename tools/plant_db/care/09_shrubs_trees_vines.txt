@@ -1,0 +1,190 @@
+# "est" after the water rule: the interval is for the first 1-2 years; established plants need water only in drought
+# "bed" without numbers: spacing comes per plant from the NC State planting-space field and the mature width
+@shrub_spring || lilac|syringa|forsythia|weigela|philadelphus|mock-orange|viburnum|chaenomeles|quince-flow|witch-?hazel|hamamelis|loropetalum|osmanthus|cotoneaster|pyracantha|firethorn|mahonia|physocarpus|ninebark|daphne|chimonanthus|(iowa|umd|clemson)/.*(prun|water|plant).*shrub
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun_part 4-8
+pot bed w30-60
+dis leafspot pmildew canker rootrot
+fert slow 1/y 3-4
+prune 5-6 thin after_bloom
+repot plant 0 3-4,9-10
+temp 13-27
+ease easy
+@shrub_summer || abelia|callicarpa|beautyberry|buddle|butterfly-bush|caryopteris|hibiscus-syr|rose-of-sharon|spir(a)?ea|amorpha|(iowa|umd|clemson)/.*(prun|water|plant).*shrub
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun 6-8
+pot bed w40-50
+dis leafspot rootrot rust canker
+fert slow 1/y 3-4
+prune 2-3 hard,thin
+repot plant 0 3-4,9-10
+temp 15-30
+ease easy
+@shrub_acid || azalea|rhododendron|camellia|pieris|kalmia|mountain-laurel|heather|calluna|erica
+soil acid
+water 7 7-10 7-14 0 week25 est
+light part 2-6
+pot bed w30-45 c19
+dis rootrot leafspot petal chlorosis canker
+fert acid 1-2/y 3-6
+prune 5-6 spent,shape after_bloom
+repot plant 0 3-4,9-10
+temp 10-24
+ease medium
+@shrub_evergreen || arborvitae|thuja|berberis|barberry|boxwood|buxus|euonymus|holl(y|ies)(?!hock)|ilex|juniper|nandina|photinia|privet|ligustrum|yew|taxus|(iowa|umd|clemson)/.*(prun|water|plant).*(shrub|evergreen)
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun_part 4-8
+pot bed w30 c10-75
+dis leafspot rootrot canker tipblight
+fert slow 1/y 3-4
+prune 2-3,6-7 shape,dead
+repot plant 0 3-4,9-10
+temp 10-27
+ease easy
+@hydrangea || hydrangea
+soil humus
+water 5-7 3-7 7 0 week25
+light part 3-6
+pot bed w45-60
+dis leafspot pmildew botrytis
+fert bal 1-3/y 3-7
+prune 2-3 hard,spent
+repot plant 0 3-4,9-10
+temp 15-26
+ease easy
+@rose || (^|/|-)roses?(-|$)(?!.*(sharon|moss|mallow|christmas|lenten|desert))
+soil loam
+water 7 3-7 7 0 week25
+light sun 6-8
+pot bed w30-50
+dis blackspot pmildew rust botrytis canker
+fert rose 28-42 4-8
+prune 2-3 hard,dead
+repot plant 0 3-4
+temp 15-26
+ease medium
+@lavender || lavand|lavender|russian-sage|perovskia
+soil sand
+water 7-14 14-21 14-21 0 top5
+light sun 6-10
+pot bed w20-40
+dis rootrot leafspot
+fert bal_quarter 1/y 3-4
+prune 3-4,8-9 shape after_bloom
+repot plant 0 4-5
+temp 15-30
+ease easy
+@shrub_tender || callistemon|bottlebrush|oleander|nerium|plumbago|bougainvillea
+soil loam
+water 7 3-7 7-10 14-21 top5
+light sun 6-10
+pot bed c20
+dis leafspot rootrot bactspot
+fert bal 30 3-9
+prune 2-3 hard,shape
+repot repot 2-3 3-4
+temp 18-30 5
+ease easy
+@tree_deciduous || (^|/|-)(ash|fraxinus|aspen|populus|poplar|beech|fagus|robinia|locust|catalpa|elm|ulmus|ginkgo|hornbeam|carpinus|aesculus|horse-?chestnut|linden|tilia|oaks?|quercus|liquidambar|sweetgum|sycamore|platanus|liriodendron|tulip-tree|willows?|salix)(-|$)|(iowa|umd|clemson)/.*(prun|water|plant|fertiliz).*trees?
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun 6-10
+pot bed
+dis canker leafspot anthrac pmildew
+fert slow 1/y 3-4,10-11
+prune 12-3 dead,thin
+repot plant 0 3-4,9-11
+temp 13-27
+ease easy
+@tree_bleeder || (^|/|-)(birch|betula|maples?|acer)(-|$)|(iowa|umd|clemson)/.*(prun|water|plant|fertiliz).*trees?
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun_part 4-8
+pot bed
+dis canker vertic chlorosis leafspot anthrac
+fert slow 1/y 3-4,10-11
+prune 6-8 dead,thin
+repot plant 0 3-4,9-11
+temp 10-24
+ease easy
+@japanese_maple || acer-palm|japanese-maple
+soil humus
+water 5-7 3-7 7-10 0 week25
+light part 2-6
+pot bed c57
+dis scorch vertic leafspot anthrac canker
+fert slow 1/y 3-4
+prune 12-2,6-8 dead,thin
+repot repot 2-3 3-4
+temp 13-24
+ease medium
+@tree_flowering || crab-?apple|malus-(?!dom)|crape-?myrtle|crepe|lagerstro|dogwood|cornus|hawthorn|crataegus|magnolia|redbud|cercis|serviceberry|amelanchier|albizia|mimosa-tree|smoke-?tree|cotinus|flowering-cherr|prunus-(serr|mume|sub|x-yed)|(iowa|umd|clemson)/.*(prun|water|plant|fertiliz).*trees?
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun_part 4-8
+pot bed w60 c30
+dis leafspot pmildew canker rust fireblight
+fert slow 1/y 3-4
+prune 2-3 dead,thin
+repot plant 0 3-4,9-11
+temp 13-27
+ease easy
+@conifer || conifer|evergreen-tree|(^|/|-)(pines?|pinus|spruces?|picea|firs?|abies|larch|larix|cedars?|cedrus|redwood|sequoia|metasequoia|taxodium|bald-?cypress|cupressus|araucaria-arau)(-|$)(?!.*(norfolk|house))|(iowa|umd|clemson)/.*(prun|water|plant|fertiliz).*trees?
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun 6-10
+pot bed w45
+dis needle canker tipblight rootrot rust
+fert slow 1/y 3-4
+prune 2-3 dead,shape
+repot plant 0 3-4,8-10
+temp 10-24
+bloom none
+ease easy
+@tree_tropical || eucalyptus|jacaranda|acacia|moringa|neem|plumeria|poinciana|delonix|camphor|cinnamomum-camph|adansonia|baobab|ficus-(relig|bengh)|dracaena-draco|ceiba|kapok|joshua|yucca-brev|mangrove
+soil sandyloam
+water 7 7 10-14 14-28 top5
+light sun 6-10
+pot bed w30-60
+dis rootrot leafspot anthrac pmildew
+fert bal 60-90 3-9
+prune 2-3 shape,dead
+repot repot 2-3 3-4
+temp 18-32 7
+ease medium
+@vine_hardy || parthenocissus|boston-ivy|virginia-creeper|gelsemium|jessamine|crossvine|bignonia|honeysuckle|lonicera|wisteria|trachelospermum|campsis|trumpet|passiflora-(inc|caer)|passion-?flower|(iowa|umd|clemson|wisc|ifas)/.*vines
+soil loam
+water 7 7-10 7-14 0 week25 est
+light sun_part 4-8
+pot bed w45-55
+dis leafspot pmildew canker rootrot
+fert bal 1/y 3-4
+prune 2-3 thin,shape
+repot plant 0 3-4,9-10
+temp 13-29
+ease easy
+@vine_annual || morning-glor|ipomoea-(purp|trico|alba|nil)|moonflower|hyacinth-bean|lablab|thunbergia|black-eyed-susan-vine|annual-vine
+soil loam
+water 7 3-7 7 0 week25
+light sun 6-8
+pot bed w30 c11-19
+dis leafspot rust pmildew rootrot
+fert lowN 30 5-8
+prune 5-6 pinch
+repot annual 1 5-6 after_frost
+temp 18-30 10
+ease easy
+@clematis || clematis
+soil humus
+water 7 7 7-14 0 week25
+light sun_part 4-8
+pot bed w45-60
+dis clemwilt pmildew leafspot rust
+fert bal 28-42 4-8
+prune 2-3 hard,dead
+repot plant 0 3-4,9-10
+temp 15-21
+ease medium

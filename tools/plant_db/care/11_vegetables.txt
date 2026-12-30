@@ -1,0 +1,432 @@
+@tomato || tomato|physalis|ground-cherr
+soil loam
+water 5-7 2-5 5-7 0 week25
+light sun 8-10
+pot bed s60-90 w30-50 c19-38
+dis earlyblight lateblight leafspot fusarium endrot
+fert highK 7-21 5-8
+prune 6-8 suckers
+repot sow 1 5-6 after_frost
+temp 18-29 10
+bloom 6-9
+ease medium
+@pepper || (^|/|-)(peppers?|capsicum|chil[ei]s?|jalape|habanero)(-|$)
+soil loam
+water 5-7 2-5 5-7 0 week25
+light sun 6-10
+pot bed s30-45 w22-30 c11-19
+dis bactspot virus endrot leafspot anthrac
+fert bal 14-28 6-9
+prune 5-6 pinch
+repot sow 1 5-6 after_frost
+temp 21-29 10
+bloom 6-9
+ease medium
+@eggplant || eggplant|solanum-melon
+soil loam
+water 5-7 2-5 5-7 0 week25
+light sun 6-10
+pot bed s45-60 w30 c19
+dis vertic virus leafspot nemat bactwilt
+fert bal 21-28 6-8
+prune 6-7 suckers
+repot sow 1 5-6 after_frost
+temp 21-30 10
+bloom 6-9
+ease medium
+@cucumber || cucumber
+soil loam
+water 5-7 2-5 5-7 0 week25
+light sun 6-10
+pot bed s30-90 w30 c10-19
+dis pmildew dmildew bactwilt virus anthrac
+fert bal 14-28 6-8
+prune 6-7 suckers
+repot sow 1 5-6 after_frost
+temp 21-29 10
+bloom 6-9
+ease easy
+@summer_squash || squash|zucchini|cucurbita-pep
+soil loam
+water 5-7 3-5 5-7 0 week25
+light sun 6-10
+pot bed s60-120 w45 c19
+dis pmildew dmildew virus endrot bactwilt
+fert bal 21-28 6-8
+prune 0 none
+repot sow 1 5-6 after_frost
+temp 18-29 10
+bloom 6-9
+ease easy
+@winter_squash || squash|pumpkin|cucurbita
+soil loam
+water 5-7 5-7 7 0 week25
+light sun 6-10
+pot bed s90-240 w45 c38-76
+dis pmildew dmildew virus endrot bactwilt
+fert bal 21-28 6-8
+prune 7-8 pinch
+repot sow 1 5-6 after_frost
+temp 18-29 10
+bloom 6-8
+ease easy
+@melon || melon|cantaloupe
+soil sandyloam
+water 5-7 3-7 7 0 week25
+light sun 8-10
+pot bed s60-180 w40 c19-57
+dis pmildew stemrot bactwilt fusarium dmildew
+fert bal 21-28 6-8
+prune 6-7 pinch
+repot sow 1 5-6 after_frost
+temp 21-32 10
+bloom 6-8
+ease medium
+@gourd || gourd|luffa|bitter-melon|chayote|winter-melon|lagenaria|momordica|benincasa|sechium
+soil loam
+water 5-7 3-7 7 0 week25
+light sun 6-10
+pot bed s60-180 c10-19
+dis pmildew dmildew anthrac virus fusarium
+fert bal 21-28 6-8
+prune 6-7 pinch
+repot sow 1 5-6 after_frost
+temp 21-32 10
+bloom 7-9
+ease easy
+@bean || (^|/|-)beans?(-|$)(?!.*(hyacinth|castor|fava))|phaseolus|edamame|soybean|cowpea|vigna|glycine-max
+soil loam
+water 5-7 4-7 7 0 week25
+light sun 6-10
+pot bed s5-15 w20-40 c8-19
+dis rust bactspot anthrac virus whitemold
+fert lowN 0-1/y 5-6
+prune 0 none
+repot sow 1 5-7 after_frost
+temp 18-29 5
+bloom 6-8
+ease easy
+@fava || fava|broad-bean|vicia-faba
+soil loam
+water 7 5-7 7 0 week25
+light sun 6-8
+pot bed s15-20 w30-45
+dis rust botrytis rootrot leafspot
+fert lowN 0-1/y 3-4
+prune 5-6 pinch
+repot sow 1 3-4,10-11
+temp 13-24 -6
+bloom 5-6
+ease easy
+@pea || (^|/|-)peas?(-|$)(?!.*(sweet|cow|butterfly|pigeon|chick))|pisum
+soil loam
+water 7 5-7 7 0 week25
+light sun_part 5-8
+pot bed s3-8 w30-45
+dis pmildew rootrot fusarium virus
+fert lowN 0-1/y 3-4
+prune 0 none
+repot sow 1 3-4,8
+temp 13-18 -2
+bloom 5-6
+ease easy
+@legume_field || chick-?pea|cicer|lentil|lens-cul|pigeon-pea|cajanus|peanut|arachis
+soil sandyloam
+water 7 7-10 14 0 drought
+light sun 6-10
+pot bed s10-30 w30-45
+dis rootrot leafspot virus rust
+fert lowN 0-1/y 4-5
+prune 0 none
+repot sow 1 4-5
+temp 18-30 0
+bloom 6-7
+ease easy
+@corn || (^|/|-)(sweet-)?corn(-|$)(?!.*(plant|flower|salad|poppy))|zea-mays
+soil loam
+water 7 4-7 7 0 week25
+light sun 6-10
+pot bed s20-30 w30 c19
+dis smut leafblight rust virus
+fert highN 2/y 6-7
+prune 0 none
+repot sow 1 4-6 after_frost
+temp 18-32 10
+bloom 7-8
+ease easy
+@okra || okra|abelmoschus
+soil loam
+water 7 7-10 7-10 0 week25
+light sun 6-10
+pot bed s30-60 w25-30
+dis pmildew rootrot fusarium nemat leafspot
+fert bal 2/y 6-8
+prune 0 none
+repot sow 1 5-6 after_frost
+temp 21-32 13
+bloom 7-9
+ease easy
+@asparagus || (^|/|-)asparagus(-off|-in|-pat|$|-rust|-plant)(?!.*fern)
+soil sandyloam
+water 7 7-14 14 0 week25
+light sun 6-10
+pot bed s35-45 w30-45
+dis rust rootrot crownrot fusarium
+fert bal 1-2/y 3-6
+prune 11-3 ground
+repot plant 15 3-4 dislikes
+temp 16-29
+bloom 5-6
+ease easy
+@artichoke || artichoke(?!.*jerus)|cynara|cardoon
+soil loam
+water 5-7 3-7 7 7-14 moist
+light sun 6-8
+pot bed s90-120 w45-60
+dis pmildew botrytis rootrot
+fert bal 30 4-9
+prune 10-11 ground,spent
+repot divide 3-4 3-5
+temp 13-24 -4
+bloom 7-9
+ease medium
+@rhubarb || rhubarb|rheum
+soil humus
+water 7-10 7-10 10-14 0 week25
+light sun_part 6-8
+pot bed s90-120 w50-60
+dis crownrot leafspot rootrot
+fert bal 1/y 3-4
+prune 4-6 spent
+repot divide 5-10 3-4
+temp 4-24
+bloom 5-6
+ease easy
+@celery || celery|celeriac|apium
+soil humus
+water 3-5 2-4 3-7 0 moist
+light sun_part 6-8
+pot bed s15-30 w20-30
+dis leafspot softrot rootrot yellows
+fert highN 14-28 5-8
+prune 0 none
+repot sow 1 4-5,7
+temp 15-21 7
+bloom none
+ease hard
+@cole || broccoli|brussels|cabbage(?!.*ornamental)|cauliflower|kohlrabi|collard|(^|/|-)kale(-|$)|cole-crop|brassica-ole
+soil loam
+water 5-7 3-7 7 0 week25
+light sun 6-10
+pot bed s30-60 w30 c19
+dis blackrot softrot dmildew clubroot leafspot
+fert highN 21-28 4-9
+prune 0 none
+repot sow 1 3-4,7-8
+temp 15-21 -3
+bloom none
+ease medium
+@asian_greens || bok-?choy|pak-choi|napa|mizuna|tatsoi|mustard|turnip-green|asian-(green|veg)|brassica-(rapa|juncea)|chinese-cabbage
+soil loam
+water 3-7 3-5 5-7 0 week25
+light sun_part 4-8
+pot bed s15-30 w15-30
+dis softrot leafspot dmildew blackrot clubroot
+fert highN 14-28 4-9
+prune 0 none
+repot sow 1 3-4,8-9
+temp 13-21 -3
+bloom none
+ease easy
+@lettuce || lettuce(?!.*water)|arugula|eruca|endive|escarole|radicchio|chicor|leafy-green|dandelion|salad-green|lactuca
+soil loam
+water 3-5 2-4 3-7 0 week25
+light sun_part 4-8
+pot bed s15-30 w15-30
+dis dmildew whitemold botrytis leafspot damping
+fert highN 14-28 3-9
+prune 0 harvest
+repot sow 1 3-5,8-9
+temp 13-20 -2
+bloom none
+ease easy
+@spinach || spinach|spinacia
+soil loam
+water 3-7 3-5 5-7 0 week25
+light sun_part 4-8
+pot bed s8-15 w15-30
+dis dmildew virus leafspot rust
+fert highN 1-2/y 3-9
+prune 0 harvest
+repot sow 1 3-4,8-9
+temp 10-18 -6
+bloom none
+ease easy
+@chard || chard|beet-?green|beta-vulg
+soil loam
+water 5-7 3-7 7 0 week25
+light sun_part 5-8
+pot bed s15-30 w30-40
+dis leafspot dmildew pmildew
+fert bal 21-42 5-9
+prune 0 harvest
+repot sow 1 3-5,7-8
+temp 13-24 -2
+bloom none
+ease easy
+@summer_greens || amaranth|malabar|basella|purslane|portulaca-ole|water-spinach
+soil loam
+water 5-7 3-5 7 0 week25
+light sun 6-10
+pot bed s15-30 w30-35 c10
+dis leafspot rootrot
+fert bal 28 5-8
+prune 0 harvest
+repot sow 1 5-6 after_frost
+temp 20-32 10
+bloom 7-9
+ease easy
+@beet || (^|/|-)beets?(-|$)|beta-vulg
+soil sandyloam
+water 7 5-7 7 0 week25
+light sun 6-8
+pot bed s8-10 w15-30
+dis leafspot damping rootrot pmildew
+fert bal 1-2/y 5-6
+prune 0 none
+repot sow 1 3-5,7-8
+temp 10-21 -4
+bloom none
+ease easy
+@carrot || carrot|daucus|parsnip|salsify|root-(veg|crop)|pastinaca
+soil sandyloam
+water 5-7 5-7 7 0 week25
+light sun 6-8
+pot bed s5-10 w20-30
+dis leafspot nemat rootrot damping pmildew
+fert lowN 21-30 5-7
+prune 0 none
+repot sow 1 3-6 dislikes
+temp 15-21 -4
+bloom none
+ease easy
+@radish || radish|raphanus|daikon
+soil sandyloam
+water 3-7 3-5 5-7 0 week25
+light sun 6-8
+pot bed s3-15 w15-30
+dis damping rootrot clubroot leafspot dmildew
+fert bal 1/y 3-9
+prune 0 none
+repot sow 1 3-5,8-9 dislikes
+temp 10-18 -3
+bloom none
+ease easy
+@turnip || turnip|rutabaga
+soil loam
+water 7 5-7 7 0 week25
+light sun 6-8
+pot bed s8-20 w20-40
+dis clubroot blackrot leafspot dmildew
+fert bal 1/y 4-8
+prune 0 none
+repot sow 1 3-4,7-8
+temp 13-21 -4
+bloom none
+ease easy
+@onion || (^|/|-)onions?(-|$)|leeks?(-|$)|scallion|shallot|allium-(cepa|porr|amp|fist)
+soil loam
+water 5-7 5-7 7 0 week25
+light sun 6-10
+pot bed s8-15 w20-30
+dis bulbrot dmildew botrytis softrot leafspot
+fert highN 21-28 4-6
+prune 0 none
+repot sow 1 3-4
+temp 13-24 -4
+bloom none
+ease easy
+@garlic || garlic(?!.*mustard)|allium-sat
+soil loam
+water 7 7 7-14 0 week25
+light sun 6-10
+pot bed s8-15 w15-30
+dis bulbrot rust nemat botrytis fusarium
+fert highN 1-3/y 3-5
+prune 6 spent
+repot plant 1 9-11
+temp 12-24
+bloom none
+ease easy
+@fennel || fennel|foeniculum
+soil loam
+water 5-7 5-7 7 0 week25
+light sun 6-8
+pot bed s20-30 w30 c19
+dis pmildew rootrot leafspot
+fert bal 14-30 6-9
+prune 7-8 spent
+repot sow 1 4-5,7
+temp 15-24 -5
+bloom 7-8
+ease easy
+@horseradish || horseradish|armoracia|wasabi
+soil loam
+water 7 7 7-10 0 week25
+light sun_part 4-8
+pot bed s30-60 c19-57
+dis leafspot rootrot
+fert bal 1/y 3-4
+prune 10-11 dead
+repot divide 1-2 3-4
+temp 10-24
+bloom 5-6
+ease easy
+@jerusalem_artichoke || jerusalem|sunchoke|helianthus-tub
+soil loam
+water 7 7-10 14 0 week25
+light sun 6-10
+pot bed s30-60 w45 c19
+dis pmildew rust whitemold
+fert bal 1/y 3-4
+prune 6-7,11 pinch,ground
+repot divide 1-2 3-4
+temp 18-27
+bloom 8-10
+ease easy
+@potato || (^|/|-)potato(es)?(-|$)(?!.*(sweet|vine|air))|solanum-tub
+soil sandyloam
+water 7 5-7 7-14 0 week25
+light sun 6-10
+pot bed s25-30 w30 c10-40
+dis lateblight earlyblight scab virus
+fert bal 1-2/y 4-6
+prune 0 none
+repot plant 1 3-5
+temp 15-21 2
+bloom 6-7
+ease easy
+@sweet_potato || sweet-?potato|ipomoea-bat
+soil sandyloam
+water 7 7 14 0 week25
+light sun 6-10
+pot bed s30-45 w30 c38-76
+dis fusarium blackrot nemat rootrot softrot
+fert lowN 1-2/y 5-7
+prune 0 none
+repot plant 1 5-6 after_frost
+temp 21-30 10
+bloom rare
+ease easy
+@yam || (^|/|-)yams?(-|$)|dioscorea|cassava|manihot
+soil loam
+water 7 7 14 0 week25
+light sun 6-10
+pot bed s90-120 w50-60
+dis nemat anthrac rootrot
+fert compost 1/y 4-5
+prune 0 none
+repot plant 1 3-5
+temp 22-32 14
+bloom rare
+ease medium

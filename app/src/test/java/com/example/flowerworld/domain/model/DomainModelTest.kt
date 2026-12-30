@@ -1,5 +1,6 @@
 package com.example.flowerworld.domain.model
 
+import com.example.flowerworld.data.fake.TestSpecies
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
@@ -59,40 +60,18 @@ class DomainModelTest {
     }
 
     @Test
-    fun speciesWateringFallsBackToTheNearestKnownSeason() {
-        val species = species(wateringDays = mapOf(Season.Summer to 7, Season.Autumn to 10))
+    fun suggestedWateringIsTheMiddleOfTheSeasonRange() {
+        val watering = TestSpecies.watering.copy(days = mapOf(Season.Summer to 3..7, Season.Autumn to 10..14))
 
-        assertEquals(10, species.wateringDaysFor(Season.Autumn))
-        assertEquals(7, species.wateringDaysFor(Season.Winter)) // no data for winter: summer is the nearest known
-        assertNull(species(wateringDays = emptyMap()).wateringDaysFor(Season.Spring))
+        assertEquals(12, watering.suggestedDays(Season.Autumn))
+        assertEquals(5, watering.suggestedDays(Season.Winter)) // not watered in winter: summer is the nearest known
+        assertNull(watering.copy(days = emptyMap()).suggestedDays(Season.Spring))
     }
 
     @Test
-    fun speciesShowsTheLocalizedNameWhenThereIsOne() {
-        val species = species(names = mapOf("ru" to "Аглаонема"))
-
-        assertEquals("Аглаонема", species.displayName("ru"))
-        assertEquals("Aglaonema", species.displayName("pl"))
+    fun speciesShowsLocalizedTextsWhenThereAreAny() {
+        assertEquals("Тестовое растение", TestSpecies.displayName("ru"))
+        assertEquals("Test plant", TestSpecies.displayName("pl"))
+        assertEquals("A made-up plant with large leaves.", TestSpecies.description("pl"))
     }
-
-    private fun species(
-        wateringDays: Map<Season, Int> = emptyMap(),
-        names: Map<String, String> = emptyMap(),
-    ) = PlantSpecies(
-        id = "aglaonema",
-        name = "Aglaonema",
-        names = names,
-        description = "",
-        examples = "",
-        careTips = "",
-        origin = "",
-        wateringDays = wateringDays,
-        light = LightLevel.LowIndirect,
-        humidity = HumidityLevel.Medium,
-        temperatureC = 18..27,
-        toxicity = ToxicityLevel.Toxic,
-        growthRate = SpeciesGrowthRate.Moderate,
-        group = SpeciesGroup.Foliage,
-        isHouseplant = true,
-    )
 }

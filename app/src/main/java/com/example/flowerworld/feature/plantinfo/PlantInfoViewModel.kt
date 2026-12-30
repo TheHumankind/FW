@@ -123,7 +123,7 @@ class PlantInfoViewModel(
     /** Sets the watering interval to what the guide recommends for the current season. */
     fun onUseRecommendedWatering() {
         val state = uiState.value as? PlantInfoUiState.Success ?: return
-        val days = state.species?.wateringDaysFor(Season.of(LocalDate.now().month)) ?: return
+        val days = state.species?.watering?.suggestedDays(Season.of(LocalDate.now().month)) ?: return
         viewModelScope.launch {
             val plant = state.plant
             plantRepository.updateDetails(plant.id, plant.title, plant.name, plant.notes, days * HoursInDay)

@@ -1,0 +1,155 @@
+@cereal_cool || (^|/|-)(barley|hordeum|oats?|avena|rye|secale|wheat|triticum|small-grains?)(-|$)
+soil loam
+water 7-10 7-10 14 0 drought
+light sun 6-10
+pot bed s3-5
+dis rust pmildew leafspot smut fusarium
+fert highN 1-2/y 3-4
+prune 0 none
+repot sow 1 3-4,9-10
+temp 12-25
+bloom 5-7
+ease easy
+@cereal_warm || millet|sorghum|teff|eragrostis
+soil loam
+water 7-10 7-10 14 0 drought
+light sun 6-10
+pot bed s5-15
+dis rust smut leafspot leafblight anthrac
+fert highN 1-2/y 5-7
+prune 0 none
+repot sow 1 5-6 after_frost
+temp 21-35 0
+bloom 7-9
+ease easy
+@rice || (^|/|-)rice(-|$)|oryza
+soil clay
+water 1-2 1-2 1-3 0 flood
+light sun 6-10
+pot bed s15-25 c19
+dis blast leafspot smut bactspot
+fert highN 1-2/y 5-7
+prune 0 none
+repot sow 1 4-6
+temp 20-35 12
+bloom 7-9
+ease hard
+@pseudocereal || buckwheat|fagopyrum|quinoa|chenopodium|grain-amar|amaranth
+soil loam
+water 7 7-10 14 0 drought
+light sun 6-10
+pot bed s10-30 w30-45
+dis dmildew leafspot rootrot
+fert bal 1-2/y 5-7
+prune 0 none
+repot sow 1 4-6
+temp 15-28 2
+bloom 7-9
+ease easy
+@oilseed || canola|rapeseed|flax(?!-lil)|linum-usi|safflower|carthamus|sesame|sesamum|oil-?seed|mustard|sunflower
+soil loam
+water 7-10 7-10 14 0 drought
+light sun 6-10
+pot bed s10-30 w25-40
+dis pmildew leafspot rust whitemold fusarium
+fert highN 1-2/y 4-6
+prune 0 none
+repot sow 1 4-5
+temp 15-28 -3
+bloom 6-8
+ease easy
+@forage || alfalfa|medicago|clover|trifolium
+soil loam
+water 7-10 7-10 14 0 drought
+light sun 6-10
+pot bed s2-15
+dis nemat leafspot rootrot rust
+fert lowN 1/y 3-4
+prune 5-9 mow
+repot sow 3-5 3-4,8-9
+temp 12-26
+bloom 5-9
+ease easy
+@fibre || cotton(?!wood)|gossypium|(^|/|-)hemp(-|$)|cannabis|jute|corchorus|sisal|agave-sis
+soil loam
+water 7 5-7 14 0 week25
+light sun 6-10
+pot bed s15-90
+dis rootrot leafspot stemrot fusarium
+fert bal 1-2/y 5-7
+prune 0 none
+repot sow 1 4-6 after_frost
+temp 20-32 10
+bloom 7-9
+ease medium
+@hops || (^|/|-)hops?(-|$)|humulus
+soil loam
+water 7 3-7 7-14 0 week25
+light sun 6-10
+pot bed s90-150 c76
+dis dmildew pmildew virus
+fert highN 30 4-7
+prune 3-4,9-10 ground
+repot plant 0 3-4
+temp 15-24
+bloom 7-8
+ease easy
+@sugarcane || sugar-?cane|saccharum
+soil loam
+water 5-7 3-5 7 7-14 moist
+light sun 6-10
+pot bed s90-150
+dis smut rust virus leafspot
+fert highN 30-60 4-9
+prune 2-3 ground
+repot divide 3-5 3-4
+temp 24-34 12
+bloom rare
+ease easy
+@tobacco || tobacco|nicotiana
+soil sandyloam
+water 5-7 3-7 7 0 week25
+light sun 6-10
+pot bed s45-90
+dis virus ringspot nemat
+fert bal 21-30 5-8
+prune 7-8 spent,pinch
+repot sow 1 5-6 after_frost
+temp 20-30 5
+bloom 7-9
+ease medium
+@spice_tree || piper-nig|black-pepper|cacao|theobroma|cinnamo|clove(?!r)|syzygium|nutmeg|myristica|hevea
+soil humus
+water 5-7 3-7 7 7-10 moist
+light part 3-6
+pot bed c19-38
+dis rootrot leafspot anthrac canker
+fert bal 30-60 3-9
+prune 2-4 shape,dead
+repot repot 1-2 3-4
+temp 21-32 13
+ease hard
+@sprouts || sprout(?!.*brussel)
+soil jar
+water 1 1 1 1 rinse
+light shade 0
+pot jar
+dis pathogens mould
+fert none
+prune 0 none
+repot sow 0 1-12
+temp 18-24
+bloom none
+ease easy
+@microgreens || microgreen|sprout(?!.*brussel)|shoots
+soil tray
+water 1-2 1-2 1-2 1-2 moist
+light bright 4-8
+pot tray
+dis damping mould
+fert none
+prune 0 harvest
+repot sow 0 1-12
+temp 18-24
+bloom none
+ease easy

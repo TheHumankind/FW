@@ -1,0 +1,155 @@
+# pot: "bed s<spacing cm> c<container litres>" = open ground plus the smallest sensible container
+@spring_bulb || (ncsu|mbg|umd|iowa|wisc|clemson|ifas)/.*(tulip|daffodil|narcissus|crocus|hyacinth(?!-bean)|muscari|scilla|galanthus|snowdrop|fritillaria|camassia|chionodoxa|spring-?.*bulb|allium-(gig|afl|chr|sph|mol|xx)|iris-(hol|ret|x-hol))
+soil sandyloam
+water 7 0 7-10 0 week25
+light sun_part 4-8
+pot bed s5-15 w20-30
+dis bulbrot botrytis virus softrot fusarium
+fert bulb 1-2/y 3,10
+prune 4-6 spent,dead
+repot divide 3-5 6-10
+temp 10-18
+ease easy
+@saffron || crocus-sativus|saffron|crocus
+soil sandyloam
+water 7-10 0 7 7-14 week25
+light sun 6-8
+pot bed s8-10 w30 c10
+dis bulbrot rootrot
+fert bulb 1/y 9
+prune 4-5 dead
+repot divide 3-5 6-8
+temp 10-20
+ease medium
+@tender_bulb_spring || anemone-coronaria|ranunculus|freesia
+soil sandyloam
+water 5-7 0 7 7-10 moist
+light sun 5-8
+pot bed s8-20 w15-20
+dis bulbrot pmildew leafspot virus
+fert bal 14 2-5
+prune 4-6 spent,dead
+repot lift 1 9-11 lift
+temp 10-20
+ease medium
+@calla || calla|zantedeschia
+soil humus
+water 5-7 3-7 7-10 0 moist
+light sun_part 3-6
+pot bed s30-45 w20-30
+dis softrot rootrot bulbrot botrytis
+fert bal 14-30 4-8
+prune 6-10 spent,dead
+repot divide 2-4 3-4 lift
+temp 16-27
+ease medium
+@canna || canna
+soil humus
+water 5-7 3-7 7 0 week25
+light sun 6-10
+pot bed s30-90 w30-45
+dis rust leafspot virus bactspot
+fert bal 30 5-9
+prune 7-11 spent,ground
+repot divide 2-4 3-5 lift
+temp 20-32
+ease easy
+@crocosmia || crocosmia
+soil humus
+water 7 7 7-14 0 week25
+light sun_part 5-8
+pot bed s15-20 w30-40
+dis bulbrot rust
+fert bal 1/y 3-4
+prune 8-10 spent
+repot divide 2-4 3-4
+temp 15-27
+ease easy
+@dahlia || dahlia
+soil loam
+water 7 3-7 7 0 week25
+light sun 6-8
+pot bed s30-90 w30-50
+dis pmildew virus botrytis bulbrot gall
+fert highK 14-30 6-9
+prune 6-10 pinch,spent,ground
+repot lift 1 4-5 lift
+temp 18-24
+ease medium
+@gladiolus || gladiol
+soil sandyloam
+water 7 5-7 7 0 week25
+light sun 6-8
+pot bed s10-15 w30
+dis bulbrot fusarium virus botrytis rust
+fert highK 1/y 6-7
+prune 7-9 spent
+repot lift 1 4-6 lift
+temp 15-25
+ease easy
+@tuberose || tuberose|polianthes|agave-amica
+soil humus
+water 7 3-7 7 0 week25
+light sun 6-8
+pot bed s15-20 w15-20
+dis noserious rootrot
+fert bal 30 5-9
+prune 8-10 spent
+repot lift 1-4 4-5 lift
+temp 20-32
+ease medium
+@lily || (^|/|-)lil(y|ies|ium)(?!.*(calla|water|valley|peace|day|canna|cobra|toad))|lilium
+soil humus
+water 7 5-7 7-10 0 week25
+light sun_part 6-8
+pot bed s15-45 w23-30
+dis botrytis virus bulbrot rootrot
+fert bal 30 4-7
+prune 7-10 spent,ground after_bloom
+repot divide 3-4 9-10
+temp 15-24
+ease easy
+@daylily || daylil|hemerocallis
+soil loam
+water 7 5-7 7-14 0 week25
+light sun_part 6-8
+pot bed s45-60 w30-45 c5-15
+dis leafspot rust crownrot
+fert bal 1-2/y 3-6
+prune 6-10 spent,dead
+repot divide 3-5 8-9
+temp 16-22
+ease easy
+@iris || (^|/|-)iris(es)?(-|$)
+soil loam
+water 7 7-14 7-14 0 week25
+light sun 6-8
+pot bed s30-60 c8
+dis softrot leafspot bulbrot virus
+fert lowN 1-2/y 3-6
+prune 6-11 spent,dead
+repot divide 3-5 7-8
+temp 13-24
+ease easy
+@peony || peon(y|ies)|paeonia
+soil loam
+water 7-14 7-14 10-14 0 week25
+light sun 6-8
+pot bed s90-120 w45-60
+dis botrytis leafspot pmildew phytoph rootrot
+fert lowN 1/y 3-6
+prune 5-11 spent,ground
+repot divide 5-10 9-10 dislikes
+temp 13-24
+ease easy
+@agapanthus || agapanthus
+soil loam
+water 7 7 7-14 0-21 week25
+light sun_part 5-8
+pot bed s20-60 w20-30
+dis botrytis rootrot pmildew
+fert bal 30 4-8
+prune 8-10 spent
+repot divide 4-5 3-5
+temp 15-27
+ease easy

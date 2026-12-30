@@ -1,0 +1,178 @@
+# Evidence read by eye where the automatic extractor missed it: group | field | page | words that the page contains
+gladiolus | fert | https://www.rhs.org.uk/plants/gladioli/growing-guide | potassium rich fertiliser .{0,60}when flowers spikes start to emerge
+gladiolus | fert | https://plantcaretoday.com/grow-gladiolus-top-care-tips-success.html | flower spikes begin to produce .{0,60}feeding with liquid fertilizer
+gladiolus | fert | https://www.epicgardening.com/gladiolus/ | boost just before flowering
+gladiolus | ftype | https://www.epicgardening.com/gladiolus/ | before flowering with low-nitrogen fertilizer
+crocosmia | fert | https://plantcaretoday.com/crocosmia-bulbs.html | all-purpose fertilizer during the early spring
+lawn | fert | https://harvesttotable.com/how-to-fertilize-a-lawn/ | fertilized at least twice a year
+lawn | fert | https://www.almanac.com/plant/bermudagrass | nitrogen fertilizer two or more times during the growing season
+corn | fert,ftype | https://www.gardeningknowhow.com/edible/vegetables/corn/growing-popcorn-plants.htm | Side-dress again with
+corn | fert | https://harvesttotable.com/corn_growing_problems_troubles/ | 1 month after planting and again when the tassels form
+okra | fert | https://www.epicgardening.com/growing-okra/ | eight inches tall, and again a few weeks later
+beet | fert | https://harvesttotable.com/how_to_grow_beets/ | when sprouts first appear and again one month later
+beet | fert | https://hgic.clemson.edu/factsheet/carrot-beet-radish-parsnip/ | Sidedress fertilize these root crops when plants are 4 inches tall
+turnip | fert | https://www.almanac.com/plant/rutabagas | half about 4 weeks after planting
+turnip | fert | https://yardandgarden.extension.iastate.edu/how-to/growing-turnips-and-rutabagas-home-garden | 3-4 weeks after planting
+turnip | fert | https://www.epicgardening.com/rutabaga-plant/ | one month after planting
+horseradish | fert | https://www.almanac.com/plant/horseradish | Fertilize established horseradish in the early spring
+horseradish | fert | https://www.epicgardening.com/horseradish-plant/ | balanced vegetable fertilizer at the start of spring
+pseudocereal | fert | https://www.epicgardening.com/quinoa/ | four to six weeks after plants begin to grow
+corpse_flower | fert | https://www.chicagobotanic.org/blog/plant-science-conservation/care-and-feeding-giant-bloom | fertilized at every other watering
+cereal_cool | fert | https://extension.umd.edu/resource/high-protein-wheat-mid-atlantic-it-possible-or-profitable | N fertilizer application in the spring
+cereal_cool | fert,ftype | https://hort.purdue.edu/newcrop/duke_energy/Avena_sativa.html | dressing of nitrogen is beneficial
+cereal_cool | ftype | https://www.epicgardening.com/growing-wheat/ | amend soil with nitrogen
+cereal_warm | fert | https://www.epicgardening.com/millet-plant/ | at the planting time and then again four weeks later
+hops | fert | https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/hops/ | applied in spring and summer
+date_palm | fert | https://www.guide-to-houseplants.com/pygmy-date-palm.html | once in spring and again in summer
+tea | fert | https://www.rhs.org.uk/plants/2867/camellia-sinensis/details | mid-spring and early summer
+tea | fert | https://www.rhs.org.uk/plants/2868/camellia-sinensis-var-assamica/details | mid-spring and early summer
+bamboo | fert | https://plantura.garden/uk/trees-shrubs/bamboo/feeding-bamboo | two to three times at intervals of about four weeks
+bamboo | fert,ftype | https://www.rhs.org.uk/plants/types/grasses/bamboo/growing-guide | general purpose granular feed in spring
+yam | fert,ftype | https://www.epicgardening.com/cassava/ | Providing compost or a dose of organic fertilizer is enough
+yam | fert,ftype | https://www.lovethegarden.com/au-en/growing-guide/how-grow-care-yam | improved with plenty of compost
+ginseng | fert,ftype | https://www.gardeningknowhow.com/edible/herbs/ginseng/potted-ginseng-care.htm | Don.t fertilize ginseng
+rice | fert,ftype | https://www.epicgardening.com/how-to-grow-rice/ | top dressing of ammonium-based nitrogen
+sugarcane | fert | https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ | same amount of fertilizer that you applied at planting
+waterlily | fert,ftype | https://www.epicgardening.com/how-to-grow-lotus-root/ | Use fertilizer tablets
+waterlily | fert,ftype | https://www.rhs.org.uk/plants/waterlilies/growing-guide | aquatic feed
+marginal | fert | https://www.rhs.org.uk/plants/waterlilies/growing-guide | add slow-release aquatic feed every spring
+marginal | fert | https://www.gardeningknowhow.com/ornamental/water-plants/cattails/growing-cattails-in-pots.htm | Fertilize in early spring with a balanced liquid fertilizer or water plant food
+marginal | ftype | https://www.gardeningknowhow.com/ornamental/bulbs/iris/water-iris-plant-care.htm | general-purpose aquatic fertilizer
+sarracenia | fert,ftype | https://www.guide-to-houseplants.com/purple-pitcher-plant.html | Do not fertilize
+sarracenia | fert,ftype | https://plnts.com/en/care/houseplants-family/sarracenia | Do not fertilise Sarracenia
+sarracenia | fert,ftype | https://www.carnivero.com/pages/sarracenia-care-instructions | dead insect once a month
+darlingtonia | fert,ftype | https://www.guide-to-houseplants.com/california-pitcher-plant.html | Don.t fertilize the plant
+darlingtonia | fert,ftype | https://littleshopofhorrors.co.uk/cobra-lily-darlingtonia/ | feed live insects into the trap
+pinguicula | fert,ftype | https://rainbowcarnivorousplants.com/pages/butterworts-pinguicula-care | Feed every 2.3 weeks
+pinguicula | fert,ftype | https://plantcaretoday.com/pinguicula-butterwort-plant.html | the plants don.t need fertilizer
+curry_leaf | fert | https://www.gardeningknowhow.com/edible/herbs/curry/growing-curry-leaf.htm | every five weeks
+curry_leaf | ftype | https://gardeningsg.nparks.gov.sg/gardening-resource-library/curry-leaf-plant/ | high nitrogen fertiliser after hard pruning
+artichoke | temp | https://ipm.ucanr.edu/home-and-landscape/cultural-tips-for-growing-artichoke/ | 75° F in the day and 55° F at night
+ixora | temp,tmin | https://www.guide-to-houseplants.com/ixora-coccinea.html | 75°F/24°C
+pinguicula | tmin | https://rainbowcarnivorousplants.com/pages/butterworts-pinguicula-care | 45
+fennel | tmin | https://plantura.garden/uk/vegetables/fennel/fennel-overview | – 4 °C
+geogenanthus | tmin | https://hgic.clemson.edu/factsheet/how-to-grow-and-care-for-geo-plants-geogenanthus-spp/ | below 50
+geogenanthus | temp | https://hgic.clemson.edu/factsheet/how-to-grow-and-care-for-geo-plants-geogenanthus-spp/ | 65°F and 75°F
+fava,pea,legume_field,oilseed,cereal_warm | tmin | https://www.ndsu.edu/agriculture/ag-hub/resistance-crops-frost-different-development-phases | Resistance of Crops to Frost In Different Development Phases
+pea,turnip,asian_greens,chard,beet,carrot,radish,lettuce,spinach | tmin | https://madison.ces.ncsu.edu/news/how-do-i-protect-my-garden-from-frost/ | semi-hardy should be covered
+turnip,asian_greens,chard,beet,carrot,radish,lettuce,spinach,cabbage | tmin | https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables | light freezes
+turnip,asian_greens,chard,beet,carrot,radish,lettuce,spinach,cabbage,pea | tmin | https://lancaster.unl.edu/frost-cold-temperatures-bring-end-gardening-season/ | Can withstand light frosts
+gourd,tomato,pepper,cucumber,okra,eggplant | tmin | https://extension.sdstate.edu/fall-frost-tolerance-common-vegetables | may even begin to suffer
+sempervivum | pkind,pmon | https://plantcaretoday.com/sempervivum-arachnoideum.html | spent rosettes and blooms should be carefully removed
+sempervivum | pkind,pmon | https://plants.ces.ncsu.edu/plants/sempervivum-tectorum/ | die after bloom and should be removed
+jerusalem_artichoke | pkind | https://www.rhs.org.uk/vegetables/jerusalem-artichokes/grow-your-own | cut down the stems to about 8cm
+jerusalem_artichoke | pkind | https://www.epicgardening.com/jerusalem-artichoke-plant/ | down to 4 feet in mid-summer
+jerusalem_artichoke | pkind | https://www.almanac.com/plant/jerusalem-artichokes | cut the stalks back in late fall
+floating | pkind,pmon | https://www.gardeningknowhow.com/ornamental/water-plants/water-hyacinth/growing-water-hyacinth.htm | Thin the plants when they cover
+floating | pkind,pmon | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281696 | Net out excess
+loquat | pmon,pkind | https://harvesttotable.com/how-to-grow-loquats/ | Prune loquats after harvest
+loquat | pmon,pkind | https://hort.purdue.edu/newcrop/morton/loquat.html | pruning after harvest
+cymbidium | pkind,pmon | https://www.epicgardening.com/cymbidium-orchids/ | cut off the flower spike when
+cymbidium,dendrobium,vanda | pkind | https://plantcaretoday.com/indoor-orchid-care.html | cut back the flower stem
+cymbidium,dendrobium,vanda | pkind | https://www.almanac.com/plant/orchids | cut off the spent flower spike
+cymbidium,dendrobium,vanda | pkind | https://www.gardeningknowhow.com/ornamental/flowers/orchids/repotting-orchid-plants.htm | Prune old flower spikes
+lawn | pkind | https://harvesttotable.com/how-to-grow-festuca-fescue/ | mow to 1.5
+cotyledon | pkind | https://www.gardenia.net/plant/cotyledon-tomentosa-bear-paw-succulent-grow-care-guide | Prune using clean
+tropical_fruit | pmon | https://harvesttotable.com/how-to-grow-cherimoya/ | when new growth starts, prune
+jujube | pmon | https://hort.purdue.edu/newcrop/morton/indian_jujube.html | at the beginning of dormancy
+gloxinia | repot,rmon | https://harvesttotable.com/how-to-grow-gloxinia-sinningia/ | In spring, repot
+streptocarpus | rmon | https://www.rhs.org.uk/plants/streptocarpus/growing-guide | when they are repotted in the spring
+medinilla | repot | https://www.guide-to-houseplants.com/medinilla-magnifica.html | every couple years
+gynura | repot | https://www.ukhouseplants.com/plants/purple-passion | only twice in its lifetime
+corpse_flower | repot,rmon | https://www.plantdelights.com/blogs/articles/how-to-grow-amorphophallus-titanum | every 6 to 24 months
+corpse_flower | repot,rmon | https://www.gardeningknowhow.com/houseplants/voodoo-lily/grow-a-corpse-flower-houseplant.htm | take the corm out of the pot
+geogenanthus | repot | https://www.gardeningknowhow.com/houseplants/geogenanthus-ciliatus-care | once per year
+vietnamese_coriander | repot | https://sunset.com/food-wine/kitchen-assistant/cooking-herbs/cooking-herbs_5 | couple of times a season|repot
+mango | repot | https://balconygardenweb.com/how-to-grow-mango-tree-in-pot/ | in a year or two
+lemon_cypress | repot,rmon | https://www.livelyroot.com/pages/cypress-care-guide | Repot in the spring
+lemon_cypress | repot | https://www.livelyroot.com/pages/cypress-care-guide | 2 Years
+staghorn | repot | https://www.joyusgarden.com/how-i-potted-my-staghorn-fern-to-grow-in-the-desert/ | 5 or 6 years ago
+guava | rmon | https://www.gardeningknowhow.com/edible/fruits/guava/guava-growing-indoors.htm | every spring
+horseradish | repot | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=250254 | grown as an annual
+streptocarpus | repot | https://harvesttotable.com/how-to-grow-cape-primrose-streptocarpus/ | repot
+pineapple | repot | https://www.gardenia.net/guide/how-to-grow-a-pineapple-indoors-guide-to-fruit-care | every 2–3 years
+pineapple | rmon | https://www.livelyroot.com/pages/pineapple-care-guide | Repot in the spring
+streptocarpus | repot,rmon | https://hub.suttons.co.uk/gardening-advice/how-to-grow-streptocarpus | slightly larger pot each spring
+guava,mango,lychee | repot | https://www.aol.com/articles/repot-fruit-tree-without-harming-210100884.html | every one to two years|one to two years
+loquat | temp | https://www.jstage.jst.go.jp/article/cib/17/0/17_J-17-040/_article/-char/en | 20°C in spring, 25°C in the rainy season
+ginseng | temp | https://agris.fao.org/search/en/records/647750f0bc45d9ecdbc07f6f | American ginseng were 20 deg C
+grape | temp | https://agris.fao.org/search/en/records/65debc456eef00c2cea10b17 | optim.*(temperature|photosynthe).*(30/25|20/15)
+mango | temp | https://apps.worldagroforestry.org/treedb2/speciesprofile.php?Spid=1112 | optimum temperature being about 24-27
+tea | temp | https://temperate.theferns.info/plant/Camellia+sinensis | shoot growth are 18 - 30
+okra | temp | https://www.aces.edu/blog/topics/crop-production/guide-to-growing-okra-in-alabama/ | between 70 and 80 degrees F
+yam | temp | https://www.mdpi.com/2073-4395/16/7/724 | optimal growth occurs between 25 and 30
+sugarcane | temp | https://www.bamis.gov.bd/en/crops/view/12 | optimum temperature 25
+mulberry | temp | https://www.fao.org/4/x9895e/x9895e04.htm | from 24 to 28
+welwitschia | temp | https://botanicgarden.wales/2021/08/creeping-curiosities-welwitschia-mirabilis/ | kept at 24°C during the day
+welwitschia | temp,tmin | https://www-archiv.fdm.uni-hamburg.de/b-online/earle/we/welwitschiaceae.htm | 21-23°C during the day
+bamboo | temp | https://www.guaduabamboo.com/phyllostachys-edulis/ | varies from 15 to 21
+floating | temp | https://www.mdpi.com/2223-7747/15/11/1649 | between 20 °C and 30
+floating | temp | https://en.wikipedia.org/wiki/Pistia | 22–30 °C
+lemon_cypress | temp | https://new.bloomscape.com/plant-care-guide/conifer/ | 60-70
+lemon_cypress | temp | https://treefluent.com/how-to-take-care-of-a-lemon-cypress-tree-indoors/ | 65°F and 75°F
+dahlia | temp | https://www.longfield-gardens.com/blogs/dahlia-care/can-you-grow-dahlias-in-a-greenhouse-a-simple-guide | between 65°F and 75°F
+moss | water | https://www.gardeningknowhow.com/ornamental/foliage/moss/growing-moss-indoors.htm | Mist the surface a couple of times a week
+moss | water | https://shop.mosslab.com/blogs/tips-guides/how-to-create-and-care-for-an-indoor-moss-garden | two or three times a week
+moss | water,winter | https://hearthandvine.com/indoor-moss-garden/ | every 3-5 days
+moss | fert,ftype | https://www.gardeningknowhow.com/ornamental/foliage/moss/growing-moss-indoors.htm | absolutely no fertilizer
+moss | fert,ftype | https://hearthandvine.com/indoor-moss-garden/ | soil without fertilizers
+moss | temp | https://shop.mosslab.com/blogs/tips-guides/how-to-create-and-care-for-an-indoor-moss-garden | between 60°F and 75°F
+moss | soil | https://shop.mosslab.com/blogs/tips-guides/how-to-create-and-care-for-an-indoor-moss-garden | acidic substrate such as peat moss
+moss | soil | https://www.bobvila.com/articles/how-to-grow-moss/ | acidic \(pH 5.0 to 6.0\)
+moss | soil | https://www.yahoo.com/lifestyle/care-moss-235149991.html | acidic environments
+moss | dis | https://shop.mosslab.com/blogs/tips-guides/how-to-create-and-care-for-an-indoor-moss-garden | Mold or mildew
+moss | dis | https://www.yahoo.com/lifestyle/care-moss-235149991.html | deal with mold
+lichen | water,winter,rule,fert,ftype | https://hort.extension.wisc.edu/articles/lichens/ | absorb water and minerals from rainwater
+lichen | soil | https://extension.umd.edu/resource/lichen-algae-and-moss-trees | soil, rock and tree bark
+lichen | soil | https://yardandgarden.extension.iastate.edu/encyclopedia/lichens | dead wood, rocks, soil
+lichen | soil | https://plantcaretoday.com/lichen-on-trees.html | dead wood, bare rock
+welwitschia | water,rule | https://www-archiv.fdm.uni-hamburg.de/b-online/earle/we/welwitschiaceae.htm | allow to become dry between waterings
+welwitschia | fert | https://hscactus.org/resources/plants-of-the-month/welwitschia-2017/ | Fertilize monthly
+welwitschia | soil | https://botanicgarden.wales/2021/08/creeping-curiosities-welwitschia-mirabilis/ | two parts sand and one part grit
+welwitschia | dis | https://journals.rbge.org.uk/rbgesib/article/view/158 | Aspergillus niger
+welwitschia | dis | https://hscactus.org/resources/plants-of-the-month/welwitschia-2017/ | lost to fungus
+welwitschia | dis | https://www.aloesinwonderland.com/plant-gallery/welwitchia | underwatered to prevent rot
+geogenanthus | dis | https://cafeplanta.com/blogs/resources/geo-plant-leaves-turning-brown | leading to root rot
+nepenthes | dis | https://www.carnivero.com/pages/nepenthes-care-guide | prevent rot
+lichen | water,winter,rule,fert,ftype | https://en.wikipedia.org/wiki/Lichen | do not have roots that absorb water
+lichen | temp | https://agris.fao.org/search/fr/records/65df435c0f3e94b9e5d6c663 | uptake was found to be at 10
+welwitschia | water | https://www.pacificbulbsociety.org/pbslist/2006-February/3o09v8qnlh2pio9ct9o5g0e7u4.html | outer container twice a week|nearly twice
+welwitschia | rule | https://llifle.com/Encyclopedia/SUCCULENTS/Family/Welwitschiaceae/22994/Tumboa_bainesii | slightly dry between waterings
+welwitschia | winter | https://llifle.com/Encyclopedia/SUCCULENTS/Family/Welwitschiaceae/22994/Tumboa_bainesii | watering should be reduced
+welwitschia | pot | https://llifle.com/Encyclopedia/SUCCULENTS/Family/Welwitschiaceae/22994/Tumboa_bainesii | standard depth pot
+corpse_flower | pot | https://www.plantdelights.com/blogs/articles/how-to-grow-amorphophallus-titanum | start with a 6" or 8" container
+streptocarpus | pot | https://www.dibleys-shop.com/products/10cm-pots | 13cm pots are ideal for mature Streptocarpus
+palm_out | pot | https://www.trees.com/products/windmill-palm | container size of 10-15 gallons
+palm_out | pot | https://plantaddicts.com/windmill-palm-tree | heavy 20- to 25-gallon
+lemon_cypress | pot | https://plantaddicts.com/wilma-goldcrest-lemon-cypress | at least 16 to 20 inches wide
+vanda | pot | https://clanorchids.com/baskets/2setSQ68.html | 6" baskets
+fern_garden | pot | https://www.promessedefleurs.ie/gardening-tips/advicesheet/growing-a-fern-in-a-pot/ | 15 to 20 cm should suit
+fern_garden | pot | https://plantaddicts.com/growing-ferns-in-pots/ | at least 6 inches deep
+hardy_hibiscus | pot | https://www.homesandgardens.com/gardens/how-to-grow-hardy-hibiscus-in-pots | from 3 to 7 gallons
+agave | pot | https://www.promessedefleurs.ie/gardening-tips/advicesheet/growing-an-agave-in-a-pot/ | at least 60 cm deep and wide
+agave | pot | https://plantaddicts.com/agave-americana | 25-gallon or larger container
+pinguicula | pot | https://www.carnivorousplants.org/grow/guides/MexicanPinguicula | 9 cm tall plastic pots
+geogenanthus | pot | https://www.logees.com/products/seersucker-plant | 4" Pot Size
+darlingtonia | pot | https://www.carnivorousplants.org/grow/guides/Darlingtonia | 10 cm \(4 in\) pot
+rice | soil | https://www.epicgardening.com/how-to-grow-rice/ | loamy clay
+rice | soil | https://hort.purdue.edu/newcrop/duke_energy/Oryza_sativa.html | Friable loam overlying
+potato | fert | https://www.almanac.com/plant/potatoes | about 4 weeks after planting
+potato | fert | https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/potatoes/ | at planting and again when shoots
+spinach | fert | https://www.almanac.com/plant/spinach | side-dress with a high-nitrogen
+spinach | fert | https://hgic.clemson.edu/factsheet/spinach/ | three to four weeks after planting
+aquarium | fert,ftype | https://www.nparks.gov.sg/florafaunaweb/flora/5/7/5757 | no need for additional fertilisation
+aquarium | fert,ftype | https://houseplantcentral.com/marimo-moss-ball-care-info/ | does not mean it needs extra fertilizer
+sugarcane | tmin | https://www.bamis.gov.bd/en/crops/view/12 | 12° C to 14
+sugarcane | tmin | https://www.epicgardening.com/how-to-grow-sugar-cane/ | around 55
+soleirolia | tmin | https://www.ukhouseplants.com/plants/soleirolia-soleirolii-baby-tears | 5° - 26
+passion_fruit | tmin | https://harvesttotable.com/how-to-grow-passion-fruit/ | frost-free winters
+gladiolus | ftype | https://www.rhs.org.uk/plants/gladioli/growing-guide | potassium rich fertiliser
+floating | fert,ftype | d | derived: floating plants take nutrients from the pond water (they thrive in nutrient-rich water), nothing is added
+resurrection_fern | temp | d | derived from the climate of its habitat; hydrated fronds are damaged above 35 C (frontiersin.org fpls.2020.597731)
+soleirolia | pot | d | derived from its size: mat 8-15 cm high, spread about 25 cm, shallow roots
+gynura,lithops,vanilla,nepenthes,geogenanthus | rmon | https://extension.psu.edu/repotting-houseplants | best time to repot a plant is in the spring
+gladiolus | temp | https://nhb.gov.in/pdf/flowers/gladiolus/gla011.pdf | between 10
+sugarcane | rmon | https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/sugarcane/ | sprouting in the spring
+cyclamen | winter | d | derived: grows and flowers in winter, dormant and dry in summer
+microgreens | winter | d | derived: grown indoors at a constant temperature, watering does not depend on the season
+welwitschia | ftype | https://hscactus.org/resources/plants-of-the-month/welwitschia-2017/ | Fertilize monthly during the growing season

@@ -1,0 +1,44 @@
+@annual_warm || marigold|tagetes|zinnia|celosia|gomphrena|cleome|cosmos|cockscomb|catharanthus|madagascar-peri|pentas|angelonia|(iowa|umd|clemson)/.*(annual-flower|growing-annual|summer-annual)|ageratum|(^|/|-)sunflowers?$|helianthus-annuus
+soil loam
+water 3-7 7 7 0 week25
+light sun 6-10
+pot bed s20-45 w20-40
+dis rootrot pmildew leafspot botrytis
+fert bal 14-30 5-9
+prune 6-9 pinch,spent
+repot annual 1 4-6 after_frost
+temp 18-30 2
+ease easy
+@annual_bedding || petunia|calibrachoa|bacopa|sutera|impatiens|lobelia-eri|fuchsia|osteosperm
+soil potting
+water 3-7 1-4 5-7 0 surface
+light sun_part 4-8
+pot bed s20-30 w20-30
+dis botrytis rootrot dmildew virus
+fert bal 14-30 4-9
+prune 6-9 spent,hard
+repot annual 1 4-6 after_frost
+temp 16-26 2
+ease easy
+@annual_cool || pansy|pansies|viola|snapdragon|antirrhinum|sweet-pea|lathyrus-od|nasturtium|tropaeolum|calendula|alyssum|lobularia|centaurea-cya|larkspur|consolida|matthiola|limonium|eustoma|lisianthus|myosotis|forget-me|jacobaea|dusty-miller|ornamental-(kale|cabbage)
+soil loam
+water 5-7 7 7 7-14 week25
+light sun_part 5-8
+pot bed s15-30 w15-30
+dis rootrot leafspot pmildew botrytis rust
+fert bal 14-30 3-10
+prune 4-10 spent,pinch
+repot annual 1 3-5,9
+temp 10-20
+ease easy
+@pelargonium || geranium-?.*(zonal|pelarg|indoor|over)|pelargonium|growing-geraniums|geraniums
+soil potting
+water 5-7 3-7 7-10 10-14 surface
+light sun 6-8
+pot 15-25 up1
+dis botrytis bactspot rust edema rootrot
+fert bal 14-21 3-10
+prune 3-10 spent,hard
+repot repot 1-2 3-4
+temp 16-24 2
+ease easy

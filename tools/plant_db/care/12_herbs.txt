@@ -1,0 +1,215 @@
+@basil || basil|ocimum
+soil loam
+water 3-7 1-4 5-7 7 surface
+light sun 6-8
+pot bed s25-45 w15-25
+dis dmildew fusarium leafspot rootrot
+fert bal_half 28-42 5-9
+prune 5-9 pinch
+repot annual 1 5-6 after_frost
+temp 18-30 10
+bloom 6-9
+ease easy
+@mint || (^|/|-)(mints?|peppermint|spearmint|mentha|lemon-balm|melissa|catnip|nepeta-cat)(-|$)
+soil humus
+water 3-7 3-5 5-7 0 moist
+light sun_part 4-8
+pot bed s30-45 w20-30
+dis rust pmildew leafspot
+fert bal 1-2/y 3-6
+prune 5-9 hard,pinch
+repot divide 3-4 3-4
+temp 15-25
+bloom 6-9
+ease easy
+@herb_med || marjoram|oregano|origanum|(^|/|-)thyme|thymus-vul|(^|/|-)sage(-|$)(?!.*(russian|brush))|salvia-off|savory|satureja
+soil sandyloam
+water 7 7-10 10-14 0 top5
+light sun 6-10
+pot bed s30-60 w15-30
+dis rootrot pmildew botrytis rust
+fert bal_quarter 1/y 3-4
+prune 3-4,7-8 shape,spent
+repot divide 3-4 3-4
+temp 15-27
+bloom 6-8
+ease easy
+@rosemary || rosemar
+soil sandyloam
+water 7-10 7-14 14 14-21 top3
+light sun 6-10
+pot bed s60-90 w30
+dis rootrot pmildew botrytis
+fert slow 1/y 4-5
+prune 4-6 shape after_bloom
+repot repot 1-2 4-5
+temp 13-27 -7
+bloom 3-6
+ease easy
+@bay || bay-laurel|laurus-nob|sweet-bay|bay-tree|bay-rhs|bay-ashridge
+soil loam
+water 7 5-7 7-14 14-21 top5
+light sun_part 4-8
+pot 30-45 snug
+dis rootrot pmildew leafspot
+fert bal 30-60 4-8
+prune 4-8 shape
+repot repot 2-3 3-4
+temp 10-24 -6
+bloom 4-5
+ease easy
+@herb_annual || borage|chamomile|chervil|cilantro|coriand|cumin|(^|/|-)dill(-|$)|anethum|epazote|shiso|perilla
+soil loam
+water 5-7 3-7 7 0 week25
+light sun_part 5-8
+pot bed s15-30 w20-30
+dis pmildew leafspot rootrot
+fert bal 1-2/y 4-7
+prune 5-8 pinch,harvest
+repot sow 1 3-5,8-9 dislikes
+temp 13-24 -2
+bloom 6-8
+ease easy
+@parsley || parsley|petroselinum
+soil loam
+water 3-7 3-7 7 10-14 moist
+light sun_part 4-8
+pot bed s15-25 w15-25
+dis leafspot rootrot stemrot
+fert bal 28-42 4-9
+prune 4-10 harvest
+repot sow 1 3-5,8
+temp 10-24
+bloom none
+ease easy
+@chives || chives|allium-(schoen|tub)
+soil loam
+water 7 5-7 7 0 week25
+light sun_part 4-8
+pot bed s20-30 w20-30
+dis bulbrot rust dmildew leafspot
+fert bal 1-2/y 3-6
+prune 5-9 spent,harvest
+repot divide 3-4 3-4
+temp 13-24
+bloom 5-7
+ease easy
+@herb_perennial || comfrey|symphytum|lovage|levistic|(^|/|-)sorrel|tarragon|st-johns|hypericum|ashwag|withania
+soil loam
+water 7 7 7-14 0 week25
+light sun_part 4-8
+pot bed s45-90 w30
+dis rust rootrot leafspot
+fert bal 1/y 3-4
+prune 6-10 hard,ground
+repot divide 3-4 3-4,9
+temp 13-26
+bloom 6-8
+ease easy
+@indoor_herbs || indoor-herb|herbs-indoors|(iowa|umd|clemson)/.*herb.*(indoor|contain)|(indoor|contain).*herb
+soil potting
+water 3-7 3-7 5-7 7 surface
+light sun 6-8
+pot 12-30 up1
+dis rootrot leafspot pmildew botrytis
+fert bal_half 14-28 3-9
+prune 1-12 pinch,harvest
+repot repot 1 3-5
+temp 16-21 7
+bloom 6-8
+ease easy
+@ginger || (^|/|-)ginger(-|$)(?!.*(wild|lily))|zingiber-off|turmeric|curcuma|cardamom|elettaria
+soil humus
+water 5-7 3-5 7 0 moist
+light part 2-6
+pot bed s15-30 w30-45
+dis bulbrot bactwilt leafspot rootrot
+fert bal 28 4-9
+prune 10-11 dead
+repot divide 1-2 2-4
+temp 22-30 13
+bloom 7-9
+ease medium
+@ginseng || ginseng|panax
+soil humus
+water 7-10 7-10 14 0 week25
+light shade 0
+pot bed s15-30 w40
+dis rootrot leafblight damping phytoph
+fert none
+prune 0 none
+repot plant 5-8 9-10 dislikes
+temp 10-21
+bloom 6-7
+ease hard
+@lemongrass || lemon-?grass|cymbopogon
+soil loam
+water 5-7 3-5 7 10-14 moist
+light sun 6-10
+pot bed s60-90 w20-30 c19
+dis rust leafspot
+fert highN 14-30 4-9
+prune 3-4 ground
+repot divide 1-3 3-5
+temp 21-32 5
+bloom rare
+ease easy
+@lemon_verbena || lemon-verbena|aloysia|stevia
+soil sandyloam
+water 5-7 3-7 7-10 14 top3
+light sun 6-10
+pot bed s45-60 w20-30
+dis rootrot
+fert bal 14-30 4-9
+prune 3-9 pinch,shape
+repot repot 1-2 3-4
+temp 18-30 4
+bloom 7-9
+ease easy
+@curry_leaf || curry-leaf|murraya-ko|bergera
+soil loam
+water 5-7 3-7 7-10 10-14 top3
+light sun 6-8
+pot 25-40 up1
+dis leafspot rootrot
+fert highN 30-35 3-9
+prune 3-8 pinch,hard
+repot repot 1-2 3-4
+temp 20-32 10
+bloom 6-8
+ease medium
+@pandan || pandan|screw-?pine
+soil humus
+water 3-7 3-5 7 7-14 moist
+light bright 4-6
+pot 25-40 up1
+dis rootrot
+fert bal 30 4-9
+prune 1-12 dead,suckers
+repot repot 2-3 3-5
+temp 21-32 12
+bloom none
+ease easy
+@tea || camellia-sin|tea-plant|growing-tea|(^|/|-)tea(-|$)|yerba|ilex-parag
+soil acid
+water 5-7 5-7 7 10-14 moist
+light sun_part 4-8
+pot bed s90-150 c20-40
+dis rootrot leafspot petal anthrac canker
+fert acid 2-3/y 4-7
+prune 2-3 hard,pinch
+repot repot 2-3 3-4
+temp 18-30
+ease medium
+@vietnamese_coriander || vietnamese-cor|persicaria-odor|vietnamese-(mint|cil)|rau-ram
+soil humus
+water 3-5 2-4 5-7 7-10 moist
+light sun_part 4-6
+pot 15-25 up1
+dis noserious
+fert bal 14-30 4-9
+prune 4-9 pinch,hard
+repot repot 1 4-5
+temp 18-30 7
+bloom rare
+ease easy

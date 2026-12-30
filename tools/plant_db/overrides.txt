@@ -1,0 +1,60 @@
+# Values for single plants, they win over the care group: id | field | value | pages where it was read | genus = page describes the genus or a relative
+# size = typical-max in cm; bloom = months or status; tox = adults children animals; fert as in care files
+colocasia | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
+taro | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
+mammillaria | bloom | 3-8 | https://harvesttotable.com/how-to-grow-mammillaria-pincushion-cactus/ ; https://plantcaretoday.com/mammillaria-cactus.html
+old-lady-cactus | bloom | 2-6 | https://www.epicgardening.com/old-lady-cactus/
+saguaro | bloom | 4-6 | https://en.wikipedia.org/wiki/Saguaro ; https://harvesttotable.com/how-to-grow-carnegiea-saguaro-cactus/
+dischidia | bloom | 6-8 | https://www.ukhouseplants.com/plants/dischidia
+dendrobium-orchid | bloom | 3-5,8 | https://www.guide-to-houseplants.com/dendrobium-orchid-care.html ; https://www.epicgardening.com/dendrobium-orchids/
+calathea-freddie | bloom | rare | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=533626 ; https://plants.ces.ncsu.edu/plants/goeppertia/ | genus
+calathea-musaica | bloom | rare | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=533626 ; https://plants.ces.ncsu.edu/plants/goeppertia/ | genus
+calathea-vittata | bloom | rare | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=533626 ; https://plants.ces.ncsu.edu/plants/goeppertia/ | genus
+acacia | bloom | 2-6 | https://harvesttotable.com/how-to-grow-acacia/ ; https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/sweet-acacia/
+bodhi-tree | bloom | 2 | https://apps.worldagroforestry.org/treedb2/AFTPDFS/Ficus_religiosa.PDF
+mangrove | bloom | 1-12 | https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/mangroves/
+moringa | bloom | 4-6 | https://en.wikipedia.org/wiki/Moringa_oleifera
+neem | bloom | 3-5 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282701
+mango | bloom | 12-5 | https://www.epicgardening.com/mango-tree/
+papaya | bloom | 3-4 | https://www.epicgardening.com/papaya-tree/
+rambutan | bloom | 3-11 | https://www.epicgardening.com/rambutan-tree/
+cherimoya | bloom | 3-5 | https://hort.purdue.edu/newcrop/morton/cherimoya.html
+durian | bloom | 2-3 | https://hort.purdue.edu/newcrop/morton/durian_ars.html
+jackfruit | bloom | 3-11 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282749
+starfruit | bloom | 1-12 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=284816
+coconut | bloom | 1-12 | https://en.wikipedia.org/wiki/Coconut
+black-pepper | bloom | 6-8 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=285067
+cacao | bloom | 1-12 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=287263
+clove | bloom | 2-5 | https://apps.worldagroforestry.org/treedb2/AFTPDFS/Syzygium_aromaticum.PDF
+corpse-flower | h | 300-600 | https://www.gardenia.net/plant/amorphophallus-titanum-corpse-flower ; https://en.wikipedia.org/wiki/Amorphophallus_titanum
+geogenanthus | h | 20-25 | https://www.gardeningknowhow.com/houseplants/geogenanthus-ciliatus-care
+geogenanthus | w | 45-60 | https://www.gardeningknowhow.com/houseplants/geogenanthus-ciliatus-care ; https://www.bobvila.com/articles/geo-purple-houseplant.md
+welwitschia | h | 60-150 | https://toptropicals.com/catalog/uid/welwitschia_mirabilis.htm ; https://en.wikipedia.org/wiki/Welwitschia
+welwitschia | w | 180-180 | https://hscactus.org/resources/plants-of-the-month/welwitschia-2017/
+nepenthes | h | 75-90 | https://hgic.clemson.edu/factsheet/tropical-pitcher-plants-nepenthes-spp-indoor-care-growing-tips-plant-guide/ | genus
+nepenthes | w | 45-60 | https://hgic.clemson.edu/factsheet/tropical-pitcher-plants-nepenthes-spp-indoor-care-growing-tips-plant-guide/ | genus
+amazon-sword | h | 50-50 | https://www.tfhmagazine.com/articles/aquatic-plants/echinodorus-grisebachii
+amazon-sword | fert | tabs 90-120 1-12 | https://www.tfhmagazine.com/articles/aquatic-plants/echinodorus-grisebachii
+java-fern | fert | aqua | https://www.2hraquarist.com/blogs/freshwater-aquarium-plants-guide/how-to-grow-java-fern-microsorum-pteropus ; https://plantcaretoday.com/java-fern.html
+hornwort | fert | aqua | https://www.aquariumcoop.com/blogs/aquarium/hornwort-care
+anubias | h | 33-40 | https://en.aqua-fish.net/plants/anubias-barteri
+java-fern | h | 30-70 | https://articles.hepper.com/java-fern-care/ ; https://www.ukhouseplants.com/plants/microsorum-java-ferns-copy
+java-moss | h | 10-10 | https://fishkeepingworld.com/java-moss/
+crocosmia | h | 85-120 | https://harvesttotable.com/how-to-grow-crocosmia/ ; https://plantura.garden/uk/flowers-perennials/crocosmia/crocosmia-overview ; https://www.promessedefleurs.ie/gardening-tips/advicesheet/how-to-grow-crocosmias-in-pots/
+crocosmia | w | 43-80 | https://harvesttotable.com/how-to-grow-crocosmia/ ; https://www.promessedefleurs.ie/gardening-tips/advicesheet/how-to-grow-crocosmias-in-pots/
+croton | ph | 4.5-6.5 | https://plantcaretoday.com/croton-soil.html
+croton-mammy | ph | 4.5-6.5 | https://plantcaretoday.com/croton-soil.html
+gladiolus | ph | 5.8-7 | https://harvesttotable.com/how-to-grow-gladiolus/
+mosses | ph | 5-6 | https://www.bobvila.com/articles/how-to-grow-moss/
+corpse-flower | ph | 6.5-6.9 | https://www.plantdelights.com/blogs/articles/how-to-grow-amorphophallus-titanum
+java-fern | tox | safe safe safe | https://www.ukhouseplants.com/plants/microsorum-java-ferns-copy
+marimo-moss-ball | tox | safe safe safe | https://www.ukhouseplants.com/plants/marimo-moss-balls
+lilies | pets | dangerous cats | https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm206751.htm ; https://aspcapro.org/sites/default/files/p-toxbrief_0499.pdf
+lily-asiatic | pets | dangerous cats | https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm206751.htm ; https://aspcapro.org/sites/default/files/p-toxbrief_0499.pdf
+lily-oriental | pets | dangerous cats | https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm206751.htm ; https://aspcapro.org/sites/default/files/p-toxbrief_0499.pdf
+lily-tiger | pets | dangerous cats | https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm206751.htm ; https://aspcapro.org/sites/default/files/p-toxbrief_0499.pdf
+daylilies | pets | dangerous cats | https://www.fda.gov/AnimalVeterinary/ResourcesforYou/AnimalHealthLiteracy/ucm206751.htm ; https://aspcapro.org/sites/default/files/p-toxbrief_0499.pdf
+dates | tmin | -7 | https://plants.ces.ncsu.edu/ | genus
+macadamia | tmin | -1 | https://gaez.fao.org/pages/ecocrop
+pistachio | tmin | -1 | https://gaez.fao.org/pages/ecocrop
+sesame | tmin | 10 | https://gaez.fao.org/pages/ecocrop

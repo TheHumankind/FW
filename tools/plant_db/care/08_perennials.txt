@@ -1,0 +1,124 @@
+@groundcover || ground-?cover|ajuga|lysimachia-num|phlox-(sub|stol)|stachys|lamium|liriope|ophiopogon|mondo|pachysandra|galium-odor|vinca-(minor|major)|thymus-(serp|prae)|creeping-(jenny|phlox|thyme)
+soil loam
+water 7 7-14 7-14 0 week25
+light sun_part 2-6
+pot bed s15-30 w30
+dis crownrot leafspot rootrot stemrot
+fert bal 1/y 3-4
+prune 2-3,6-7 shape,hard
+repot divide 3-4 3-4,9
+temp 13-24
+ease easy
+@sedum_garden || delosperma|ice-plant|sedum-(?!morg)|hylotelephium|stonecrop|petrosedum
+soil sand
+water 7-14 7-14 14-21 0 top5
+light sun 6-10
+pot bed s25-60 w30
+dis rootrot crownrot stemrot
+fert bal 1/y 4-5
+prune 2-6 spent,pinch
+repot divide 3-4 3-5
+temp 15-29
+ease easy
+@grass || ornamental-grass|miscanthus|pennisetum|cenchrus|panicum-vir|schizachyrium|andropogon-ger|festuca-gl|muhlenbergia|hakonechloa|sporobolus|cortaderia|bouteloua|sorghastrum
+soil loam
+water 7-14 7-14 14-21 0 drought
+light sun 6-10
+pot bed s45-120 w30-40 c38
+dis rust leafspot rootrot crownrot
+fert bal 1/y 3-5
+prune 2-3 ground
+repot divide 2-4 3-5
+temp 16-30
+bloom 7-10
+ease easy
+@bamboo || (phyllostachys|fargesia|bambusa)|growing-bamboo|(ifas|umd|clemson)/.*bamboo(?!-palm)(?!.*lucky)|(^|/)bamboo$
+soil loam
+water 3-7 3-7 7 10-14 moist
+light sun_part 4-8
+pot bed s90-150 w45-60 c30-35
+dis rust leafspot rootrot
+fert highN 1-3/y 4-7
+prune 3-5 thin
+repot divide 3-5 3-5
+temp 15-25
+bloom once
+ease easy
+@lawn || lawn|turfgrass
+soil loam
+water 7 4-7 7 0 week25
+light sun 5-10
+pot bed s0-0
+dis dollarspot brownpatch rust redthread snowmold
+fert lawn 2-4/y 4-10
+prune 4-10 mow
+repot sow 1 4-5,8-9
+temp 15-24
+ease medium
+@perennial_sun || (iowa|umd|clemson|wisc|ifas)/.*(perennial|coneflower|echinacea|rudbeckia|black-eyed-susan|salvia|phlox|aster|coreopsis|yarrow|bee-balm|monarda|milkweed|butterfly-weed|penstemon|gaillardia|lupine|delphinium|foxglove|hollyhock|shasta|poppy|poppies|dianthus|veronica|catmint|nepeta|helenium|goldenrod|liatris|blazing|kniphofia|gaura|scabiosa|agastache|baptisia)
+soil loam
+water 7 7-10 7-14 0 week25
+light sun 6-10
+pot bed s30-60 w30-40 c10-38
+dis pmildew leafspot rust rootrot
+fert bal 1/y 3-5
+prune 6-11 spent,ground
+repot divide 3-4 3-4,9
+temp 15-27
+ease easy
+@perennial_shade || astilbe|dicentra|lamprocapnos|bleeding-heart|aquilegia|columbine|geranium-(sang|macr|prat|x-|roz)|hardy-geranium|hellebor|heuchera|coral-bells|eriocapitella|japanese-anemone|convallaria|lily-of-the-valley|primula|primrose|hosta|(iowa|umd|clemson|wisc|ifas)/.*(shade|perennial)
+soil humus
+water 5-7 5-7 7-10 0 week25
+light part 2-6
+pot bed s25-50 w30-40
+dis leafspot pmildew crownrot botrytis rust
+fert bal 1/y 3-5
+prune 5-11 spent,dead
+repot divide 3-5 3-4,9
+temp 13-23
+ease easy
+@fern_garden || athyrium|(iowa|clemson|umd|wisc)/.*fern|struthiopteris|hardy-fern|blechnum-spicant
+soil fern
+water 3-7 3-7 7 0 moist
+light shade 0-3
+pot bed s30-60 w15-20
+dis leafspot rust rootrot
+fert slow 1/y 4-5
+prune 2-3 dead
+repot divide 3-5 3-4
+temp 13-24
+bloom none
+ease easy
+@chrysanthemum || chrysanthemum|garden-mum
+soil loam
+water 7 5-7 7-10 0 week25
+light sun 6-8
+pot bed s45-60 w30
+dis pmildew leafspot rust botrytis rootrot
+fert bal 14-30 4-8
+prune 5-7 pinch
+repot divide 1-3 3-5
+temp 13-21
+ease easy
+@hardy_hibiscus || hibiscus-mosch|hardy-hibiscus|rose-?mallow|muenchhusia|clemson/.*hibiscus|wisc/.*hibiscus
+soil humus
+water 3-7 2-5 7 0 moist
+light sun 6-10
+pot bed s60-120 c11-26
+dis leafspot canker rust rootrot
+fert bal 30-60 4-8
+prune 2-4 ground
+repot plant 0 3-5
+temp 18-32
+ease easy
+@lantana || lantana
+soil loam
+water 7 7-10 10-14 14-28 top5
+light sun 6-10
+pot bed s45-90 w30-50
+dis rootrot pmildew leafspot sooty
+fert bal 30-60 4-9
+prune 3-9 hard,spent
+repot annual 1 4-6 after_frost
+temp 18-35
+ease easy
