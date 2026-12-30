@@ -1,6 +1,5 @@
 package com.example.flowerworld.feature.plantinfo
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -10,18 +9,16 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.pager.HorizontalPager
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.ui.draw.clip
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -46,7 +43,6 @@ import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
-import com.example.flowerworld.feature.guide.SpeciesCareGuide
 import com.example.flowerworld.feature.guide.SpeciesPickerDialog
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCenteredMessage
@@ -68,10 +64,14 @@ private val PhotoHeight = 240.dp
 private val BackButtonSize = 36.dp
 private val BackButtonPadding = 16.dp
 
-/** Everything known about one plant, as a column: the latest photo on top, then the details. */
+/**
+ * Everything known about one plant, as a column: the latest photo on top, then the details. [onSpeciesClick]
+ * gets the id of the plant guide entry the plant is linked to.
+ */
 @Composable
 fun PlantInfoScreen(
     onBackClick: () -> Unit,
+    onSpeciesClick: (speciesId: String) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: PlantInfoViewModel = viewModel(factory = PlantInfoViewModel.Factory)
 ) {
@@ -86,6 +86,7 @@ fun PlantInfoScreen(
         onEditInput = viewModel::onEditInput,
         onEditDismiss = viewModel::onEditDismiss,
         onEditSave = viewModel::onEditSave,
+        onSpeciesClick = onSpeciesClick,
         onSpeciesPickRequest = viewModel::onSpeciesPickRequest,
         onSpeciesPicked = viewModel::onSpeciesPicked,
         onSpeciesPickDismiss = viewModel::onSpeciesPickDismiss,
@@ -105,6 +106,7 @@ private fun PlantInfoContent(
     onEditInput: () -> Unit,
     onEditDismiss: () -> Unit,
     onEditSave: (text: String, unit: IntervalUnit) -> Unit,
+    onSpeciesClick: (speciesId: String) -> Unit,
     onSpeciesPickRequest: () -> Unit,
     onSpeciesPicked: (PlantSpecies) -> Unit,
     onSpeciesPickDismiss: () -> Unit,
@@ -125,6 +127,7 @@ private fun PlantInfoContent(
                         onAddPhotoClick = onAddPhotoClick,
                         onDeletePhoto = onDeletePhoto,
                         onEditRequest = onEditRequest,
+                        onSpeciesClick = onSpeciesClick,
                         onSpeciesPickRequest = onSpeciesPickRequest,
                         onSpeciesUnlink = onSpeciesUnlink,
                         onUseRecommendedWatering = onUseRecommendedWatering
@@ -166,6 +169,7 @@ private fun PlantDetails(
     onAddPhotoClick: () -> Unit,
     onDeletePhoto: (PlantPhoto) -> Unit,
     onEditRequest: (PlantField) -> Unit,
+    onSpeciesClick: (speciesId: String) -> Unit,
     onSpeciesPickRequest: () -> Unit,
     onSpeciesUnlink: () -> Unit,
     onUseRecommendedWatering: () -> Unit
@@ -234,48 +238,29 @@ private fun PlantDetails(
                 modifier = Modifier.padding(horizontal = Dimens.ScreenHorizontalPadding)
             )
         }
-        if (species == null) {
-            // not linked to the guide: one page, with a button to link
-            DetailsPage {
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = Dimens.ScreenHorizontalPadding)
+                // room for the back button that floats over the bottom
+                .padding(bottom = BackButtonSize + BackButtonPadding * 2),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            if (species == null) {
                 PlantFields(plant, onEditRequest)
                 AppTextButton(text = stringResource(R.string.guide_link), onClick = onSpeciesPickRequest)
+            } else {
+                SpeciesRow(
+                    species = species,
+                    onClick = { onSpeciesClick(species.id) },
+                    onChangeClick = onSpeciesPickRequest,
+                    onUnlinkClick = onSpeciesUnlink
+                )
+                PlantFields(plant, onEditRequest)
+                RecommendedWatering(plant, species, onUseRecommendedWatering)
             }
-        } else {
-            // linked: the plant's own data on the first page, the guide on the second; swipe between them
-            val pageState = rememberPagerState { DetailsPageCount }
-            HorizontalPager(state = pageState, modifier = Modifier.weight(1f)) { page ->
-                when (page) {
-                    0 -> DetailsPage { PlantFields(plant, onEditRequest) }
-                    else -> DetailsPage {
-                        SpeciesBlock(
-                            plant = plant,
-                            species = species,
-                            onFindClick = onSpeciesPickRequest,
-                            onUnlinkClick = onSpeciesUnlink,
-                            onUseRecommendedClick = onUseRecommendedWatering
-                        )
-                    }
-                }
-            }
-            PageDots(current = pageState.currentPage, modifier = Modifier.align(Alignment.CenterHorizontally))
         }
-    }
-}
-
-private const val DetailsPageCount = 2
-
-/** One scrollable page of details; leaves room for the back button that floats over the bottom. */
-@Composable
-private fun DetailsPage(content: @Composable () -> Unit) {
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = Dimens.ScreenHorizontalPadding)
-            .padding(bottom = BackButtonSize + BackButtonPadding * 2),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        content()
     }
 }
 
@@ -299,43 +284,53 @@ private fun PlantFields(plant: Plant, onEditRequest: (PlantField) -> Unit) {
         ?: InfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
 }
 
-/** Page indicator: the current page is highlighted. */
+/** The kind of plant: a tap opens its page in the guide, a long press offers to change or remove the link. */
 @Composable
-private fun PageDots(current: Int, modifier: Modifier = Modifier) {
-    Row(
-        modifier = modifier.padding(bottom = 4.dp),
-        horizontalArrangement = Arrangement.spacedBy(6.dp)
+private fun SpeciesRow(
+    species: PlantSpecies,
+    onClick: () -> Unit,
+    onChangeClick: () -> Unit,
+    onUnlinkClick: () -> Unit
+) {
+    LongPressMenuBox(
+        menu = { dismiss ->
+            MenuCardItem(
+                text = stringResource(R.string.guide_change),
+                onClick = {
+                    dismiss()
+                    onChangeClick()
+                }
+            )
+            MenuCardItem(
+                text = stringResource(R.string.guide_unlink),
+                onClick = {
+                    dismiss()
+                    onUnlinkClick()
+                }
+            )
+        },
+        onClick = onClick
     ) {
-        repeat(DetailsPageCount) { index ->
-            Box(
-                modifier = Modifier
-                    .size(8.dp)
-                    .clip(CircleShape)
-                    .background(
-                        if (index == current) MaterialTheme.colorScheme.primary
-                        else MaterialTheme.colorScheme.outlineVariant
-                    )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(modifier = Modifier.weight(1f)) {
+                InfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
+            }
+            // shows that the row opens something
+            Icon(
+                imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.primary
             )
         }
     }
 }
 
-/**
- * What the plant guide says about this plant: its type, the recommended watering (with a button to use it)
- * and the whole care guide, with buttons to change or remove the link.
- */
+/** How often the guide says to water in this season, with a button to use it when the plant's interval differs. */
 @Composable
-private fun SpeciesBlock(
-    plant: Plant,
-    species: PlantSpecies,
-    onFindClick: () -> Unit,
-    onUnlinkClick: () -> Unit,
-    onUseRecommendedClick: () -> Unit
-) {
+private fun RecommendedWatering(plant: Plant, species: PlantSpecies, onUseClick: () -> Unit) {
     val season = Season.of(LocalDate.now().month)
     val recommended = species.watering.days[season]
     val suggested = species.watering.suggestedDays(season)
-    InfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
     InfoRow(
         stringResource(R.string.guide_recommended),
         recommended?.let { everyDaysText(it) } ?: stringResource(R.string.species_no_watering)
@@ -344,13 +339,8 @@ private fun SpeciesBlock(
     if (recommended != null && suggested != null && !recommended.fits(plant.wateringIntervalHours)) {
         AppTextButton(
             text = stringResource(R.string.guide_use_recommended, pluralStringResource(R.plurals.days_count, suggested, suggested)),
-            onClick = onUseRecommendedClick
+            onClick = onUseClick
         )
-    }
-    SpeciesCareGuide(species)
-    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        AppTextButton(text = stringResource(R.string.guide_change), onClick = onFindClick)
-        AppTextButton(text = stringResource(R.string.guide_unlink), onClick = onUnlinkClick)
     }
 }
 
@@ -415,6 +405,7 @@ private fun PlantInfoContentPreview() {
             onEditInput = {},
             onEditDismiss = {},
             onEditSave = { _, _ -> },
+            onSpeciesClick = {},
             onSpeciesPickRequest = {},
             onSpeciesPicked = {},
             onSpeciesPickDismiss = {},

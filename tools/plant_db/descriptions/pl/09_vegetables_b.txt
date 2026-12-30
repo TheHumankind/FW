@@ -1,0 +1,55 @@
+broccoli | Chłodolubny krewny kapusty, uprawiany dla dużej zielonej róży z pąków. Po ścięciu głównej róży wiele odmian jeszcze przez kilka tygodni daje drobne pędy boczne.
+brussels-sprouts | Wysoki, do metra, krewny kapusty, którego gruba łodyga jest obsypana zwartymi pąkami podobnymi do maleńkich główek kapusty. Potrzebuje długiego chłodnego sezonu; lekki mróz sprawia, że główki są słodsze.
+cabbage | Roślina dwuletnia z wybrzeży zachodniej Europy, uprawiana jako jednoroczna dla zwartej główki. Lubi chłód, żyzną zwięzłą glebę i równomierną wilgoć, bez której główki pękają.
+cauliflower | Krewny kapusty o zwartej, zwykle białej róży z niedorozwiniętych pąków; bywa fioletowy, pomarańczowy i zielony. Najbardziej kapryśny w grupie: potrzebuje równomiernego chłodu i wilgoci.
+kohlrabi | Szybko rosnący krewny kapusty o okrągłej, zgrubiałej łodydze nad ziemią. Jasnozielona lub fioletowa kalarepa jest chrupiąca i delikatna jak słodka rzepa, najsmaczniejsza przy średnicy 5–8 cm.
+collard-greens | Kapusta niegłowiasta o dużych, gładkich sinozielonych liściach, podstawa kuchni amerykańskiego Południa. Znosi letni upał lepiej niż większość kapust, a mróz sprawia, że liście są słodsze.
+kale | Mrozoodporna kapusta niegłowiasta o kędzierzawych, płaskich lub ciemnych pomarszczonych liściach w kolorze zielonym, sinym lub purpurowym. Liście zrywa się po jednym przez wiele miesięcy, a mróz poprawia smak.
+gai-lan | Chiński przedstawiciel kapustowatych, czyli brokuł chiński, uprawiany dla grubych delikatnych łodyg, ciemnych liści i pąków. Kwiaty są zwykle białe; upał znosi lepiej niż brokuł.
+bok-choy | Kapusta chińska bez główki: rozeta ciemnozielonych liści na grubych, soczystych białych lub jasnozielonych ogonkach. Gotowa po 30–60 dniach, w upale szybko wybija w kwiat.
+choy-sum | Chińskie warzywo liściowe uprawiane dla delikatnych pędów kwiatowych: ścina się je, gdy tylko pojawią się żółte pąki. Szybko rośnie w chłodzie i wilgoci, je się lekko podsmażone.
+mizuna | Japońska gorczyca liściowa o gęstej kępce powcinanych liści na cienkich białych ogonkach. Łagodnie ostre liście odrastają po ścięciu i znoszą lekkie przymrozki.
+napa-cabbage | Kapusta pekińska o wysokiej, beczułkowatej główce z pomarszczonych jasnozielonych liści z szerokimi białymi nerwami. Delikatna i soczysta, robi się z niej kimchi; najlepiej udaje się jesienią.
+tatsoi | Niskie azjatyckie warzywo o płaskiej rozecie drobnych, lśniących ciemnych liści w kształcie łyżki. Łagodne w smaku, gotowe po około 45 dniach, znosi mróz, a nawet lekki śnieg.
+mustard-greens | Szybko rosnąca roślina jednoroczna z rodziny kapustowatych o koronkowych lub szerokich liściach, zielonych lub purpurowych. Są ostre jak musztarda; podczas gotowania ostrość łagodnieje, a w upale się nasila.
+turnip-greens | Rzepa uprawiana dla liści, tradycyjne warzywo amerykańskiego Południa. Lekko gorzkie, bogate w witaminy liście są gotowe po około 40 dniach od siewu, lepiej ścinać je młode.
+garland-chrysanthemum | Jadalna chryzantema o pierzastych aromatycznych liściach, które dodaje się do azjatyckich zup i sałatek. Nieścinana dorasta do 50–100 cm i kwitnie żółtymi lub żółto-białymi stokrotkami.
+lettuce | Szybka chłodolubna roślina jednoroczna z główką lub luźną rozetą delikatnych zielonych lub czerwonych liści. Nadaje się do doniczek i lekkiego cienia; w długie gorące dni wybija w pędy i gorzknieje.
+arugula | Szybko rosnąca śródziemnomorska roślina jednoroczna o klapowanych liściach o ostrym, orzechowym smaku. Gotowa po 3–6 tygodniach; w upale liście stają się ostrzejsze, a roślina zakwita, ale jej blade kwiaty też są jadalne.
+endive | Odporna na chłód roślina sałatowa z rodzaju cykorii o luźnej rozecie wąskich, kędzierzawych liści. Smak ma przyjemnie gorzkawy; jeśli okryć roślinę na 2–3 tygodnie, środek stanie się jasny i delikatny.
+escarole | Szerokolistna forma endywii o luźnej główce i kremowożółtym środku. Jest mniej gorzka niż endywia kędzierzawa, je się ją na surowo w sałatkach i gotowaną w zupach.
+radicchio | Czerwona cykoria z Włoch o niewielkich zwartych główkach i białych nerwach. Gorzko-korzenny smak łagodnieje na grillu; chłodne jesienne noce wzmacniają czerwony kolor.
+leafy-greens | Warzywa uprawiane dla delikatnych liści: sałata, szpinak, boćwina, jarmuż. Większość lubi chłód, równomierną wilgoć i glebę bogatą w azot, szybko rośnie i daje wiele zbiorów.
+dandelion-greens | Zwykły mniszek z Europy i Azji, uprawiany na sałatę: mrozoodporna bylina z korzeniem palowym. Przyjemnie gorzkawe liście są najdelikatniejsze wczesną wiosną, przed żółtymi kwiatami.
+spinach | Szybka chłodolubna roślina jednoroczna z Azji Środkowej o ciemnozielonych gładkich lub pomarszczonych liściach. Sieje się ją wczesną wiosną lub jesienią, bo w długie ciepłe dni wybija w pędy.
+swiss-chard | Burak uprawiany dla dużych błyszczących liści i grubych białych, żółtych, różowych lub czerwonych ogonków. Daje plon od początku lata do mrozu, znosi upał lepiej niż szpinak i odrasta po ścięciu.
+beet-greens | Młode liście buraka, zielone z czerwonymi nerwami i ogonkami. Smakują jak delikatna boćwina; z każdej rośliny można ściąć kilka liści bez szkody dla korzenia.
+amaranth | Szybka ciepłolubna roślina jednoroczna o zielonych lub czerwonych liściach i zwisających lub prostych wiechach drobnych kwiatów. Młode liście przyrządza się jak szpinak; znosi suszę i ubogą glebę.
+malabar-spinach | Tropikalne pnącze o mięsistych, błyszczących liściach na zielonych lub czerwonych łodygach. To nie prawdziwy szpinak, ale latem go zastępuje, bo świetnie rośnie w upale i wilgoci.
+purslane | Niska płożąca sukulentowa roślina jednoroczna o czerwonawych łodygach, drobnych mięsistych liściach i żółtych kwiatach. Chrupiące liście mają lekko cytrynowy smak i są bogate w omega-3; często rośnie jako chwast.
+water-spinach | Tropikalny azjatycki krewny wilca o pustych łodygach, strzałkowatych liściach i jasnych lejkowatych kwiatach. Rośnie w wodzie i mokrej glebie, szybko się go podsmaża; w USA jest ograniczony jako inwazyjny.
+beets | Roślina dwuletnia, uprawiana jako jednoroczna dla okrągłego słodkiego, zwykle ciemnoczerwonego korzenia. Liście też są jadalne; lubi chłód i pulchną glebę, korzenie są najlepsze przy 4–8 cm.
+sugar-beet | Burak polowy o dużym białym stożkowatym korzeniu, w którym jest do 20 procent cukru. Główne źródło cukru w klimacie umiarkowanym; do zbioru rośnie 5–6 miesięcy.
+carrots | Odporna na chłód roślina dwuletnia o ażurowych liściach, po raz pierwszy uprawiana w Azji Środkowej, gdzie korzenie były fioletowe i żółte. Słodki pomarańczowy korzeń wyrasta prosty tylko w pulchnej glebie bez kamieni.
+parsnip | Mrozoodporna roślina dwuletnia o długim kremowym korzeniu podobnym do bladej marchwi. Mróz zmienia skrobię w cukier, dlatego wykopuje się go późną jesienią lub zimą; sok na słońcu powoduje oparzenia skóry.
+salsify | Europejska roślina dwuletnia o trawiastych liściach i długim, cienkim jasnym korzeniu, smakiem nieco przypominającym ostrygi. Drugiego lata rozwijają się purpurowe kwiaty podobne do stokrotek.
+root-vegetables | Warzywa uprawiane dla części podziemnej: marchew, buraki, rzodkiewka, rzepa, pasternak. Potrzebują pulchnej, głębokiej gleby bez kamieni, sieje się je od razu na miejsce, a większość lubi chłód.
+radishes | Jedno z najszybszych warzyw: drobne chrupiące, zwykle czerwone korzenie są gotowe po 3–5 tygodniach. Lubi chłód i równomierną wilgoć; w upale i suszy staje się twarda i piekąca.
+daikon | Duża biała azjatycka rzodkiew o chrupiących, soczystych, łagodnych w smaku korzeniach długości 20–40 cm i większych. Najlepiej siać ją pod koniec lata na jesienny zbiór w głęboką, pulchną glebę.
+turnips | Szybkie, odporne na chłód europejskie warzywo korzeniowe o białym miąższu i często fioletowym wierzchu. Najsłodsze są niewielkie korzenie po 5–8 cm; młode liście też się je.
+rutabaga | Naturalny mieszaniec kapusty i rzepy o dużym korzeniu z żółtym miąższem, czyli brukiew. Rośnie wolno, trzy miesiące i dłużej, po mrozie staje się słodsza i dobrze przechowuje się zimą.
+onions-garlic | Warzywa cebulowe z rodziny czosnkowatych o rurkowatych lub płaskich liściach i ostrym zapachu. Potrzebują słońca, pulchnej gleby i mało chwastów; wykopuje się je i suszy, gdy szczypior się położy. Trujące dla kotów i psów.
+leek | Łagodny w smaku krewny cebuli o długiej białej łodydze i płaskich sinych liściach. Aby łodyga pozostała biała, obsypuje się ją ziemią; mrozoodporne odmiany stoją na grządce całą zimę.
+scallion | Azjatycka cebula wieloletnia, uprawiana dla pustych zielonych liści i cienkiej białej nóżki, bez dużej cebuli. Gotowa po 8–10 tygodniach, łatwo rośnie w doniczce.
+shallot | Niewielka cebula, która dzieli się na gniazdo podłużnych miedzianobrązowych cebulek. Smak jest łagodniejszy i słodszy niż u zwykłej cebuli, a dobrze wysuszone cebulki przechowują się wiele miesięcy.
+garlic | Roślina cebulowa z Azji Środkowej o ostrym zapachu, której główka składa się z kilku ząbków. Ząbki sadzi się jesienią, a plon wykopuje następnego lata; trujący dla kotów i psów.
+fennel | Śródziemnomorskie warzywo o chrupiącym białym zgrubieniu u nasady i ażurowych liściach o zapachu anyżu. Lubi chłód i równomierną wilgoć; w upale kwitnie, nie tworząc „bulwy”.
+fennel-herb | Wysoka, do 1,8 m, aromatyczna bylina o ażurowych zielonych lub brązowych liściach i płaskich żółtych baldachach. Liście i nasiona pachną anyżem; żerują na niej gąsienice motyli paziów.
+horseradish | Bardzo mrozoodporna europejska bylina o dużych szorstkich liściach i grubym białym korzeniu. Starty korzeń jest piekąco ostry; każdy kawałek w ziemi odrasta, dlatego chrzan łatwo się rozpełza.
+wasabi | Wolno rosnąca japońska bylina z brzegów chłodnych, cienistych górskich strumieni, o sercowatych liściach. Zgrubiałą zieloną łodygę ściera się na ostrą pastę; rośnie 2–3 lata i jest kapryśna.
+jerusalem-artichoke | Północnoamerykański słonecznik o wysokości do 2,5 m i większej z niewielkimi żółtymi kwiatami. Guzowate, słodkawo-orzechowe bulwy wykopuje się po mrozach; kawałki pozostawione w ziemi kiełkują i się rozrastają.
+potatoes | Krzaczasta roślina z Andów, uprawiana dla skrobiowych bulw; kwiaty są białe, różowe lub fioletowe. Liście, jagody i zielone bulwy są trujące; obsypywanie ziemią chroni bulwy przed zielenieniem.
+sweet-potatoes | Płożący tropikalny amerykański krewny wilca o sercowatych lub klapowanych liściach. Słodkie pomarańczowe, białe lub fioletowe bulwy potrzebują 3–4 miesięcy ciepła, a po zbiorze przetrzymuje się je w cieple.
+sweet-potato-field | Polowa uprawa batata, którego sadzi się jako ukorzenione pędy na ciepłych redlinach. Pędy okrywają ziemię, roślina godzi się z ubogą piaszczystą glebą, a bulwy są gotowe po 90–120 dniach bez przymrozków.
+yam | Tropikalne wijące się pnącze o sercowatych liściach i dużych skrobiowych bulwach, które je się tylko po ugotowaniu. Wspina się na kilka metrów, rośnie 7–10 ciepłych miesięcy, potem zamiera do bulwy.
+cassava | Tropikalny południowoamerykański krzew do 3 m o palczastych liściach i długich skrobiowych korzeniach, źródło tapioki. Surowe korzenie i liście zawierają cyjanki, trzeba je obierać i dobrze gotować.

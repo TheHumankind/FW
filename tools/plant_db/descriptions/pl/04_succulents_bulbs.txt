@@ -1,0 +1,76 @@
+adenium | Sukulentowy krzew z Afryki i Półwyspu Arabskiego o zgrubiałym pniu podobnym do butelki. Czerwone, różowe lub białe kwiaty rozwijają się na końcach gałązek, często przed liśćmi.
+aeonium | Rozgałęziony sukulent z Wysp Kanaryjskich: na nagich łodygach siedzą płaskie rozety łyżkowatych liści. Rośnie w chłodnych miesiącach, a upalnym latem odpoczywa.
+agave | Duża rozeta grubych liści o kolczastych brzegach z Meksyku i południowego zachodu USA. Po wielu latach wypuszcza jeden wysoki kwiatostan i zamiera, zwykle zostawiając wokół odrosty.
+aloe-vera | Sukulent z Półwyspu Arabskiego, rosnący w kępach prostych szarozielonych liści z drobnymi ząbkami. Wewnątrz liści jest przezroczysty żel używany do pielęgnacji skóry.
+aloes | Duża grupa rozetowych sukulentów z Afryki i Półwyspu Arabskiego: od małych roślin doniczkowych po gatunki drzewiaste. Grube ząbkowane liście magazynują wodę, a rurkowate czerwone, pomarańczowe lub żółte kwiaty są zebrane na wysokich pędach.
+succulent-aloe-v-black | Niewielki mieszaniec aloesu i haworsji, tworzący gęste grupy rozet o ostrych mięsistych liściach. W jasnym świetle ciemnozielone liście brązowieją lub stają się czerwonobrązowe.
+gasteria | Niewielki południowoafrykański sukulent o grubych językowatych liściach w dwóch rzędach, usianych wypukłymi białymi kropkami. Zadowala się mniejszą ilością światła niż większość sukulentów.
+haworthia | Mały sukulent z Afryki Południowej, wysoki zaledwie na kilka centymetrów, rośnie w gęstych grupach. Pulchne liście mają półprzezroczyste końce, które przepuszczają światło do wnętrza.
+succulent-haworthia-cooperi | Wolno rosnący południowoafrykański sukulent o niskich rozetach soczystych bladozielonych liści długości do 5 cm. Ich przezroczyste końce działają jak małe okienka.
+bears-paw | Niewielki południowoafrykański krzewik o grubych, owłosionych liściach. Ciemnoczerwone ząbki na końcach upodabniają je do niedźwiedzich łapek.
+crassula-ovata-minor | Zwarta forma grubosza o drobnych zaokrąglonych liściach z czerwonym brzegiem. Powoli zmienia się w miniaturowe drzewko, dlatego często formuje się ją jak bonsai.
+crassulas | Różnorodna grupa sukulentów, głównie z Afryki Południowej: od drzewiastego grubosza po niskie rozety i słupki z ciasno ułożonych liści. Wiele z nich kwitnie drobnymi gwiaździstymi kwiatami.
+jade-plant | Południowoafrykański sukulent, który stopniowo zmienia się w drzewko o grubym pniu i błyszczących owalnych liściach, często z czerwonym brzegiem. Dorosłe rośliny mogą kwitnąć białymi lub bladoróżowymi gwiazdkami.
+echeveria | Meksykański sukulent o równych rozetach łyżkowatych białawozielonych liści. Pod koniec zimy i wiosną na cienkich łodyżkach pojawiają się różowe kwiaty-lampiony z żółtymi końcami.
+graptopetalum | Meksykański sukulent, który z powodu bladych szarozielonych rozet o różowym odcieniu nazywa się rośliną-duchem. Rozety siedzą na końcach zwisających łodyg.
+graptoveria | Ogrodowy mieszaniec graptopetalum i eszewerii o zwartych rozetach pulchnych liści. Zależnie od odmiany i światła są sine, różowawe lub fioletowe.
+pachyphytum | Meksykański sukulent, zwany kamieniami księżycowymi z powodu pulchnych jajowatych liści z białawym nalotem. Wiosną na wygiętej łodydze zwisają czerwone kwiaty.
+succulent-echeveria-lola | Zwarty mieszaniec eszewerii o gęstych, podobnych do pąka rozetach bladych srebrzystozielonych liści z różowym rumieńcem. Wiosną i latem rozwijają się drobne brzoskwiniowe dzwonki.
+succulent-echeveria-perle | Mieszaniec eszewerii wyhodowany w Niemczech w latach 30. XX wieku, o rozetach zaostrzonych szarawolawendowych liści z różowymi końcami. Najintensywniej wybarwia się w dobrym świetle.
+succulents | Rośliny z kilku niespokrewnionych rodzin, które magazynują wodę na czas suszy. Eszewerie, haworsje i grubosze trzymają ją w grubych liściach, kaktusy i afrykańskie wilczomlecze w łodygach, a ceropegia Wooda także w bulwach.
+burros-tail | Meksykański rozchodnik o zwisających łodygach gęsto pokrytych pulchnymi sinozielonymi liśćmi, jak gruby warkocz. Liście odpadają od lekkiego dotknięcia.
+sedum | Duża grupa sukulentów o mięsistych liściach i drobnych gwiaździstych kwiatach. Zwisające gatunki meksykańskie uprawia się w wiszących doniczkach, a wytrzymałe płożące sadzi w ogrodach skalnych.
+kalanchoe-luciae | Południowoafrykański sukulent o dużych okrągłych płaskich liściach w prostych rozetach, podobnych do wiosełek lub naleśników. W dobrym świetle liście czerwienieją.
+lithops | Maleńkie sukulenty z południa Afryki, „żywe kamienie”: każda roślina składa się z pary grubych liści i przypomina otoczak. Co roku ze szczeliny wyrasta nowa para i zastępuje starą.
+split-rock | Południowoafrykański sukulent, którego parzyste półokrągłe szarozielone liście wyglądają jak pęknięty kamień. Ze środka rozwijają się duże pomarańczowe kwiaty przypominające stokrotkę.
+sempervivum | Mrozoodporny europejski sukulent, który tworzy dywaniki z mięsistych rozet i rozrasta się przez odrosty. Rozeta kwitnie raz i zamiera, a wokół zostają młode.
+ice-plant | Dywanowy południowoafrykański sukulent o drobnych walcowatych liściach. Od połowy lata pokrywa się błyszczącymi różowopurpurowymi kwiatami podobnymi do stokrotek.
+sedum-groundcover | Niski europejski rozchodnik, tworzący zimozielony dywanik z maleńkich mięsistych liści. Na początku lata pokrywa się jaskrawożółtymi gwiazdkami, które wabią zapylacze.
+sedum-perennials | Wzniesione ogrodowe rozchodniki o grubych łodygach i mięsistych szarozielonych liściach. Pod koniec lata rozwijają płaskie kwiatostany drobnych różowych kwiatów, do których zlatują się pszczoły i motyle.
+euphorbia-tirucalli | Sukulentowy krzew lub drzewo z Afryki o nagich zielonych gałązkach grubości ołówka. Mleczny sok jest żrący i niebezpieczny dla oczu.
+euphorbia-trigona | Wzniesiony sukulent z Afryki Środkowej o trójgraniastych zielonych łodygach, cierniach i drobnych liściach. Przypomina kaktus, ale po uszkodzeniu wydziela żrący mleczny sok.
+euphorbias | Ogromna grupa roślin, które łączy żrący mleczny sok. Wiele gatunków afrykańskich to sukulenty podobne do kaktusów, na przykład wilczomlecz trójgraniasty.
+portulacaria-afra | Wolno rosnący południowoafrykański krzew o czerwonawych młodych łodygach i drobnych okrągłych soczystych liściach, które w naturze jedzą słonie. Popularny na bonsai.
+senecio | Zwisające lub krzaczaste sukulenty z południa Afryki z rodziny astrowatych; część gatunków zalicza się teraz do rodzaju Curio. Najbardziej znany z nich to „sznur pereł” o liściach jak groszki.
+string-of-bananas | Zwisający południowoafrykański sukulent o pędach do 90 cm i mięsistych liściach wygiętych jak maleńkie banany. Rośnie szybciej niż „sznur pereł”.
+string-of-dolphins | Ogrodowy mieszaniec „sznura pereł” i starca członowatego. Drobne wygięte liście z ostrymi wyrostkami przypominają delfiny w skoku, nanizane na nitkę.
+string-of-pearls | Południowoafrykański sukulent o długich nitkowatych łodygach, na których siedzą liście okrągłe jak groszki. Drobne białe puszyste kwiaty pachną cynamonem.
+string-of-rubies | Szybko rosnący zwisający sukulent z Afryki Południowej o fasolkowatych liściach na purpurowych łodygach. W jasnym świetle liście czerwienieją, a kwiaty przypominają drobne żółte stokrotki.
+string-of-hearts | Zwisająca roślina z południa Afryki o cienkich pędach dłuższych niż metr i drobnych liściach-serduszkach ze srebrzystoszarym wzorem. Wyrasta z bulw, kwitnie różowawopurpurowymi lampionikami.
+string-of-needles | Bulwiasta zwisająca roślina z południa Afryki, bliska krewna sznura serc. Na cienkich pędach długości do 2 m rzadko siedzą wąskie lśniące liście.
+allium | Ozdobni krewni cebuli, wyrastający z cebul: na nagich łodygach trzymają się kule drobnych gwiaździstych kwiatów, najczęściej fioletowych. Kwitną pod koniec wiosny i na początku lata.
+bluebell | Leśna roślina cebulowa z zachodniej Europy o wąskich lśniących liściach i łukowatych gronach pachnących niebieskofioletowych dzwonków. Wiosną pokrywa całe lasy.
+bulbs | Rośliny, które gromadzą zapasy pod ziemią i część roku odpoczywają. Wiosenne, na przykład tulipany, narcyzy i krokusy, sadzi się jesienią.
+camassia | Północnoamerykańska łąkowa roślina cebulowa, znana też jako quamash: rdzenni Amerykanie jedli jej cebule. Pod koniec wiosny łodygi o wysokości 60–120 cm niosą grona niebieskich gwiaździstych kwiatów, które rozwijają się od dołu ku górze.
+chionodoxa | Mała roślina cebulowa pochodząca z Turcji, o wysokości około 15 cm, kwitnie wczesną wiosną. Na bezlistnej łodydze rozwijają się dwie–trzy jaskrawoniebieskie gwiazdki z białym oczkiem.
+crocus | Niski wiosenny kwiat wyrastający z bulwocebuli, o trawiastych liściach i kielichowatych białych, fioletowych lub żółtych kwiatach. Dobrze przyjmuje się w trawniku.
+daffodils | Wiosenne rośliny cebulowe z „trąbką” lub „filiżanką” w środku żółtych, białych lub pomarańczowych kwiatów. Są trujące, dlatego jelenie i gryzonie ich nie ruszają.
+fritillaria | Wiosenna roślina cebulowa o zwisających dzwonkowatych kwiatach. Szachownica kostkowata słynie z płatków w purpuroworóżową „szachową kratkę”.
+hyacinth | Wiosenna roślina cebulowa z Turcji i Bliskiego Wschodu o gęstym gronie bardzo pachnących niebieskich, różowych, białych lub żółtych kwiatów. Często pędzi się ją w domu zimą.
+iris-dutch | Cebulowy irys wyhodowany przez holenderskich hodowców z gatunków hiszpańskich i marokańskich. Jego smukłe łodygi z niebieskimi, żółtymi lub białymi kwiatami stały się klasyką kwiaciarni.
+muscari | Niewielka wiosenna roślina cebulowa o gęstych gronach niebieskofioletowych kwiatów z białym brzeżkiem, podobnych do kiści winogron. Szybko się rozmnaża i rozchodzi po ogrodzie.
+scilla | Mała mrozoodporna roślina cebulowa o zwisających jaskrawoniebieskich dzwonkach wczesną wiosną, po 1–3 na łodydze wysokiej zaledwie na 8–15 cm. Sama się rozrasta i tworzy niebieskie dywany.
+snowdrop | Jeden z pierwszych kwiatów roku, często rozwija się jeszcze wśród śniegu. Na każdej łodydze wisi jeden biały kwiat z zielonymi znaczeniami na wewnętrznych płatkach.
+tulips | Wiosenne rośliny cebulowe, których przodkowie rosły na południu Europy i w Azji Środkowej. Kielichowate kwiaty bywają niemal we wszystkich kolorach prócz prawdziwie niebieskiego.
+crocus-sativus | Jesienny krokus o bladofioletowych kielichach i długich czerwonych znamionach. Wysuszone znamiona to właśnie szafran, jedna z najdroższych przypraw świata.
+anemone | Śródziemnomorska bylina wyrastająca z bulw, o liściach jak u pietruszki i podobnych do maków czerwonych, niebieskich lub białych kwiatach. Kwitnie wiosną, popularna na kwiat cięty.
+ranunculus | Bulwiasta roślina ze wschodniego regionu Morza Śródziemnego i Azji Zachodniej o powcinanych liściach. U form ogrodowych kwiaty są gęsto wypełnione cienkimi płatkami i przypominają małe róże.
+ranunculus-garden | Ogrodowy jaskier o wielowarstwowych białych, żółtych, pomarańczowych, różowych i czerwonych kwiatach na łodygach do około 60 cm. Lubi chłodną wiosnę, a w upale przechodzi w spoczynek.
+freesia | Południowoafrykańska roślina wyrastająca z bulwocebuli, o wąskich liściach i jednostronnych wygiętych gronach lejkowatych kwiatów. Ceni się ją przede wszystkim za mocny, słodki zapach.
+calla-lily | Afrykańska bylina o strzałkowatych liściach. To, co wygląda na lejkowaty płatek, to w rzeczywistości barwna podsadka owinięta wokół żółtej kolby z maleńkimi kwiatami.
+lily-calla-mini | Niska południowoafrykańska kalla o wysokości około 40 cm, z wąskimi lancetowatymi liśćmi i zgrabnymi różowymi, białymi lub purpurowymi pochwami. Nadaje się do doniczek i niewielkich bukietów.
+canna | Wysoka tropikalna bylina o dużych, jak u banana, zielonych lub brązowych liściach. Całe lato kwitnie dużymi czerwonymi, pomarańczowymi, żółtymi lub różowymi kwiatami.
+crocosmia | Mieszaniec dwóch gatunków południowoafrykańskich, uzyskany we Francji w 1879 roku, o mieczowatych liściach. Latem wypuszcza wygięte grona pomarańczowych, czerwonych lub żółtych kwiatów.
+dahlia | Bulwiasta bylina z Meksyku i Ameryki Środkowej, kwitnie od lata do przymrozków. Kwiaty bywają od niewielkich kulek po olbrzymy wielkości talerza.
+dahlia-annual | Dalie wysiewane z nasion na jeden sezon na rabaty i do doniczek. Są niższe niż duże odmiany bulwiaste i kwitną do przymrozków.
+gladiolus | Roślina wyrastająca z bulwocebuli, o mieczowatych liściach i wysokich jednostronnych kłosach lejkowatych kwiatów niemal w każdym kolorze. Jedna z ulubionych roślin na kwiat cięty.
+tuberose | Meksykańska bylina o rzemieniowatych liściach i wysokich kłosach woskowych białych kwiatów. Słynie z intensywnego zapachu, używa się jej w perfumerii.
+lilies | Rośliny cebulowe o wysokich ulistnionych łodygach i dużych, często pachnących kwiatach latem. Prawdziwe lilie są śmiertelnie trujące dla kotów.
+lily-asiatic | Najwcześniejsze i jedne z najwytrzymalszych lilii. Skierowane w górę kwiaty bywają w najróżniejszych odcieniach, ale prawie nie pachną.
+lily-oriental | Późno kwitnące lilie o bardzo dużych, silnie pachnących kwiatach, zwykle białych, różowych lub malinowych. Wolą kwaśną glebę.
+lily-tiger | Wschodnioazjatycka lilia do 1,8 m wysokości o zwisających pomarańczowych kwiatach w ciemne kropki. Cebulki z kątów liści opadają i dają nowe rośliny.
+agapanthus | Południowoafrykańska bylina o rzemieniowatych liściach i kulistych kwiatostanach niebieskich lub białych kwiatów na wysokich nagich łodygach. Dobrze rośnie w donicach.
+daylilies | Byliny z Azji Wschodniej o łukowatych rzemieniowatych liściach i kwiatach podobnych do lilii. Każdy kwiat żyje jeden dzień, ale nowe rozwijają się tygodniami.
+irises | Bylina o mieczowatych szarozielonych liściach, wyrastająca z grubych kłączy tuż przy powierzchni. Pod koniec wiosny rozwijają się duże, pachnące kwiaty niemal we wszystkich odcieniach.
+peony | Długowieczna bylina z Chin i Syberii o dużych pachnących białych, różowych lub czerwonych kwiatach pod koniec wiosny i na początku lata. Rośnie w jednym miejscu przez dziesięciolecia.
+tree-peony | Chiński krzew, wysoki do około 2 m, którego pędy nie zamierają na zimę. Pod koniec wiosny rozwija bardzo duże kielichowate kwiaty, najczęściej różowe lub białe.

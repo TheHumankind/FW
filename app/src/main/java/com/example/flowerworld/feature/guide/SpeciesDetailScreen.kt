@@ -34,12 +34,13 @@ import java.time.LocalDate
 /**
  * The care guide of one catalog species. "Add to my plants" calls [onAddClick] with the name to show, the
  * watering interval in days for the current season (null when the catalog has none) and the species id,
- * so the add-plant form can be filled in and the new plant linked to this guide.
+ * so the add-plant form can be filled in and the new plant linked to this guide. A null [onAddClick] hides the
+ * button: the page was opened from a plant the user already has.
  */
 @Composable
 fun SpeciesDetailScreen(
     onBackClick: () -> Unit,
-    onAddClick: (title: String, intervalDays: Int?, speciesId: String) -> Unit,
+    onAddClick: ((title: String, intervalDays: Int?, speciesId: String) -> Unit)?,
     modifier: Modifier = Modifier,
     viewModel: SpeciesDetailViewModel = viewModel(factory = SpeciesDetailViewModel.Factory)
 ) {
@@ -56,9 +57,11 @@ fun SpeciesDetailScreen(
                 species = current.species,
                 language = language,
                 onBackClick = onBackClick,
-                onAddClick = {
-                    val days = current.species.watering.suggestedDays(Season.of(LocalDate.now().month))
-                    onAddClick(current.species.displayName(language), days, current.species.id)
+                onAddClick = onAddClick?.let { add ->
+                    {
+                        val days = current.species.watering.suggestedDays(Season.of(LocalDate.now().month))
+                        add(current.species.displayName(language), days, current.species.id)
+                    }
                 }
             )
         }
@@ -70,7 +73,7 @@ private fun ColumnScope.SpeciesDetailContent(
     species: PlantSpecies,
     language: String,
     onBackClick: () -> Unit,
-    onAddClick: () -> Unit
+    onAddClick: (() -> Unit)?
 ) {
     val title = species.displayName(language)
     AppTopBar(title = title, onBackClick = onBackClick)
@@ -86,13 +89,15 @@ private fun ColumnScope.SpeciesDetailContent(
         }
         SpeciesCareGuide(species)
     }
-    AppButton(
-        text = stringResource(R.string.species_add),
-        onClick = onAddClick,
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = Dimens.ScreenHorizontalPadding, vertical = 16.dp)
-    )
+    if (onAddClick != null) {
+        AppButton(
+            text = stringResource(R.string.species_add),
+            onClick = onAddClick,
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = Dimens.ScreenHorizontalPadding, vertical = 16.dp)
+        )
+    }
 }
 
 @Preview(showBackground = true)

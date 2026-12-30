@@ -126,3 +126,26 @@ prairie-dock | description | https://mdc.mo.gov/discover-nature/field-guide/prai
 prairie-dock | description | https://en.wikipedia.org/wiki/Silphium_terebinthinaceum
 philodendron-ring-of-fire | description | https://plantsinsights.com/?p=10764
 philodendron-ring-of-fire | description | https://www.indoorplantsforbeginners.com/philodendron-ring-of-fire-rare-plant-care/
+# descriptions rewritten 2026-12-30 (known from search summaries, pages not opened)
+monstera-lechleriana | description | https://en.wikipedia.org/wiki/Monstera_lechleriana
+monstera-lechleriana | description | https://foliage-factory.com/products/monstera-lechleriana
+monstera-esqueleto | description | https://en.wikipedia.org/wiki/Monstera_%27Esqueleto%27
+philodendron-jose-buono | description | https://plnts.com/en-gb/product/philodendron-jose-buono
+philodendron-jose-buono | description | https://sproutsofbristol.co.uk/products/philodendron-jose-buono-variegated-giant-leaf-philodendron
+philodendron-red-moon | description | https://patents.google.com/patent/USPP35428
+philodendron-plowmanii | description | https://www.rhs.org.uk/plants/522444/philodendron-plowmanii/details
+philodendron-plowmanii | description | https://plantcaretoday.com/?p=149696
+aglaonema-pink-star | description | https://foliage-factory.com/products/aglaonema-pink-star
+peace-lily-sensation | description | https://hgic.clemson.edu/factsheet/peace-lily/
+peace-lily-sensation | description | https://plants.ces.ncsu.edu/plants/spathiphyllum
+peace-lily-sensation | description | https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2464
+anthurium-warocqueanum | description | https://etc.usf.edu/clipart/83200/83298/83298-anthurium-warocqueanum.htm
+anthurium-warocqueanum | description | https://en.wikipedia.org/wiki/Anthurium_warocqueanum
+hoya-pubicalyx | description | https://plants.ces.ncsu.edu/plants/hoya-pubicalyx
+hoya-pubicalyx | description | https://www.rhs.org.uk/Plants/181773/wd/Details
+calathea-freddie | description | https://www.gardenia.net/plant/calathea-vittata
+calathea-freddie | description | https://plantsinsights.com/calathea-freddie
+calathea-vittata | description | https://www.gardenia.net/plant/calathea-vittata
+calathea-vittata | description | https://plantsinsights.com/calathea-freddie
+ficus-altissima | description | https://foliage-factory.com/products/ficus-altissima-yellow-gem
+ficus-altissima | description | https://almanacplanting.com/products/ficus-altissima-yellow-gem

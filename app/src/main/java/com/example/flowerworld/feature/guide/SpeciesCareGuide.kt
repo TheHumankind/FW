@@ -43,8 +43,7 @@ import java.time.LocalDate
 
 /**
  * Everything the plant guide knows about one species, as a column of sections; the current season is in bold.
- * A plant that can kill starts with a warning. Shared by the guide screen and the screen of a plant that is
- * linked to a guide entry.
+ * A plant that can kill starts with a warning.
  */
 @Composable
 fun SpeciesCareGuide(species: PlantSpecies, modifier: Modifier = Modifier) {

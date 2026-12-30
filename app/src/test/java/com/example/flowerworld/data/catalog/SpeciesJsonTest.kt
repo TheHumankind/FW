@@ -20,7 +20,7 @@ class SpeciesJsonTest {
         assertEquals(980, species.size)
         assertEquals(980, byId.size)
         species.forEach { plant ->
-            assertTrue(plant.id, plant.description("en").isNotBlank() && plant.description("ru").isNotBlank())
+            assertTrue(plant.id, listOf("en", "ru", "uk", "pl", "be").all { !plant.descriptions[it].isNullOrBlank() })
             assertTrue(plant.id, plant.diseases.isNotEmpty())
             assertTrue(plant.id, plant.temperature.optimumC.let { it.first < it.last })
             assertTrue(plant.id, plant.size.height?.let { it.typical <= it.max } ?: true)

@@ -1,6 +1,7 @@
 """Builds app/src/main/assets/plant_db.json, the bundled plant guide.
 
-Reads groups.txt, care/*.txt, plant_facts.json, overrides.txt, descriptions/*.txt and names.json (format: SCHEMA.md).
+Reads groups.txt, care/*.txt, plant_facts.json, overrides.txt, descriptions/*.txt,
+descriptions/<language>/*.txt and names.json (format: SCHEMA.md).
 A value without a source (check "0") is written as null: the app shows "No data", nothing is guessed.
 
 Run from the repository root:  python -I -X utf8 tools/plant_db/build_plant_db.py
@@ -171,7 +172,11 @@ def temperature(text, facts, over, known):
 
 
 def size(facts, over, known):
-    own = lambda key: span(over[key]) if key in over else facts[key] if known(key) else None
+    def own(key):
+        if key in over:
+            return None if over[key] == "-" else span(over[key])
+        return facts[key] if known(key) else None
+
     height, indoor = own("h"), facts.get("hin")
     # an indoor height above the plant's own maximum was read from the wrong sentence
     return {"height": height, "spread": own("w"), "indoorHeight": indoor if indoor and height and indoor <= height[1] else None}
@@ -208,6 +213,11 @@ def main():
         for line in rows(path):
             plant, en, ru = [x.strip() for x in line.split("|")]
             texts[plant] = {"en": en, "ru": ru}
+    for folder in sorted(p for p in (HERE / "descriptions").iterdir() if p.is_dir()):  # one folder per translation
+        translated = [[x.strip() for x in line.split("|")] for path in folder.glob("*.txt") for line in rows(path)]
+        assert sorted(plant for plant, _ in translated) == sorted(texts), folder.name
+        for plant, text in translated:
+            texts[plant][folder.name] = text
 
     out, gaps = [], collections.defaultdict(list)
     for plant in names:  # keeps the order of the names list

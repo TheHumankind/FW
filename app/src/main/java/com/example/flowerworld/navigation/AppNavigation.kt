@@ -19,16 +19,18 @@ import com.example.flowerworld.feature.welcome.WelcomeScreen
 
 /** Routes of the app; each one has its own back stack entry and so its own ViewModels. */
 private object Routes {
+    const val CanAddArg = "canAdd"
     const val Welcome = "welcome"
     const val Login = "login"
     const val Main = "main"
     const val AddPlant = "add_plant?title={${AddPlantViewModel.TitleArg}}&interval={${AddPlantViewModel.IntervalArg}}&species={${AddPlantViewModel.SpeciesArg}}"
-    const val Species = "species/{${SpeciesDetailViewModel.SpeciesIdArg}}"
+    const val Species = "species/{${SpeciesDetailViewModel.SpeciesIdArg}}?canAdd={$CanAddArg}"
     const val PlantInfo = "plant_info/{${PlantInfoViewModel.PlantIdArg}}"
 
     fun plantInfo(plantId: String) = "plant_info/$plantId"
 
-    fun species(id: String) = "species/$id"
+    /** The page of a guide entry; [canAdd] shows the "Add to my plants" button. */
+    fun species(id: String, canAdd: Boolean) = "species/$id?canAdd=$canAdd"
 
     /** The add-plant form, optionally with the title and watering interval (days) filled in. */
     fun addPlant(title: String? = null, intervalDays: Int? = null, speciesId: String? = null) =
@@ -60,7 +62,7 @@ fun AppNavigation() {
         composable(Routes.Main) {
             MainScreen(
                 onAddPlantClick = { navController.navigate(Routes.addPlant()) },
-                onSpeciesClick = { species -> navController.navigate(Routes.species(species.id)) },
+                onSpeciesClick = { species -> navController.navigate(Routes.species(species.id, canAdd = true)) },
                 onPlantClick = { plant -> navController.navigate(Routes.plantInfo(plant.id)) }
             )
         }
@@ -68,15 +70,29 @@ fun AppNavigation() {
             route = Routes.PlantInfo,
             arguments = listOf(navArgument(PlantInfoViewModel.PlantIdArg) { type = NavType.StringType })
         ) {
-            PlantInfoScreen(onBackClick = { navController.popBackStack() })
+            PlantInfoScreen(
+                onBackClick = { navController.popBackStack() },
+                onSpeciesClick = { id -> navController.navigate(Routes.species(id, canAdd = false)) }
+            )
         }
         composable(
             route = Routes.Species,
-            arguments = listOf(navArgument(SpeciesDetailViewModel.SpeciesIdArg) { type = NavType.StringType })
-        ) {
+            arguments = listOf(
+                navArgument(SpeciesDetailViewModel.SpeciesIdArg) { type = NavType.StringType },
+                navArgument(Routes.CanAddArg) {
+                    type = NavType.BoolType
+                    defaultValue = true
+                }
+            )
+        ) { entry ->
+            val canAdd = entry.arguments?.getBoolean(Routes.CanAddArg) ?: true
             SpeciesDetailScreen(
                 onBackClick = { navController.popBackStack() },
-                onAddClick = { title, days, speciesId -> navController.navigate(Routes.addPlant(title, days, speciesId)) }
+                onAddClick = if (canAdd) {
+                    { title, days, speciesId -> navController.navigate(Routes.addPlant(title, days, speciesId)) }
+                } else {
+                    null
+                }
             )
         }
         composable(

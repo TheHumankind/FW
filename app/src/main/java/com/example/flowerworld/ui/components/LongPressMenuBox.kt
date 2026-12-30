@@ -20,12 +20,14 @@ import androidx.compose.ui.input.pointer.pointerInput
 /**
  * Shows [content]; a long press on it opens a small menu with [menu] whose top-right corner is under
  * the finger (like the menu of a plant card). [menu] gets a function that closes it; use [MenuCardItem] for its lines.
+ * A short tap calls [onClick].
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun LongPressMenuBox(
     menu: @Composable ColumnScope.(dismiss: () -> Unit) -> Unit,
     modifier: Modifier = Modifier,
+    onClick: () -> Unit = {},
     content: @Composable () -> Unit
 ) {
     var menuExpanded by remember { mutableStateOf(false) }
@@ -41,7 +43,7 @@ fun LongPressMenuBox(
                     touchPosition = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial).position
                 }
             }
-            .combinedClickable(onClick = {}, onLongClick = { menuExpanded = true })
+            .combinedClickable(onClick = onClick, onLongClick = { menuExpanded = true })
     ) {
         content()
         if (menuExpanded) {

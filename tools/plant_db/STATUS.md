@@ -5,7 +5,7 @@ The app reads `app/src/main/assets/plant_db.json`; a gap is shown there as "No d
 ## Done
 - `../backup/plant_catalog_v1/`: backup of the old catalogue with checksums.
 - `groups.txt`: 980 plants in 273 care groups. `care/*.txt`: care values of every group.
-- `descriptions/*.txt`: 980 descriptions (`id | en | ru`).
+- `descriptions/*.txt`: 980 descriptions (`id | en | ru`). `descriptions/uk/`, `descriptions/pl/` and `descriptions/be/`: the same 980 in Ukrainian, Polish and Belarusian (`id | text`), translated from the Russian text by hand, not reviewed by a native speaker. A changed description must be changed there too.
 - `plant_facts.json`: size, flowering, pH, toxicity, diseases, links and the verification status (`ck`) of every field.
 - `overrides.txt`: values of single plants; they win over the group. `build_plant_db.py` applies them.
 - `manual_evidence.txt`: pages read by eye. `research/`: scripts; `research/data/` (ignored by git): intermediate data.
@@ -60,3 +60,4 @@ The table above was made before the overrides; `geogenanthus` and `welwitschia` 
 2. Check: geogenanthus toxicity (guides disagree), string-of-rubies (one source), per-plant disease lists, single-source claims in the descriptions. The pages behind "dangerous for cats" of lilies and daylilies (FDA, ASPCApro) are known from search summaries only and still have to be opened.
 3. Labels were translated by hand and not reviewed by native speakers.
 4. Descriptions in uk, pl and be.
+5. Sizes were checked on 2026-12-30: about 125 plants had the size of their genus, care group or a climbing relative (microgreens 70-400 cm, self-heading philodendrons 5-9 m). They now have their own values in `overrides.txt`, mostly from search summaries (the pages were not opened); many cultivar sizes come from shop pages. "-" there means no source and is shown as "No data": the spread of sprouts and of a few other plants. For the PFAF rows only a maximum is known, so typical = max. Entries named after a whole genus (banana, amaranth, gladiolus...) keep the genus size on purpose.

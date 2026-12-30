@@ -1,0 +1,65 @@
+barrel-cactus | Kulisty żebrowany kaktus z pustyń Meksyku, znany jako „złota kula”. Wzdłuż żeber biegną gęste rzędy złocistożółtych cierni, a stare rośliny przybierają kształt beczki.
+cacti | Sukulenty niemal wyłącznie z Ameryki, które magazynują wodę w grubych pędach. Gatunki pustynne, na przykład echinokaktus Grusona, opuncja i saguaro, są uzbrojone w ciernie, a u leśnych, jak grudnik, pędy są płaskie i prawie bez cierni.
+echinopsis | Południowoamerykański kaktus o żebrowanych kulistych lub kolumnowych pędach. Wiosną lub latem rozwija duże lejkowate kwiaty na długich rurkach, czasem tylko na jedną noc.
+gymnocalycium | Karłowy kulisty kaktus z Paragwaju i północno-wschodniej Argentyny. Czerwone, żółte i różowe kulki ze sklepów to jego barwne mutanty zaszczepione na zielonym kaktusie.
+mammillaria | Duży rodzaj niewielkich kulistych i walcowatych kaktusów, głównie meksykańskich. Zamiast żeber mają rzędy kolczastych brodawek, a małe kwiaty rozwijają się wieńcem wokół wierzchołka.
+old-lady-cactus | Niewielki meksykański kaktus, wysoki do około 20 cm, gęsto pokryty białymi szczecinkami i włoskami. Wokół wierzchołka rozwija się wieniec malinowoczerwonych kwiatów.
+parodia | Kaktus z południa Brazylii: kulisty pęd z wiekiem wydłuża się do około 60 cm. Pokrywają go miękkie złociste szczecinki, kwitnie cytrynowożółto.
+star-cactus | Niski tarczowaty kaktus z południowego Teksasu i Meksyku, pozbawiony cierni. Płaskie żebra są usiane białymi puszystymi kropkami, dlatego przypomina jeżowca.
+saguaro | Olbrzymi kolumnowy kaktus pustyni Sonora, rośnie bardzo wolno i żyje ponad sto lat. Pierwsze boczne ramiona pojawiają się zwykle dopiero po 50 latach albo później.
+opuntia-microdasys | Krzaczasty meksykański kaktus o płaskich owalnych członach podobnych do króliczych uszu. Długich cierni nie ma, ale kępki drobnych haczykowatych szczecinek wbijają się w skórę i ją podrażniają.
+prickly-pear | Duży krzaczasty lub drzewiasty kaktus o płaskich szarozielonych członach. Ma barwne kwiaty i jadalne owoce, a suszę znosi bardzo łatwo.
+prickly-pear-fruit | Meksykański kaktus uprawiany dla słodkich owoców, zwany figą indyjską. Owoce i młode człony są jadalne po usunięciu drobnych szczecinek.
+christmas-cactus | Mieszańcowy kaktus leśny o łukowatych pędach z płaskich członów, liści nie ma. Zimą na końcach pędów rozwijają się różowe lub czerwone kwiaty.
+easter-cactus | Niewielki kaktus leśny z Brazylii o płaskich zwisających członach. Kwitnie wiosną gwiaździstymi szkarłatnymi lub różowymi kwiatami.
+thanksgiving-cactus | Kaktus leśny z gór południowo-wschodniej Brazylii o ostro ząbkowanych członach. Kwitnie późną jesienią, kilka tygodni wcześniej niż prawdziwy kaktus bożonarodzeniowy.
+forest-cacti | Kaktusy, które żyją nie na pustyni, lecz na drzewach w lasach deszczowych Brazylii. W odróżnieniu od gatunków pustynnych potrzebują osłony przed ostrym słońcem, regularnego podlewania i wilgotnego powietrza.
+rhipsalis | Epifityczny kaktus o cienkich zielonych pędach bez cierni, które zwisają jak sznurki. Po drobnych białawych kwiatach zawiązują się okrągłe półprzezroczyste jagody podobne do jemioły.
+epiphyllum | Epifityczne kaktusy leśne o płaskich pędach podobnych do liści. Uprawia się je dla bardzo dużych, efektownych kwiatów; w uprawie są głównie mieszańce w odcieniach bieli, żółci, różu, czerwieni i pomarańczu.
+rat-tail-cactus | Meksykański kaktus o długich, cienkich zwisających pędach z drobnymi cierniami. Pod koniec wiosny wzdłuż pędów rozwijają się jaskrawe różowoczerwone kwiaty do 8 cm długości.
+boston-ferns | Paproć z tropikalnej Ameryki, tworzy bujną kępę długich, łukowatych jasnozielonych liści. Jedna z najbardziej znanych paproci do wiszących doniczek.
+birds-nest-fern | Epifityczna paproć tropików Starego Świata, rośnie na drzewach i skałach. Szerokie, błyszczące niepodzielone liście tworzą lejek podobny do ptasiego gniazda.
+ferns | Pradawne rośliny, które nigdy nie kwitną i rozmnażają się przez zarodniki. Popularne gatunki wcale nie są do siebie podobne: nefrolepis ma długie łukowate liście, zanokcica lejek z całych liści, platycerium „jelenie rogi”, a adiantum maleńkie wachlarzyki na czarnych ogonkach.
+nephrolepis-cordifolia | Wzniesiona paproć z tropikalnej Azji i wysp Pacyfiku, sprzedawana jako 'Lemon Button'. Ma wąskie liście z drobnymi zaokrąglonymi listkami.
+pteris | Niewielka, krzaczasta paproć tropików i subtropików Starego Świata, wysoka do około 60 cm. Delikatne liście dzielą się na kilka długich wstęgowatych odcinków, często z jasnym paskiem.
+blechnum | Paproć z wysp południowo-zachodniego Pacyfiku, z wiekiem tworzy niski pień. Korona jaskrawozielonych, głęboko powcinanych liści upodabnia ją do małej palmy.
+rabbits-foot-fern | Paproć z wysp Fidżi o koronkowych liściach. Po brzegu doniczki rozpełzają się grube kłącza w brązowych puszystych łuskach, podobne do zajęczych łapek.
+microsorum-diversifolium | Paproć z Australii i Nowej Zelandii o skórzastych, lśniących liściach różnego kształtu, od całych po głęboko klapowane. Ciemne, sztywne kłącza pełzają po powierzchni.
+microsorum-musifolium | Tropikalna paproć występująca od południowej Mjanmy po Nową Gwineę. Wzór na jej szerokich, lśniących liściach przypomina skórę krokodyla.
+phlebodium | Paproć z tropikalnej Ameryki o falistych, klapowanych niebieskozielonych liściach. Wyrastają one z płożących kłączy pokrytych złocistymi łuskami.
+staghorn-fern | Epifityczna paproć ze wschodniej Australii i pobliskich wysp, żyje na pniach drzew. Szarozielone liście rozgałęziają się jak rogi, a płaskie okrągłe liście u nasady przytrzymują roślinę.
+asparagus-setaceus | Pnący krewny szparaga ze wschodniej i południowej Afryki, a wcale nie paproć. Ceniony za ażurową jaskrawozieloną zieleń podobną do piór.
+ficus-altissima | Zimozielony fikus z południowych Chin i tropikalnej Azji. Do domu sprzedaje się zwykle formę 'Yellow Gem': ma duże skórzaste liście z zielonym środkiem i szerokim cytrynowożółtym brzegiem, a w doniczce dorasta do 1–2 m.
+ficus-audrey | Banian z subkontynentu indyjskiego, w naturze ogromne drzewo, którego korzenie powietrzne zmieniają się w dodatkowe pnie. W pokoju to zgrabne drzewko o aksamitnych zielonych liściach.
+ficus-benjamina | Zimozielone drzewo z tropikalnej Azji i północnej Australii o wdzięcznie zwisających gałązkach. Liście ma niewielkie, błyszczące, zaostrzone; po przestawieniu często je zrzuca.
+ficus-elastica-tineke | Pstra odmiana figowca sprężystego. Duże skórzaste liście są malowane zielenią, szarozielenią i kremem, młode mają różowawy odcień.
+ficus-microcarpa | Zimozielony fikus z tropikalnej i subtropikalnej Azji, popularny na bonsai. Formę „ginseng” uprawia się dla zgrubiałych korzeni podobnych do małych pni.
+fiddle-leaf-fig | Zimozielone drzewo z lasów zachodniej i środkowej Afryki. Uprawia się je dla bardzo dużych, błyszczących liści, kształtem podobnych do skrzypiec.
+rubber-plant | Tropikalne azjatyckie drzewo o grubych, błyszczących ciemnozielonych liściach, z którego soku dawniej otrzymywano kauczuk. W pokoju jest niewymagające i wyrasta na efektowne drzewo.
+rubber-plant-burgundy | Odmiana figowca sprężystego o dużych, bardzo ciemnych liściach w bordowych odcieniach. Młode liście wysuwają się z jaskrawoczerwonej osłonki.
+rubber-plant-ruby | Pstry figowiec sprężysty: zielone liście mają kremowe, różowe i rubinowe smugi. Żywe barwy utrzymują się tylko przy dobrym świetle.
+african-violets | Niewielka roślina rozetowa z gór Tanzanii o aksamitnych liściach. Może kwitnąć prawie cały rok na fioletowo, niebiesko, różowo, biało i w innych barwach.
+gloxinia | Bulwiasta roślina z Brazylii o dużych aksamitnych liściach i wielkich dzwonkowatych kwiatach w nasyconych odcieniach czerwieni, fioletu, różu lub w bieli. Po kwitnieniu zamiera i odpoczywa.
+streptocarpus | Krewny fiołka afrykańskiego z lasów Afryki i Madagaskaru. Ma długie pomarszczone liście i rurkowate kwiaty na cienkich łodyżkach.
+goldfish-plant | Zwisająca roślina z Ameryki Środkowej o drobnych, błyszczących mięsistych liściach. Pomarańczowe rurkowate kwiaty przypominają złote rybki wyskakujące z wody.
+lipstick-plant | Zwisający epifit z Malezji, Tajlandii i sąsiednich wysp. Czerwone kwiaty wysuwają się z ciemnych rurkowatych kielichów jak szminka z oprawki.
+bromeliad-aechmea | Epifityczna bromelia z Brazylii, zbiera wodę w lejku ze srebrzystoszarych liści. Wypuszcza długo niewiędnący różowy kłos z drobnymi fioletowymi kwiatami.
+bromeliad-guzmania | Bromelia z tropikalnej Ameryki o rozecie gładkich, lśniących zielonych liści. Jaskrawe czerwone, pomarańczowe lub żółte podsadki pozostają ozdobne tygodniami.
+bromeliad-neoregelia | Epifityczna południowoamerykańska bromelia o płaskiej, szerokiej rozecie. Przed kwitnieniem jej środek staje się jaskrawoczerwony lub różowy, a w kielichu z wodą rozwijają się maleńkie niebieskie lub białe kwiaty.
+bromeliads | Rodzina głównie z tropikalnej Ameryki, należą do niej ananas, guzmanie i tillandsie. Wiele bromelii żyje na drzewach i zbiera deszczówkę w kielichu z liści.
+hoya-carnosa | Zimozielone pnącze z Azji Wschodniej i Południowo-Wschodniej o grubych woskowych liściach. Kwitnie okrągłymi baldachami pachnących, jakby porcelanowych różowych lub białych kwiatów z czerwonym środkiem.
+hoya-kerrii | Wolno rosnące pnącze z Azji Południowo-Wschodniej o grubych liściach w kształcie serca. Często sprzedaje się je jako jeden ukorzeniony liść, który może nigdy nie wypuścić pędów.
+hoyas | Pnące lub zwisające rośliny z Azji, Australii i wysp Pacyfiku, ponad 500 gatunków. Liście bywają od miękkich „igieł” hoi linearis po grube „serca” hoi Kerra, a woskowe gwiaździste kwiaty są zawsze zebrane w kwiatostany.
+hoya-australis | Silnie rosnąca pnąca hoja z Australii i południowo-zachodniego Pacyfiku. Ma grube, zaokrąglone błyszczące liście i pachnące białe kwiaty z czerwonym środkiem.
+hoya-bella | Niewielka, krzaczasta hoja z Himalajów i północnej Mjanmy o miękkich, zwisających pędach. Na tle drobnych zaostrzonych liści zwisają baldachy białych kwiatów z purpurowym środkiem.
+hoya-callistophylla | Hoja z północy wyspy Borneo, ceniona przede wszystkim za liście. Są jasnozielone, pokreślone ciemnozielonymi, prawie czarnymi nerwami.
+hoya-compacta | Odmiana hoi gruboszowatej, znana jako „indyjska lina”. Grube liście są skręcone, złożone i gęsto siedzą wzdłuż zwisających pędów.
+hoya-cumingiana | Wzniesiona, niepnąca hoja z Filipin, wysoka do około 50 cm. Drobne skórzaste liście gęsto siedzą na pędach, kwiaty są żółte z czerwonawym środkiem.
+hoya-curtisii | Miniaturowa zwisająca hoja z Tajlandii, Malezji, Borneo i Filipin. Maleńkie, grube liście są szarozielone w srebrzyste kropki i tworzą gęsty dywanik.
+hoya-krimson-queen | Pstra odmiana hoi gruboszowatej. Woskowe zielone liście mają kremowobiałe obrzeże, a młode pędy często są różowe.
+hoya-linearis | Zwisająca hoja z pogórza Himalajów o cienkich, wiotkich pędach. Miękkie wąskie liście o długości około 5 cm przypominają mięsiste igły.
+hoya-mathilde | Zwarty mieszaniec hoi carnosa i serpens, powstał w Belgii w 1994 roku. Ma małe, prawie okrągłe liście w srebrzyste kropki i puszyste białoróżowe kwiaty.
+hoya-obovata | Pnąca hoja z Tajlandii, Wietnamu i Indonezji o grubych, dużych zaokrąglonych liściach, często w srebrzyste kropki. Od końca wiosny do jesieni rozwija kwiatostany z 20–25 drobnych biało-czerwonych gwiazdek.
+hoya-pubicalyx | Silnie rosnąca pnąca hoja z Filipin o długości około 2,5–3 m. Długie zielone liście w srebrzyste kropki różowieją w jasnym świetle; kwiaty, od różowych po ciemnoczerwone, tworzą okrągłe kwiatostany.
+hoya-wayetii | Zwisająca hoja z Filipin o wąskich woskowych liściach z ciemnoczerwoną obwódką. Kwitnie baldachami drobnych czerwonaworóżowych kwiatów.
+dischidia | Zwisający epifit spokrewniony z hojami, rośnie od Azji Południowo-Wschodniej po Australię. Drobne okrągłe mięsiste liście są nanizane na cienkie pędy jak monety, stąd nazwa „sznur monet”.

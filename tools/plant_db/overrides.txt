@@ -1,5 +1,5 @@
 # Values for single plants, they win over the care group: id | field | value | pages where it was read | genus = page describes the genus or a relative
-# size = typical-max in cm; bloom = months or status; tox = adults children animals; fert as in care files
+# size = typical-max in cm (the same number twice = only a maximum or one figure is known, "-" = no source); bloom = months or status; tox = adults children animals; fert as in care files
 colocasia | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
 taro | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
 mammillaria | bloom | 3-8 | https://harvesttotable.com/how-to-grow-mammillaria-pincushion-cactus/ ; https://plantcaretoday.com/mammillaria-cactus.html
@@ -58,3 +58,247 @@ dates | tmin | -7 | https://plants.ces.ncsu.edu/ | genus
 macadamia | tmin | -1 | https://gaez.fao.org/pages/ecocrop
 pistachio | tmin | -1 | https://gaez.fao.org/pages/ecocrop
 sesame | tmin | 10 | https://gaez.fao.org/pages/ecocrop
+# sizes checked 2026-12-30: the plant itself instead of its genus, group or a climbing relative; "-" = no source, shown as "No data"
+adzuki-sprouts | h | 2-3 | https://postharvest.ucdavis.edu/node/8156
+adzuki-sprouts | w | - | https://postharvest.ucdavis.edu/node/8156
+alfalfa-sprouts | h | 4-5 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+alfalfa-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+amaranth-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+amaranth-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+arugula-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+arugula-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+basil-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+basil-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+beet-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+beet-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+broccoli-raab-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+broccoli-raab-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+broccoli-sprouts | h | 4-5 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+broccoli-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+buckwheat-sprouts | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+buckwheat-sprouts | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+carrot-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+carrot-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+cilantro-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+cilantro-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+clover-sprouts | h | - | no source found
+clover-sprouts | w | - | no source found
+cress-garden | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+cress-garden | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+dill-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+dill-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+fenugreek-sprouts | h | 4-5 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+fenugreek-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+kale-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+kale-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+leek-sprouts | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+leek-sprouts | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+lentil-sprouts | h | 1-2 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+lentil-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+mizuna-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+mizuna-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+mung-bean-sprouts | h | 5-10 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf ; https://content.ces.ncsu.edu/bean-sprouts-and-other-vegetable-seed-sprouts
+mung-bean-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf ; https://content.ces.ncsu.edu/bean-sprouts-and-other-vegetable-seed-sprouts
+mustard-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+mustard-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+onion-sprouts | h | 3-5 | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+onion-sprouts | w | - | https://www.johnnyseeds.com/on/demandware.static/-/Library-Sites-JSSSharedLibrary/default/dw3bca4831/assets/information/8969-sprouts-growing-instructions.pdf
+pea-shoots | h | 8-10 | https://www.westcoastseeds.com/products/microgreen-pea-shoot-seeds ; https://www.highmowingseeds.com/organic-non-gmo-pea-shoots-a.html
+pea-shoots | w | - | https://www.westcoastseeds.com/products/microgreen-pea-shoot-seeds ; https://www.highmowingseeds.com/organic-non-gmo-pea-shoots-a.html
+radish-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+radish-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+sesame-sprouts | h | - | no source found
+sesame-sprouts | w | - | no source found
+shiso-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+shiso-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+soybean-sprouts | h | 9-23 | https://koreascience.or.kr/article/JAKO200209857781222.page
+soybean-sprouts | w | - | https://koreascience.or.kr/article/JAKO200209857781222.page
+sunflower-sprouts | h | 8-10 | https://www.epicgardening.com/?p=27744
+sunflower-sprouts | w | - | https://www.epicgardening.com/?p=27744
+tatsoi-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+tatsoi-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+turnip-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+turnip-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+watercress-sprouts | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+watercress-sprouts | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+wheatgrass | h | 15-20 | https://homefortheharvest.com/how-to-grow-wheatgrass/
+wheatgrass | w | - | https://homefortheharvest.com/how-to-grow-wheatgrass/
+sprouts-microgreens | h | 5-8 | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+sprouts-microgreens | w | - | https://extension.msstate.edu/publications/growing-microgreens-for-the-mississippi-gardener ; https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/microgreens/
+alocasia-black-velvet | h | 35-50 | https://www.rhs.org.uk/plants/136801/alocasia-black-velvet/details ; https://foliage-factory.com/products/alocasia-reginula-black-velvet
+alocasia-black-velvet | w | 35-50 | https://www.rhs.org.uk/plants/136801/alocasia-black-velvet/details ; https://foliage-factory.com/products/alocasia-reginula-black-velvet
+alocasia-maharani | h | 35-75 | https://foliage-factory.com/products/alocasia-maharani ; https://gardengoodsdirect.com/products/alocasia-maharani
+alocasia-maharani | w | 40-60 | https://foliage-factory.com/products/alocasia-maharani ; https://gardengoodsdirect.com/products/alocasia-maharani
+alocasia-dragon-scale | h | 60-90 | https://www.gardenia.net/plant/alocasia-dragon-scale-elephant-ear ; https://plants.canadale.ca/11110004/Plant/Print?id=35100
+alocasia-dragon-scale | w | 60-90 | https://www.gardenia.net/plant/alocasia-dragon-scale-elephant-ear ; https://plants.canadale.ca/11110004/Plant/Print?id=35100
+alocasia-silver-dragon | h | 60-90 | https://plantaddicts.com/silver-dragon-alocasia ; https://www.gardenia.net/plant/alocasia-silver-dragon-elephant-ear
+alocasia-silver-dragon | w | 60-60 | https://plantaddicts.com/silver-dragon-alocasia ; https://www.gardenia.net/plant/alocasia-silver-dragon-elephant-ear
+alocasia-stingray | h | 120-180 | https://www.rhs.org.uk/plants/382444/alocasia-macrorrhizos-stingray/details ; https://ask.ifas.ufl.edu/fp033 ; https://buchanansplants.com/plant-library/houseplants/stingray-elephants-ear/
+alocasia-stingray | w | 120-180 | https://www.rhs.org.uk/plants/382444/alocasia-macrorrhizos-stingray/details ; https://ask.ifas.ufl.edu/fp033 ; https://buchanansplants.com/plant-library/houseplants/stingray-elephants-ear/
+anthurium-bird-nest | h | 75-90 | https://ask.ifas.ufl.edu/publication/FP042
+anthurium-bird-nest | w | 45-60 | https://ask.ifas.ufl.edu/publication/FP042
+anthurium-vittarifolium | h | 90-150 | https://www.ourhouseplants.com/plants/anthurium-vittariifolium-strap-leaf-anthurium
+anthurium-vittarifolium | w | - | https://www.ourhouseplants.com/plants/anthurium-vittariifolium-strap-leaf-anthurium
+dieffenbachia-compact | h | 40-60 | https://plantaddicts.com/compact-dieffenbachia/ ; https://thompson-morgan.com/p/dieffenbachia-compacta/wkc0840TM
+dieffenbachia-compact | w | 30-45 | https://plantaddicts.com/compact-dieffenbachia/ ; https://thompson-morgan.com/p/dieffenbachia-compacta/wkc0840TM
+monstera-esqueleto | h | 180-300 | https://foliage-factory.com/products/monstera-sp-esqueleto ; https://gardeningknowhow.com/houseplants/monstera-esqueleto
+monstera-esqueleto | w | 200-200 | https://foliage-factory.com/products/monstera-sp-esqueleto ; https://gardeningknowhow.com/houseplants/monstera-esqueleto
+monstera-lechleriana | h | 200-200 | https://foliage-factory.com/products/monstera-lechleriana
+monstera-lechleriana | w | 100-100 | https://foliage-factory.com/products/monstera-lechleriana
+monstera-peru | h | 200-250 | https://www.rhs.org.uk/plants/508008/monstera-peru/details
+monstera-peru | w | 75-100 | https://www.rhs.org.uk/plants/508008/monstera-peru/details
+philodendron-gloriosum | h | 90-120 | https://burford.co.uk/products/philodendron-gloriosum ; https://gertens.com/philodendron-gloriosum-creeping-philodendron ; https://www.epicgardening.com/?p=193023
+philodendron-gloriosum | w | 90-120 | https://burford.co.uk/products/philodendron-gloriosum ; https://gertens.com/philodendron-gloriosum-creeping-philodendron ; https://www.epicgardening.com/?p=193023
+philodendron-verrucosum | h | 90-90 | https://www.gardenia.net/plant/philodendron-verrucosum ; https://www.araflora.com/product/philodendron-verrucosum/
+philodendron-verrucosum | w | 60-70 | https://www.gardenia.net/plant/philodendron-verrucosum ; https://www.araflora.com/product/philodendron-verrucosum/
+philodendron-birkin | h | 50-150 | https://www.rhs.org.uk/plants/505239/philodendron-birkin-v/details ; https://plantcaretoday.com/philodendron-birkin.html ; https://plants.gertens.com/12070009/Plant/35278/Prismacolor_Birkin_Philodendron
+philodendron-birkin | w | 60-100 | https://www.rhs.org.uk/plants/505239/philodendron-birkin-v/details ; https://plantcaretoday.com/philodendron-birkin.html ; https://plants.gertens.com/12070009/Plant/35278/Prismacolor_Birkin_Philodendron
+philodendron-congo | h | 60-90 | https://www.gardeningknowhow.com/edible/vegetables/leeks/congo-rojo-philodendron.htm ; https://www.gardenia.net/plant/philodendron-rojo-congo ; https://almanacplanting.com/products/rojo-congo-philodendron
+philodendron-congo | w | 75-90 | https://www.gardeningknowhow.com/edible/vegetables/leeks/congo-rojo-philodendron.htm ; https://www.gardenia.net/plant/philodendron-rojo-congo ; https://almanacplanting.com/products/rojo-congo-philodendron
+philodendron-florida-ghost | h | 200-250 | https://www.rhs.org.uk/plants/526378/philodendron-florida-ghost-v/details
+philodendron-florida-ghost | w | 75-100 | https://www.rhs.org.uk/plants/526378/philodendron-florida-ghost-v/details
+philodendron-jose-buono | h | 150-250 | https://foliage-factory.com/products/philodendron-imbe-variegata-jose-buono ; https://www.promessedefleurs.ie/houseplants/houseplants-by-variety/philodendron/philodendron-jose-buono.html
+philodendron-jose-buono | w | 100-100 | https://foliage-factory.com/products/philodendron-imbe-variegata-jose-buono ; https://www.promessedefleurs.ie/houseplants/houseplants-by-variety/philodendron/philodendron-jose-buono.html
+philodendron-prince-of-orange | h | 60-60 | https://www.guide-to-houseplants.com/philodendron-prince-of-orange.html ; https://plantcaretoday.com/philodendron-prince-of-orange.html
+philodendron-prince-of-orange | w | 60-90 | https://www.guide-to-houseplants.com/philodendron-prince-of-orange.html ; https://plantcaretoday.com/philodendron-prince-of-orange.html
+philodendron-red-moon | h | 50-50 | https://patents.google.com/patent/USPP35428
+philodendron-red-moon | w | 100-100 | https://patents.google.com/patent/USPP35428
+philodendron-ring-of-fire | h | 120-240 | https://plants.canadale.ca/11110004/Plant/37157/Ring_of_Fire_Philodendron ; https://www.gardenia.net/plant/philodendron-ring-of-fire ; https://foliage-factory.com/products/philodendron-ring-of-fire
+philodendron-ring-of-fire | w | 100-180 | https://plants.canadale.ca/11110004/Plant/37157/Ring_of_Fire_Philodendron ; https://www.gardenia.net/plant/philodendron-ring-of-fire ; https://foliage-factory.com/products/philodendron-ring-of-fire
+philodendron-white-knight | h | 125-250 | https://www.rhs.org.uk/plants/526301/philodendron-white-knight-v/details ; https://foliage-factory.com/products/philodendron-white-knight
+philodendron-white-knight | w | 125-150 | https://www.rhs.org.uk/plants/526301/philodendron-white-knight-v/details ; https://foliage-factory.com/products/philodendron-white-knight
+philodendron-white-princess | h | 90-250 | https://myperfectplants.com/products/white-princess-philodendron-plant ; https://foliage-factory.com/products/philodendron-white-princess
+philodendron-white-princess | w | 90-120 | https://myperfectplants.com/products/white-princess-philodendron-plant ; https://foliage-factory.com/products/philodendron-white-princess
+sansevieria-hahnii | h | 20-25 | https://www.rhsplants.co.uk/plants/_/sansevieria-trifasciata-hahnii/classid.2000032082 ; https://www.joyusgarden.com/repotting-sansevieria-hahnii/ ; https://plantcaretoday.com/birds-nest-sansevieria-hahnii.html
+sansevieria-hahnii | w | 30-30 | https://www.rhsplants.co.uk/plants/_/sansevieria-trifasciata-hahnii/classid.2000032082 ; https://www.joyusgarden.com/repotting-sansevieria-hahnii/ ; https://plantcaretoday.com/birds-nest-sansevieria-hahnii.html
+sansevieria-moonshine | h | 60-100 | https://www.rhs.org.uk/plants/66279/sansevieria-trifasciata-moonshine/details ; https://plants.rogersgardens.com/12290002/Plant/27409/Moonshine_Silver_Snake_Plant
+sansevieria-moonshine | w | 30-50 | https://www.rhs.org.uk/plants/66279/sansevieria-trifasciata-moonshine/details ; https://plants.rogersgardens.com/12290002/Plant/27409/Moonshine_Silver_Snake_Plant
+zz-plant-zenzi | h | 25-30 | https://hgic.clemson.edu/factsheet/zz-plant/
+zz-plant-zenzi | w | - | https://hgic.clemson.edu/factsheet/zz-plant/
+aglaonema-sparkling-sarah | h | 60-90 | https://plantaddicts.com/sparkling-sarah-aglaonema ; https://gardengoodsdirect.com/products/alaonema-sparkling-sarah-plants
+aglaonema-sparkling-sarah | w | 60-90 | https://plantaddicts.com/sparkling-sarah-aglaonema ; https://gardengoodsdirect.com/products/alaonema-sparkling-sarah-plants
+aglaonema-red-valentine | h | 60-90 | https://foliage-factory.com/products/aglaonema-red-valentine ; https://gardengoodsdirect.com/products/aglaonema-red-valentine ; https://www.whiteflowerfarm.com/chinese-evergreen-red-valentine
+aglaonema-red-valentine | w | 60-90 | https://foliage-factory.com/products/aglaonema-red-valentine ; https://gardengoodsdirect.com/products/aglaonema-red-valentine ; https://www.whiteflowerfarm.com/chinese-evergreen-red-valentine
+spathiphyllum-domino | h | 60-80 | https://www.theplantcompany.co.nz/shop/product/indoor-plants/spathiphyllum-domino ; https://gardengoodsdirect.com/products/domino-peace-lily
+spathiphyllum-domino | w | 60-60 | https://www.theplantcompany.co.nz/shop/product/indoor-plants/spathiphyllum-domino ; https://gardengoodsdirect.com/products/domino-peace-lily
+string-of-dolphins | h | 10-15 | https://www.theplantcompany.co.nz/explore/string-of-dolphins-for-sale ; https://plantaddicts.com/string-of-dolphins
+string-of-dolphins | w | 60-90 | https://www.theplantcompany.co.nz/explore/string-of-dolphins-for-sale ; https://plantaddicts.com/string-of-dolphins
+string-of-hearts | h | 10-10 | https://www.rhs.org.uk/plants/3451/ceropegia-woodii/details ; https://en.wikipedia.org/wiki/Ceropegia_woodii
+string-of-hearts | w | 200-400 | https://www.rhs.org.uk/plants/3451/ceropegia-woodii/details ; https://en.wikipedia.org/wiki/Ceropegia_woodii
+succulent-haworthia-cooperi | h | 8-10 | https://www.rhs.org.uk/plants/155369/haworthia-cooperi/details ; https://www.theplantcompany.co.nz/shop/product/succulents/haworthia-cooperi
+succulent-haworthia-cooperi | w | 8-10 | https://www.rhs.org.uk/plants/155369/haworthia-cooperi/details ; https://www.theplantcompany.co.nz/shop/product/succulents/haworthia-cooperi
+rat-tail-cactus | h | 10-15 | https://www.rhs.org.uk/plants/25289/aporocactus-flagelliformis/details ; https://www.gardenia.net/plant/aporocactus-flagelliformis-rat-tail-cactus-grow-care-guide
+rat-tail-cactus | w | 125-180 | https://www.rhs.org.uk/plants/25289/aporocactus-flagelliformis/details ; https://www.gardenia.net/plant/aporocactus-flagelliformis-rat-tail-cactus-grow-care-guide
+star-cactus | h | 5-6 | https://plants.ces.ncsu.edu/plants/astrophytum/ ; https://mountaincrestgardens.com/astrophytum-asterias-small-limited/
+star-cactus | w | 10-15 | https://plants.ces.ncsu.edu/plants/astrophytum/ ; https://mountaincrestgardens.com/astrophytum-asterias-small-limited/
+begonia-ferox | h | 40-45 | https://foliage-factory.com/products/begonia-ferox ; https://shop.armstronggarden.com/products/begonia-ferox
+begonia-ferox | w | 30-30 | https://foliage-factory.com/products/begonia-ferox ; https://shop.armstronggarden.com/products/begonia-ferox
+mandevilla | h | 100-200 | https://www.rhsplants.co.uk/plants/_/mandevilla-sundaville-red-sunmandecrim-pbr-sundaville-series/classid.2000051365 ; https://www.rhs.org.uk/plants/238293/mandevilla-sundaville-red-sunmandecrim-sundaville-series/details
+mandevilla | w | 50-50 | https://www.rhsplants.co.uk/plants/_/mandevilla-sundaville-red-sunmandecrim-pbr-sundaville-series/classid.2000051365 ; https://www.rhs.org.uk/plants/238293/mandevilla-sundaville-red-sunmandecrim-sundaville-series/details
+calathea-vittata | h | 45-60 | https://www.rhs.org.uk/plants/357171/goeppertia-elliptica-vittata/details ; https://www.gardenia.net/plant/calathea-vittata
+calathea-vittata | w | 45-60 | https://www.rhs.org.uk/plants/357171/goeppertia-elliptica-vittata/details ; https://www.gardenia.net/plant/calathea-vittata
+hoya-callistophylla | h | 500-500 | https://a-z-animals.com/blog/callistophylla-hoya-a-complete-guide/
+hoya-callistophylla | w | - | https://a-z-animals.com/blog/callistophylla-hoya-a-complete-guide/
+hoya-cumingiana | h | 50-100 | https://hortflora.rbg.vic.gov.au/taxon/ad9dd148-5340-11e7-b82b-005056b0018f ; https://www.nparks.gov.sg/florafaunaweb/flora/6/0/6006
+hoya-cumingiana | w | - | https://www.nparks.gov.sg/florafaunaweb/flora/6/0/6006
+hoya-mathilde | h | 100-120 | https://foliage-factory.com/products/hoya-mathilde ; https://tesselaar.net.au/product/hoya-mathilde
+hoya-mathilde | w | 50-60 | https://foliage-factory.com/products/hoya-mathilde ; https://tesselaar.net.au/product/hoya-mathilde
+hoya-obovata | h | 180-600 | https://www.gardenia.net/plant/hoya-obovata-wax-plant ; https://qscaping.com/20000011/Plant/Print?id=37073
+hoya-obovata | w | 60-60 | https://www.gardenia.net/plant/hoya-obovata-wax-plant ; https://qscaping.com/20000011/Plant/Print?id=37073
+ficus-altissima | h | 3000-3000 | https://en.wikipedia.org/wiki/Ficus_altissima ; https://oceanpark.com.hk/en/node/1982
+ficus-altissima | w | - | https://en.wikipedia.org/wiki/Ficus_altissima ; https://oceanpark.com.hk/en/node/1982
+mangrove | h | 1500-2300 | https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/mangroves/
+mangrove | w | - | https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/mangroves/
+wasabi | h | 40-60 | https://thompson-morgan.com/p/wasabi-plant/WKF1078TM ; https://plants.rogersgardens.com/12290002/Plant/Print?id=28852 ; https://temperate.theferns.info/plant/Eutrema+japonicum
+wasabi | w | 40-60 | https://thompson-morgan.com/p/wasabi-plant/WKF1078TM ; https://plants.rogersgardens.com/12290002/Plant/Print?id=28852 ; https://temperate.theferns.info/plant/Eutrema+japonicum
+dianthus-alpine | h | 5-10 | https://www.rhs.org.uk/plants/5696/dianthus-alpinus/details ; https://www.perennials.com/plants/dianthus-alpinus.html
+dianthus-alpine | w | 15-30 | https://www.rhs.org.uk/plants/5696/dianthus-alpinus/details ; https://www.perennials.com/plants/dianthus-alpinus.html
+marimo-moss-ball | h | 10-30 | https://en.wikipedia.org/wiki/Marimo ; https://theaquariumwiki.com/wiki/Moss_ball
+marimo-moss-ball | w | 10-30 | https://en.wikipedia.org/wiki/Marimo ; https://theaquariumwiki.com/wiki/Moss_ball
+succulent-aloe-v-black | h | - | no source found
+succulent-aloe-v-black | w | - | no source found
+philodendron-pink-princess | h | 125-150 | https://www.rhs.org.uk/plants/272080/philodendron-pink-princess-v/details ; https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-philodendron-pink-princess/
+philodendron-pink-princess | w | 75-120 | https://www.rhs.org.uk/plants/272080/philodendron-pink-princess-v/details ; https://www.gardenersworld.com/how-to/grow-plants/how-to-grow-philodendron-pink-princess/
+graptoveria | h | 15-20 | https://plantcaretoday.com/graptoveria-succulent.html
+graptoveria | w | 15-25 | https://plantcaretoday.com/graptoveria-succulent.html
+microsorum-diversifolium | h | 30-30 | https://www.monrovia.com/kangaroo-paw-fern.html ; https://plants.heeman.ca/11110019/Plant/37093/Kangaroo_Fern ; https://plantcaretoday.com/?p=110125
+microsorum-diversifolium | w | 90-120 | https://www.monrovia.com/kangaroo-paw-fern.html ; https://plants.heeman.ca/11110019/Plant/37093/Kangaroo_Fern ; https://plantcaretoday.com/?p=110125
+napa-cabbage | h | 45-60 | https://plants.rogersgardens.com/12290002/Plant/28232/Napa_Cabbage ; https://gardenerspath.com/plants/vegetables/grow-napa-cabbage/
+napa-cabbage | w | 45-45 | https://plants.rogersgardens.com/12290002/Plant/28232/Napa_Cabbage ; https://gardenerspath.com/plants/vegetables/grow-napa-cabbage/
+mizuna | h | 25-50 | https://www.rhs.org.uk/plants/365945/brassica-juncea-mizuna/details ; https://www.rhsplants.co.uk/plants/_/mizuna/classid.2000018831
+mizuna | w | 25-50 | https://www.rhs.org.uk/plants/365945/brassica-juncea-mizuna/details ; https://www.rhsplants.co.uk/plants/_/mizuna/classid.2000018831
+choy-sum | h | 30-40 | https://ask.ifas.ufl.edu/publication/HS1380 ; https://www.seedaholic.com/choy-sum-gunsho.html
+choy-sum | w | 35-35 | https://ask.ifas.ufl.edu/publication/HS1380 ; https://www.seedaholic.com/choy-sum-gunsho.html
+anubias | w | 25-40 | https://www.ukaps.org/forum/plants/anubias-barteri-var-barteri.18
+java-fern | w | 15-20 | https://www.theaquariumwiki.com/Java_fern ; https://www.fishforums.net/threads/microsorum-pteropus-java-fern.246137
+amazon-sword | w | - | no source found
+java-moss | w | - | no source found
+jute | w | - | no source found
+teff | w | - | no source found
+pistachio | h | 750-1000 | https://dimensions.com/element/pistachio-pistacia-vera ; https://www.gardenia.net/plant/pistacia-vera
+pistachio | w | 600-900 | https://dimensions.com/element/pistachio-pistacia-vera ; https://www.gardenia.net/plant/pistacia-vera
+ground-cherry | h | 45-90 | https://www.pridescorner.com/plant/Physalis-pruinosa ; https://plants.rogersgardens.com/12290002/Plant/29881/Ground_Cherry
+ground-cherry | w | 60-90 | https://www.pridescorner.com/plant/Physalis-pruinosa ; https://plants.rogersgardens.com/12290002/Plant/29881/Ground_Cherry
+lentil | h | 50-75 | https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_lecu2.pdf ; https://www.gardenia.net/plant/lens-culinaris-lentils
+lentil | w | 45-60 | https://plants.sc.egov.usda.gov/DocumentLibrary/plantguide/pdf/pg_lecu2.pdf ; https://www.gardenia.net/plant/lens-culinaris-lentils
+bird-of-paradise | h | 115-150 | https://plants.ces.ncsu.edu/plants/strelitzia-reginae/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282766 ; https://www.rhs.org.uk/plants/17807/strelitzia-reginae/details
+bird-of-paradise | w | 105-120 | https://plants.ces.ncsu.edu/plants/strelitzia-reginae/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=282766 ; https://www.rhs.org.uk/plants/17807/strelitzia-reginae/details
+monkey-puzzle-tree | h | 2000-2450 | https://plants.ces.ncsu.edu/plants/araucaria-araucana/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276630 ; https://www.rhs.org.uk/plants/1456/araucaria-araucana/details
+monkey-puzzle-tree | w | 750-900 | https://plants.ces.ncsu.edu/plants/araucaria-araucana/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=276630 ; https://www.rhs.org.uk/plants/1456/araucaria-araucana/details
+nerve-plant | h | 14-20 | https://plants.ces.ncsu.edu/plants/fittonia-albivenis/
+nerve-plant | w | 30-45 | https://plants.ces.ncsu.edu/plants/fittonia-albivenis/
+black-locust | h | 1200-1500 | https://plants.ces.ncsu.edu/plants/robinia-pseudoacacia/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280476 ; https://www.rhs.org.uk/plants/15914/robinia-pseudoacacia/details
+black-locust | w | 850-1050 | https://plants.ces.ncsu.edu/plants/robinia-pseudoacacia/ ; https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=280476 ; https://www.rhs.org.uk/plants/15914/robinia-pseudoacacia/details
+saguaro | h | 1000-1000 | https://pfaf.org/user/Plant.aspx?LatinName=Carnegiea+gigantea
+saguaro | w | 400-400 | https://pfaf.org/user/Plant.aspx?LatinName=Carnegiea+gigantea
+moringa | h | 800-800 | https://pfaf.org/user/Plant.aspx?LatinName=Moringa+oleifera
+moringa | w | 800-800 | https://pfaf.org/user/Plant.aspx?LatinName=Moringa+oleifera
+bok-choy | h | 50-50 | https://pfaf.org/user/Plant.aspx?LatinName=Brassica+rapa+subsp.+chinensis
+adzuki-bean | h | 80-80 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+angularis
+adzuki-bean | w | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+angularis
+chayote | h | 1200-1200 | https://pfaf.org/user/Plant.aspx?LatinName=Sechium+edule
+chayote | w | 50-50 | https://pfaf.org/user/Plant.aspx?LatinName=Sechium+edule
+mung-bean | h | 80-80 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+radiata
+mung-bean | w | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+radiata
+turnips | h | 50-50 | https://pfaf.org/user/Plant.aspx?LatinName=Brassica+rapa+subsp.+rapa
+cherimoya | h | 900-900 | https://pfaf.org/user/Plant.aspx?LatinName=Annona+cherimola
+cherimoya | w | 900-900 | https://pfaf.org/user/Plant.aspx?LatinName=Annona+cherimola
+durian | h | 3000-3000 | https://pfaf.org/user/Plant.aspx?LatinName=Durio+zibethinus
+durian | w | 2500-2500 | https://pfaf.org/user/Plant.aspx?LatinName=Durio+zibethinus
+mango | h | 2500-2500 | https://pfaf.org/user/Plant.aspx?LatinName=Mangifera+indica
+mango | w | 2500-2500 | https://pfaf.org/user/Plant.aspx?LatinName=Mangifera+indica
+rambutan | h | 2000-2000 | https://pfaf.org/user/Plant.aspx?LatinName=Nephelium+lappaceum
+rambutan | w | 2000-2000 | https://pfaf.org/user/Plant.aspx?LatinName=Nephelium+lappaceum
+cashew | h | 1200-1200 | https://pfaf.org/user/Plant.aspx?LatinName=Anacardium+occidentale
+cashew | w | 2000-2000 | https://pfaf.org/user/Plant.aspx?LatinName=Anacardium+occidentale
+ashwagandha | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Withania+somnifera
+ashwagandha | w | 50-50 | https://pfaf.org/user/Plant.aspx?LatinName=Withania+somnifera
+epazote | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Dysphania+ambrosioides
+epazote | w | 70-70 | https://pfaf.org/user/Plant.aspx?LatinName=Dysphania+ambrosioides
+buckwheat-grain | h | 150-150 | https://pfaf.org/user/Plant.aspx?LatinName=Fagopyrum+esculentum
+buckwheat-grain | w | 30-30 | https://pfaf.org/user/Plant.aspx?LatinName=Fagopyrum+esculentum
+cotton | h | 200-200 | https://pfaf.org/user/Plant.aspx?LatinName=Gossypium+hirsutum
+cotton | w | 200-200 | https://pfaf.org/user/Plant.aspx?LatinName=Gossypium+hirsutum
+flax | h | 70-70 | https://pfaf.org/user/Plant.aspx?LatinName=Linum+usitatissimum
+flax | w | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Linum+usitatissimum
+hemp | h | 250-250 | https://pfaf.org/user/Plant.aspx?LatinName=Cannabis+sativa
+hemp | w | 80-80 | https://pfaf.org/user/Plant.aspx?LatinName=Cannabis+sativa
+jute | h | 350-350 | https://pfaf.org/user/Plant.aspx?LatinName=Corchorus+capsularis
+mung-bean-field | h | 80-80 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+radiata
+mung-bean-field | w | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Vigna+radiata
+oil-palm | h | 1500-1500 | https://pfaf.org/user/Plant.aspx?LatinName=Elaeis+guineensis
+oil-palm | w | 500-500 | https://pfaf.org/user/Plant.aspx?LatinName=Elaeis+guineensis
+pigeon-pea | h | 400-400 | https://pfaf.org/user/Plant.aspx?LatinName=Cajanus+cajan
+pigeon-pea | w | 400-400 | https://pfaf.org/user/Plant.aspx?LatinName=Cajanus+cajan
+rice | h | 180-180 | https://pfaf.org/user/Plant.aspx?LatinName=Oryza+sativa
+rice | w | 30-30 | https://pfaf.org/user/Plant.aspx?LatinName=Oryza+sativa
+rubber-tree-hevea | h | 2000-2000 | https://pfaf.org/user/Plant.aspx?LatinName=Hevea+brasiliensis
+rubber-tree-hevea | w | 1600-1600 | https://pfaf.org/user/Plant.aspx?LatinName=Hevea+brasiliensis
+sesame | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Sesamum+indicum
+sesame | w | 50-50 | https://pfaf.org/user/Plant.aspx?LatinName=Sesamum+indicum
+teff | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Eragrostis+tef
+yerba-mate | h | 800-800 | https://pfaf.org/user/Plant.aspx?LatinName=Ilex+paraguariensis
+yerba-mate | w | 600-600 | https://pfaf.org/user/Plant.aspx?LatinName=Ilex+paraguariensis
+dahlia | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Dahlia+pinnata
+hornwort | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Ceratophyllum+demersum
+aubrieta | h | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Aubrieta+deltoidea

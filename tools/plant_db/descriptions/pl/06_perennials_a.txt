@@ -1,0 +1,56 @@
+ajuga | Płożąca zimozielona bylina z Europy, tworząca gęsty dywan z łyżkowatych, często brązowych liści. Pod koniec wiosny pojawiają się niskie kłosy ciemnoniebieskich kwiatów.
+creeping-jenny | Niska europejska roślina płożąca o okrągłych, parzystych liściach-monetkach na długich pędach. Na początku lata kwitnie żółtymi miseczkami, lubi wilgotną glebę.
+creeping-phlox | Zimozielona dywanowa bylina ze wschodu Ameryki Północnej o igiełkowatych liściach. Wiosną całkowicie znika pod dywanem różowych, niebieskich, fioletowych lub białych gwiazdek.
+groundcovers | Niskie, rozrastające się rośliny, na przykład macierzanka, barwinek i runianka, które okrywają nagą glebę. Zatrzymują wilgoć, ograniczają wymywanie gleby i nie zostawiają miejsca chwastom.
+lambs-ear | Dywanowa bylina z Turcji i Iranu o grubych, miękkich liściach w białym kutnerze, podobnych do uszu jagnięcia. Latem wyrastają puszyste kłosy drobnych różowopurpurowych kwiatów.
+lamium | Płożąca europejska bylina do cienia o liściach w srebrzyste plamy. Przypomina pokrzywę, ale nie parzy; kwiaty są różowe, purpurowe lub białe.
+liriope | Wytrzymała zimozielona bylina z Azji Wschodniej o skórzastych, trawiastych liściach. Pod koniec lata i jesienią wypuszcza kłosy drobnych fioletowych kwiatów, potem pojawiają się czarne jagody.
+mondo-grass | Niska zimozielona roślina z Japonii i Chin o cienkich ciemnozielonych liściach, powoli tworząca gęsty dywan. To nie trawa, lecz krewna szparaga; dobrze rośnie w cieniu.
+pachysandra | Zimozielona wschodnioazjatycka bylina o wysokości około 25 cm z błyszczącymi ząbkowanymi liśćmi w okółkach. Tworzy gęsty dywan nawet w głębokim cieniu pod drzewami.
+sweet-woodruff | Cieniolubna leśna bylina o okółkach wąskich jasnozielonych liści i drobnych białych gwiazdkach wiosną. Wysuszona pachnie świeżym sianem.
+vinca | Zimozielona roślina płożąca z Europy o błyszczących liściach i ukorzeniających się pędach. Niebieskofioletowe kwiaty rozwijają się głównie wiosną; szybko okrywa zacienione miejsca.
+creeping-thyme | Maleńka aromatyczna europejska krzewinka o wysokości około 5 cm z drobnymi ciemnymi liśćmi. Latem dywan staje się różowopurpurowy i brzęczy od pszczół; znosi lekkie deptanie.
+big-bluestem | Wysoka trawa, niegdyś główny gatunek prerii wysokotrawiastej Ameryki Północnej. Sinozielone liście jesienią stają się brązowoczerwone, a kłosy przypominają łapę indyka.
+blue-fescue | Mała ozdobna trawa z południowej Europy, tworząca zgrabne „jeżyki” cienkich srebrzystoniebieskich liści o wysokości 23–30 cm.
+blue-grama | Niska, odporna na suszę trawa prerii zachodu Ameryki Północnej. Latem na cienkich łodygach pojawiają się poziome jednostronne kłosy podobne do rzęs lub grzebyków.
+grasses | Ogrodowe trawy o wąskich liściach i zwiewnych kwiatostanach. Jest wśród nich podobna do jeżyka kostrzewa sina o wysokości około 25 cm, a miskant i trawa pampasowa, których wiechy sięgają 3 m, zdobią ogród zimą i są ścinane wczesną wiosną.
+indian-grass | Wysoka trawa prerii środkowej i wschodniej części Ameryki Północnej o sinozielonych liściach. Pod koniec lata wypuszcza miękkie złocistobrązowe wiechy, a jesienią liście stają się żółtopomarańczowe.
+japanese-forest-grass | Wolno rosnąca japońska trawa, tworząca miękkie, przewieszające się kępy jaskrawozielonych lub złocisto paskowanych liści. W odróżnieniu od większości traw woli półcień.
+little-bluestem | Trawa północnoamerykańskich prerii o prostych sinozielonych kępach wysokości około metra. Jesienią staje się miedzianoczerwona, a srebrzyste puszyste kłosy trzymają się do zimy.
+miscanthus | Duża ozdobna trawa z Azji Wschodniej, wysoka do około 3 m. Wygięte liście mają srebrzysty nerw główny, a pierzaste wiechy pojawiają się pod koniec lata i trzymają całą zimę.
+pampas-grass | Południowoamerykańska trawa o wysokości 2,5–3 m z gęstą fontanną liści o ostrych brzegach. Pod koniec lata wznosi ogromne jedwabiste białe lub różowe wiechy.
+pennisetum | Ozdobna trawa z Azji Wschodniej i Australii, rosnąca jak fontanna wąskich liści. Pod koniec lata pojawiają się miękkie kłosy podobne do szczotki do butelek, które na zimę brązowieją.
+pink-muhly | Trawa z południa i wschodu USA, rosnąca w gęstych kępach. Jesienią otula ją zwiewna chmura różowych wiech.
+prairie-dropseed | Delikatna trawa północnoamerykańskich prerii, tworząca zgrabne fontanny cienkich liści. Zwiewne wiechy pachną lekko popcornem lub kolendrą, a jesienią liście są złocistopomarańczowe.
+side-oats-grama | Trawa północnoamerykańskich prerii, której podobne do owsa kłoski zwisają tylko z jednej strony łodygi. Odporna na suszę, dorasta do 45–75 cm.
+switchgrass-prairie | Wzniesiona trawa północnoamerykańskich prerii o zielonych lub niebieskawych liściach i zwiewnych różowawych wiechach latem. Jesienią żółknie lub czerwienieje i stoi całą zimę.
+bamboo | Olbrzymia zimozielona trawa o zdrewniałych pustych łodygach i wąskich liściach. Gatunki kłączowe szybko się rozpełzają i potrzebują bariery korzeniowej.
+lawn-turf | Gęsty dywan z niskich traw, które regularnie się kosi. Do klimatu umiarkowanego nadają się kostrzewa i wiechlina, do gorącego trawy ciepłolubne, takie jak cynodon.
+agastache | Północnoamerykańska bylina, której srebrzystozielone liście pachną anyżem i miętą. Gęste niebieskofioletowe kłosy kwitną od lata do jesieni i lubią je pszczoły.
+alstroemeria | Bylina o bulwiastych korzeniach z Chile i Argentyny, znana jako lilia peruwiańska. Pomarańczowe, różowe, żółte lub purpurowe kwiaty w kreski stoją w wazonie około dwóch tygodni.
+asters | Północnoamerykańskie byliny, które kwitną pod koniec lata i jesienią, gdy większość kwiatów już przekwitła. Chmury drobnych niebieskich, fioletowych, różowych lub białych „stokrotek” karmią późne pszczoły i motyle.
+bee-balm | Północnoamerykańska krewna mięty o wysokości 60–120 cm z rozczochranymi jaskrawoczerwonymi kwiatostanami o średnicy do 10 cm. Z jej aromatycznych liści Indianie Oswego parzyli herbatę; kwiaty wabią kolibry, pszczoły i motyle.
+black-eyed-susan | Pogodny północnoamerykański dziki kwiat o szorstkich łodygach i złocistożółtych „stokrotkach” z ciemnobrązowym środkiem. Kwitnie od lata do jesieni i łatwo się rozsiewa.
+blazing-star | Bylina północnoamerykańskich prerii o wąskich trawiastych liściach i wysokich puszystych purpuroworóżowych kłosach. Niezwykłe jest to, że kłos rozkwita od góry ku dołowi.
+butterfly-weed | Odporna na suszę trojeść ze wschodu Ameryki Północnej o jaskrawopomarańczowych kwiatostanach. Roślina żywicielska motyla monarchy; jej sok jest przezroczysty, a nie mleczny.
+campanula-garden | Roślina dwuletnia z południowej Europy, która w pierwszym roku tworzy rozetę liści. W drugim roku wypuszcza wysokie grona dużych niebieskich, różowych lub białych dzwonków.
+catmint | Mieszańcowa krewna mięty o miękkich aromatycznych szarozielonych liściach, tworząca bujne kępy. Lawendowoniebieskie kwiaty pojawiają się od końca wiosny i powtarzają po przycięciu.
+common-milkweed | Wysoka bylina ze wschodu Ameryki Północnej o mlecznym soku i okrągłych, pachnących różowawych kwiatostanach. Jej liśćmi żywią się gąsienice motyla monarchy; roślina jest trująca.
+compass-plant | Olbrzymia bylina prerii środkowej części Ameryki Północnej, wysoka do 3 m, o żółtych, jak u słonecznika, kwiatostanach. Duże powcinane liście ustawiają się wzdłuż linii północ–południe, stąd nazwa „roślina kompas”.
+coreopsis | Krzaczasta północnoamerykańska bylina o złocistożółtych „stokrotkach” z ząbkowanymi płatkami. Kwitnie przez większą część lata, zwłaszcza gdy usuwa się przekwitłe kwiatostany.
+culvers-root | Okazała północnoamerykańska bylina do 2 m wysokości o liściach w okółkach. Latem łodygi kończą się cienkimi, ułożonymi jak kandelabr kłosami maleńkich białych kwiatów.
+daisies | Białe łąkowe i ogrodowe margerytki z żółtym środkiem z setek maleńkich kwiatów. Najważniejsze to dziki jastrun właściwy o wysokości 30–90 cm i jastrun wielki o większych kwiatach, mieszaniec Luthera Burbanka.
+delphinium | Wysoka bylina z Europy i Azji o powcinanych liściach i prostych niebieskich lub fioletowych gronach do 1,8 m. Łodygi zwykle się podwiązuje; roślina jest trująca.
+dianthus | Niska europejska bylina z dywanikiem wąskich szarozielonych liści. Pod koniec wiosny i latem rozwijają się postrzępione różowe, białe lub czerwone kwiaty o zapachu goździków.
+dianthus-carnation | Śródziemnomorska bylina o szarozielonych liściach i pofalowanych pełnych kwiatach o korzennym zapachu. Uprawia się ją od ponad dwóch tysięcy lat; bardzo długo stoi w wazonie.
+echinacea | Mocna bylina prerii środkowej i wschodniej części Ameryki Północnej o zwisających purpuroworóżowych płatkach wokół kolczastego pomarańczowobrązowego stożka. Jesienią nasiona wydziobują ptaki.
+false-indigo | Długowieczna północnoamerykańska bylina z rodziny bobowatych o wysokości około 1,2 m. Pod koniec wiosny rozwijają się grona niebieskich kwiatów, a później ciemnieją grzechoczące strąki.
+field-scabious | Europejski kwiat łąkowy o owłosionych liściach i cienkich łodygach do 1,5 m. Liliowoniebieskie kwiatostany-poduszeczki kwitną od lata do jesieni i wabią pszczoły oraz motyle.
+foxglove | Europejska roślina dwuletnia z rozetą owłosionych liści i wysokimi na 1–2 m gronami nakrapianych różowopurpurowych dzwonków. Wszystkie części są bardzo trujące i działają na serce.
+gaillardia | Odporny na suszę mieszaniec północnoamerykańskich gatunków dzikich. Czerwono-żółte „stokrotki” kwitną od początku lata do jesieni nawet na ubogiej glebie.
+gaura | Zwiewna bylina z Teksasu i Luizjany o cienkich, wiotkich łodygach. Od lata do jesieni unoszą się nad nią białe lub różowe kwiaty podobne do małych motyli.
+goldenrod | Północnoamerykańska bylina o wiechach maleńkich złocistych kwiatów pod koniec lata i jesienią. Karmi mnóstwo owadów; o katar sienny obwinia się ją niesłusznie, wywołuje go ambrozja.
+great-mullein | Puszysta roślina dwuletnia z Europy i Azji: w pierwszym roku tworzy rozetę dużych, miękkich szarych liści. W drugim roku wypuszcza żółty kłos do 2 m wysokości.
+helenium | Północnoamerykańska bylina do 1,5 m wysokości o żółtych, pomarańczowych i miedzianoczerwonych kwiatach z wypukłym brązowym środkiem. Kwitnie od końca lata do jesieni, lubi wilgotną glebę.
+herbaceous-perennials | Rośliny o miękkich łodygach, które jesienią zamierają, a wiosną odrastają od korzeni. Tak przez wiele lat żyją liliowce, funkie i piwonie.
+hollyhock | Klasyka wiejskiego ogrodu: roślina dwuletnia lub krótkowieczna bylina od 2 m wysokości. Latem proste łodygi są obsypane dużymi białymi, żółtymi, różowymi, czerwonymi lub prawie czarnymi kwiatami.
