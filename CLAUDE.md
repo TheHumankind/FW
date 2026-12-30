@@ -57,6 +57,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Room schemas are exported to `app/schemas/` (commit them). Changing an entity needs a new database version and a migration.
 - Theme, colors, fonts and spacing live in `ui/theme`; strings live in `strings.xml`.
 - `ui/components` holds the generic `App*` building blocks, `ui/components/plant` the plant cards, `ui/labels` the `nameRes`/label mappers of domain enums (one place, one import: `ui.labels.nameRes`), `ui/AppLanguageContext.kt` the in-app language switch and `appLanguageCode()`.
+- Disease guide: `Disease.guide` (`ui/labels/DiseaseGuide.kt`) gives the texts of a disease page, null for diseases without one; the texts are in `strings_diseases.xml` of every language. The species page links to `DiseaseScreen`. Only the 12 most common diseases of houseplants are covered.
 - Unit tests (JVM, no Android) are in `app/src/test`: `./gradlew testDebugUnitTest`. Pure logic (watering summary, seasons, interval parsing, guide parsing and suggested watering) is covered; keep new pure logic testable the same way.
 - Dependency versions live in `libs.versions.toml`. Add libraries only when needed.
 

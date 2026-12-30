@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The disease guide: symptoms, causes and treatment of the most common diseases of houseplants. -->
+<resources>
+    <string name="disease_symptoms">Objawy</string>
+    <string name="disease_causes">Przyczyny</string>
+    <string name="disease_treatment">Co robić</string>
+    <string name="disease_guide_note">Ogólne porady na podstawie materiałów ogrodniczych służb doradczych uniwersytetów Wisconsin, Maryland i Clemson. Podobne objawy mogą mieć różne przyczyny. Stosując środek ochrony roślin, przestrzegaj etykiety.</string>
+    <string name="disease_root_rot_symptoms">Roślina więdnie, choć ziemia jest wilgotna. Liście żółkną lub czerwienieją, wzrost ustaje. Korzenie są brązowe, miękkie i często brzydko pachną.</string>
+    <string name="disease_root_rot_causes">Grzyby glebowe i organizmy grzybopodobne, które lubią stale mokrą ziemię. Sprzyjają im zbyt częste podlewanie, doniczka bez otworów odpływowych, woda w podstawce i ziemia ogrodowa w doniczce.</string>
+    <string name="disease_root_rot_treatment">Wyjmij roślinę z doniczki, odetnij miękkie korzenie czystym ostrzem i przesadź do świeżego podłoża w czystej doniczce z otworami odpływowymi. Potem nie przelewaj. Jeśli prawie wszystkie korzenie są miękkie, roślinę rzadko udaje się uratować: ukorzeń zdrową sadzonkę, jeśli jest.</string>
+    <string name="disease_stem_rot_symptoms">Podstawa łodygi ciemnieje i mięknie, roślina przechyla się lub łamie. Wkrótce więdnie wierzchołek.</string>
+    <string name="disease_stem_rot_causes">Grzyby i bakterie z gleby. Atakują, gdy ziemia długo nie przesycha, słabo przepuszcza wodę lub łodyga jest posadzona zbyt głęboko.</string>
+    <string name="disease_stem_rot_treatment">Zgniła część się nie zregeneruje. Odetnij łodygę powyżej zgnilizny, aż do czystej tkanki, i ukorzeń zdrowy wierzchołek w świeżym podłożu, jeśli roślina rozmnaża się z sadzonek. Resztę wyrzuć razem z ziemią. Podlewaj rzadziej i utrzymuj podstawę łodygi suchą.</string>
+    <string name="disease_crown_rot_symptoms">Środek rośliny, z którego wyrastają liście, brązowieje i mięknie. Liście odchodzą u nasady przy lekkim pociągnięciu.</string>
+    <string name="disease_crown_rot_causes">Grzyby i organizmy grzybopodobne. Atakują, gdy woda stoi w środku rozety lub szyjka korzeniowa jest zasypana mokrą ziemią.</string>
+    <string name="disease_crown_rot_treatment">Usuń zgniłe części i osusz środek ręcznikiem papierowym. Posadź roślinę tak, aby szyjka korzeniowa była nad ziemią. Podlewaj ziemię, a nie środek rośliny. Jeśli stożek wzrostu zgnił, zwykle udaje się uratować tylko odrosty.</string>
+    <string name="disease_bulb_rot_symptoms">Pędy są słabe, żółkną albo wcale się nie pojawiają. Cebula lub bulwa jest miękka i brązowa, czasem spleśniała lub o brzydkim zapachu.</string>
+    <string name="disease_bulb_rot_causes">Grzyby i bakterie. Atakują cebule i bulwy w zbyt mokrej lub zimnej ziemi, po uszkodzeniach i podczas przechowywania w wilgoci.</string>
+    <string name="disease_bulb_rot_treatment">Miękkie cebule i bulwy wyrzuć, a ziemię wymień. Sadź tylko twarde i nieuszkodzone, w dobrze przepuszczalnym podłożu. W okresie spoczynku podlewaj bardzo mało lub wcale, a cebule przechowuj w suchym, przewiewnym miejscu.</string>
+    <string name="disease_soft_rot_symptoms">Mokre, papkowate plamy powiększają się w ciągu kilku dni. Tkanka zamienia się w śluz o przykrym zapachu.</string>
+    <string name="disease_soft_rot_causes">Bakterie, które wnikają przez rany. Najszybciej rozmnażają się w cieple i wilgoci.</string>
+    <string name="disease_soft_rot_treatment">Nie da się jej wyleczyć. Odstaw roślinę od innych i odetnij wszystko, co porażone, aż do zdrowej tkanki, odkażając ostrze po każdym cięciu. Jeśli zgniła podstawa lub stożek wzrostu, wyrzuć roślinę, ale nie na kompost. Nie mocz liści i nie kalecz rośliny.</string>
+    <string name="disease_leaf_spot_symptoms">Brązowe, czarne lub beżowe plamy, często z żółtą obwódką. Rosną i zlewają się, potem liście żółkną i opadają.</string>
+    <string name="disease_leaf_spot_causes">Najczęściej grzyby. Zakażają liście, które długo pozostają mokre, zwłaszcza gdy rośliny stoją ciasno, a powietrze jest nieruchome.</string>
+    <string name="disease_leaf_spot_treatment">Usuń liście z plamami i liście opadłe. Podlewaj ziemię, a nie liście, najlepiej rano, i daj roślinie więcej miejsca i powietrza. Jeśli plam wciąż przybywa, zastosuj fungicyd dopuszczony do tej rośliny.</string>
+    <string name="disease_bacterial_spot_symptoms">Ciemne, kanciaste plamy między nerwami, wyglądające na mokre lub tłuste, często z żółtą obwódką. Później ciemnieją i zamierają całe liście.</string>
+    <string name="disease_bacterial_spot_causes">Bakterie. Często trafiają do domu z nową rośliną i przenoszą się z rozpryskami wody, na rękach i narzędziach. Sprzyjają im ciepło i mokre liście.</string>
+    <string name="disease_bacterial_spot_treatment">Odstaw roślinę od innych. Usuń porażone liście, odkażając ostrze po każdym cięciu. Nie zraszaj liści. Większość fungicydów nie działa na bakterie, więc jeśli choroba się szerzy, bezpieczniej wyrzucić roślinę.</string>
+    <string name="disease_anthracnose_symptoms">Ciemne, zapadnięte plamy, które szybko zlewają się w duże martwe miejsca na liściach i łodygach. W środku często widać drobne ciemne kropki.</string>
+    <string name="disease_anthracnose_causes">Grzyby. Ich zarodniki roznoszą się z kroplami wody i zakażają liście, które długo pozostają mokre.</string>
+    <string name="disease_anthracnose_treatment">Odetnij porażone liście i łodygi i wyrzuć, ale nie na kompost. Podlewaj rano i przy ziemi, aby liście wyschły przed nocą, i zapewnij dopływ powietrza. Przy silnym porażeniu zastosuj fungicyd dopuszczony do tej rośliny.</string>
+    <string name="disease_botrytis_symptoms">Małe beżowe plamy szybko rosną, kwiaty i liście gniją. W wilgotnym powietrzu pokrywa je puszysta szara pleśń.</string>
+    <string name="disease_botrytis_causes">Grzyb Botrytis. Lubi chłodne, wilgotne i nieruchome powietrze i często zaczyna od przekwitłych kwiatów i zamierających liści.</string>
+    <string name="disease_botrytis_treatment">Od razu usuń porażone części, przekwitłe kwiaty i opadłe liście. Wietrz, osusz powietrze i nie zraszaj rośliny. Przy silnym porażeniu zastosuj fungicyd dopuszczony do tej rośliny.</string>
+    <string name="disease_powdery_mildew_symptoms">Biały, mączysty nalot na liściach, pędach i pąkach. Później liście żółkną, skręcają się i opadają. Roślina rzadko ginie, ale słabnie.</string>
+    <string name="disease_powdery_mildew_causes">Grzyby, których zarodniki unoszą się w powietrzu. Sprzyjają im ciepłe dni z chłodnymi, wilgotnymi nocami, cień i ciasnota.</string>
+    <string name="disease_powdery_mildew_treatment">Usuń najbardziej porażone liście. Przestaw roślinę w jaśniejsze, przewiewne i przestronne miejsce. Jeśli nalot wraca, zastosuj olej ogrodniczy lub fungicyd dopuszczony przeciw mączniakowi prawdziwemu; oleju nie używaj w upale powyżej 29 °C.</string>
+    <string name="disease_rust_symptoms">Jasne plamy na wierzchu liścia i rdzawopomarańczowy lub brązowy proszek, zwykle od spodu. Zostawia na palcu rdzawy ślad.</string>
+    <string name="disease_rust_causes">Grzyby. Ich zarodniki roznoszą się w powietrzu i z wodą i zakażają mokre liście.</string>
+    <string name="disease_rust_treatment">Usuń porażone liście i wyrzuć. Podlewaj ziemię rano, nie mocz liści, daj roślinie więcej miejsca i powietrza. Jeśli rdza wraca, zastosuj fungicyd dopuszczony do tej rośliny.</string>
+    <string name="disease_virus_symptoms">Na liściach mozaika z jasno- i ciemnozielonych pól, smugi lub pierścienie. Liście i kwiaty są zniekształcone, wzrost słabnie. Nie myl tego z naturalnym wzorem roślin o pstrych liściach.</string>
+    <string name="disease_virus_causes">Wirusy. Przenoszą je mszyce, wciornastki i inne szkodniki, sok na rękach i narzędziach oraz sadzonki z zakażonej rośliny.</string>
+    <string name="disease_virus_treatment">Nie da się ich wyleczyć. Odstaw roślinę od innych, a najbezpieczniej ją wyrzuć. Nie pobieraj z niej sadzonek. Odkaź narzędzia, umyj ręce i sprawdź sąsiednie rośliny, czy nie ma na nich mszyc i wciornastków.</string>
+</resources>

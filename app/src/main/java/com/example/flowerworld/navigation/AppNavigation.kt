@@ -7,8 +7,10 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.feature.addplant.AddPlantScreen
 import com.example.flowerworld.feature.addplant.AddPlantViewModel
+import com.example.flowerworld.feature.guide.DiseaseScreen
 import com.example.flowerworld.feature.guide.SpeciesDetailScreen
 import com.example.flowerworld.feature.guide.SpeciesDetailViewModel
 import com.example.flowerworld.feature.login.LoginScreen
@@ -25,12 +27,16 @@ private object Routes {
     const val Main = "main"
     const val AddPlant = "add_plant?title={${AddPlantViewModel.TitleArg}}&interval={${AddPlantViewModel.IntervalArg}}&species={${AddPlantViewModel.SpeciesArg}}"
     const val Species = "species/{${SpeciesDetailViewModel.SpeciesIdArg}}?canAdd={$CanAddArg}"
+    const val DiseaseArg = "disease"
+    const val DiseasePage = "disease/{$DiseaseArg}"
     const val PlantInfo = "plant_info/{${PlantInfoViewModel.PlantIdArg}}"
 
     fun plantInfo(plantId: String) = "plant_info/$plantId"
 
     /** The page of a guide entry; [canAdd] shows the "Add to my plants" button. */
     fun species(id: String, canAdd: Boolean) = "species/$id?canAdd=$canAdd"
+
+    fun disease(disease: Disease) = "disease/${disease.name}"
 
     /** The add-plant form, optionally with the title and watering interval (days) filled in. */
     fun addPlant(title: String? = null, intervalDays: Int? = null, speciesId: String? = null) =
@@ -92,8 +98,16 @@ fun AppNavigation() {
                     { title, days, speciesId -> navController.navigate(Routes.addPlant(title, days, speciesId)) }
                 } else {
                     null
-                }
+                },
+                onDiseaseClick = { navController.navigate(Routes.disease(it)) }
             )
+        }
+        composable(
+            route = Routes.DiseasePage,
+            arguments = listOf(navArgument(Routes.DiseaseArg) { type = NavType.StringType })
+        ) { entry ->
+            val name = checkNotNull(entry.arguments?.getString(Routes.DiseaseArg))
+            DiseaseScreen(disease = Disease.valueOf(name), onBackClick = { navController.popBackStack() })
         }
         composable(
             route = Routes.AddPlant,

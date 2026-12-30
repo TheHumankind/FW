@@ -20,6 +20,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestSpecies
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.ui.appLanguageCode
@@ -35,12 +36,13 @@ import java.time.LocalDate
  * The care guide of one catalog species. "Add to my plants" calls [onAddClick] with the name to show, the
  * watering interval in days for the current season (null when the catalog has none) and the species id,
  * so the add-plant form can be filled in and the new plant linked to this guide. A null [onAddClick] hides the
- * button: the page was opened from a plant the user already has.
+ * button: the page was opened from a plant the user already has. [onDiseaseClick] opens the page of a disease.
  */
 @Composable
 fun SpeciesDetailScreen(
     onBackClick: () -> Unit,
     onAddClick: ((title: String, intervalDays: Int?, speciesId: String) -> Unit)?,
+    onDiseaseClick: (Disease) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: SpeciesDetailViewModel = viewModel(factory = SpeciesDetailViewModel.Factory)
 ) {
@@ -57,6 +59,7 @@ fun SpeciesDetailScreen(
                 species = current.species,
                 language = language,
                 onBackClick = onBackClick,
+                onDiseaseClick = onDiseaseClick,
                 onAddClick = onAddClick?.let { add ->
                     {
                         val days = current.species.watering.suggestedDays(Season.of(LocalDate.now().month))
@@ -73,6 +76,7 @@ private fun ColumnScope.SpeciesDetailContent(
     species: PlantSpecies,
     language: String,
     onBackClick: () -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     onAddClick: (() -> Unit)?
 ) {
     val title = species.displayName(language)
@@ -87,7 +91,7 @@ private fun ColumnScope.SpeciesDetailContent(
         if (title != species.name) {
             Text(text = species.name, style = MaterialTheme.typography.titleMedium)
         }
-        SpeciesCareGuide(species)
+        SpeciesCareGuide(species, onDiseaseClick)
     }
     if (onAddClick != null) {
         AppButton(
@@ -107,7 +111,7 @@ private fun SpeciesDetailPreview() {
         AppScreen {
             SpeciesDetailContent(
                 species = TestSpecies,
-                language = "ru", onBackClick = {}, onAddClick = {}
+                language = "ru", onBackClick = {}, onDiseaseClick = {}, onAddClick = {}
             )
         }
     }

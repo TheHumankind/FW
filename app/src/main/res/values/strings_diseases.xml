@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The disease guide: symptoms, causes and treatment of the most common diseases of houseplants. -->
+<resources>
+    <string name="disease_symptoms">Symptoms</string>
+    <string name="disease_causes">Causes</string>
+    <string name="disease_treatment">What to do</string>
+    <string name="disease_guide_note">General advice based on the garden advisory services of the Universities of Wisconsin, Maryland and Clemson. Similar symptoms can have different causes. When using a plant protection product, follow its label.</string>
+    <string name="disease_root_rot_symptoms">The plant wilts although the soil is wet. Leaves turn yellow or red, growth stops. The roots are brown, soft and often smell bad.</string>
+    <string name="disease_root_rot_causes">Fungi and water molds that live in soil and thrive when it is always wet. Overwatering, a pot without drainage holes, water left in the saucer and garden soil in a pot all help them.</string>
+    <string name="disease_root_rot_treatment">Take the plant out of the pot, cut off the soft roots with a clean blade and repot it into fresh potting mix in a clean pot with drainage holes. Do not overwater it afterwards. If almost all the roots are soft, the plant can rarely be saved: root a healthy cutting if there is one.</string>
+    <string name="disease_stem_rot_symptoms">The base of the stem darkens and becomes soft, the plant leans or breaks off. The top wilts soon after.</string>
+    <string name="disease_stem_rot_causes">Fungi and bacteria from the soil. They attack when the soil stays wet, drains poorly or the stem is planted too deep.</string>
+    <string name="disease_stem_rot_treatment">The rotten part does not recover. Cut the stem above the rot, down to clean tissue, and root the healthy top in fresh potting mix if the plant grows from cuttings. Throw away the rest together with the soil. Water less often and keep the base of the stem dry.</string>
+    <string name="disease_crown_rot_symptoms">The center of the plant, where the leaves grow from, turns brown and soft. Leaves come off at the base with a light pull.</string>
+    <string name="disease_crown_rot_causes">Fungi and water molds. They attack when water stays in the center of the rosette or the crown is buried in wet soil.</string>
+    <string name="disease_crown_rot_treatment">Remove the rotten parts and dry the center with a paper towel. Replant so that the crown is above the soil. Water the soil, not the center of the plant. If the growing point has rotted, usually only the offsets can be saved.</string>
+    <string name="disease_bulb_rot_symptoms">Shoots are weak, turn yellow or do not appear at all. The bulb or tuber is soft and brown, sometimes moldy or bad-smelling.</string>
+    <string name="disease_bulb_rot_causes">Fungi and bacteria. They attack bulbs and tubers in soil that is too wet or too cold, after bruises and in damp storage.</string>
+    <string name="disease_bulb_rot_treatment">Throw away soft bulbs and tubers and replace the soil. Plant only firm ones without damage, in well-drained soil. During dormancy water very little or not at all, and store bulbs in a dry place with fresh air.</string>
+    <string name="disease_soft_rot_symptoms">Wet, mushy spots grow within days. The tissue collapses into slime with a foul smell.</string>
+    <string name="disease_soft_rot_causes">Bacteria that get in through wounds. They multiply fastest in warm and wet conditions.</string>
+    <string name="disease_soft_rot_treatment">There is no cure. Move the plant away from the others and cut off everything affected, down to healthy tissue, disinfecting the blade after every cut. If the base or the growing point is rotten, throw the plant away, but not into compost. Do not wet the leaves and avoid injuring the plant.</string>
+    <string name="disease_leaf_spot_symptoms">Brown, black or tan spots, often with a yellow edge. They grow and merge, then the leaves turn yellow and fall.</string>
+    <string name="disease_leaf_spot_causes">Mostly fungi. They infect leaves that stay wet for a long time, especially when plants are crowded and the air is still.</string>
+    <string name="disease_leaf_spot_treatment">Remove the spotted and fallen leaves. Water the soil and not the leaves, preferably in the morning, and give the plant more space and air. If the spots keep spreading, use a fungicide approved for this plant.</string>
+    <string name="disease_bacterial_spot_symptoms">Dark angular spots between the veins that look wet or greasy, often with a yellow halo. Later whole leaves darken and die.</string>
+    <string name="disease_bacterial_spot_causes">Bacteria. They often arrive with a new plant and spread with splashing water, hands and tools. Warmth and wet leaves help them.</string>
+    <string name="disease_bacterial_spot_treatment">Move the plant away from the others. Remove the affected leaves, disinfecting the blade after every cut. Do not spray the leaves. Most fungicides do not act on bacteria, so if the disease keeps spreading, it is safer to throw the plant away.</string>
+    <string name="disease_anthracnose_symptoms">Dark sunken spots that quickly merge into large dead patches on leaves and stems. Tiny dark dots are often visible inside them.</string>
+    <string name="disease_anthracnose_causes">Fungi. Their spores spread with drops of water and infect leaves that stay wet for a long time.</string>
+    <string name="disease_anthracnose_treatment">Cut off the affected leaves and stems and throw them away, but not into compost. Water in the morning and at the base, so that the leaves are dry by night, and let more air in. In severe cases use a fungicide approved for this plant.</string>
+    <string name="disease_botrytis_symptoms">Small tan spots grow quickly, flowers and leaves rot. In damp air they are covered with fluffy gray mold.</string>
+    <string name="disease_botrytis_causes">The fungus Botrytis. It likes cool, damp and still air and often starts on faded flowers and dying leaves.</string>
+    <string name="disease_botrytis_treatment">Remove the affected parts, faded flowers and fallen leaves at once. Air the room, make the air drier and do not spray the plant. In severe cases use a fungicide approved for this plant.</string>
+    <string name="disease_powdery_mildew_symptoms">A white powdery coating on leaves, shoots and buds. Later the leaves turn yellow, twist and fall. The plant rarely dies but grows weak.</string>
+    <string name="disease_powdery_mildew_causes">Fungi whose spores fly through the air. Warm days with cool humid nights, shade and crowding help them.</string>
+    <string name="disease_powdery_mildew_treatment">Remove the worst leaves. Move the plant to a brighter place with fresh air and more space. If the coating returns, use horticultural oil or a fungicide approved against powdery mildew; do not use oil when it is hotter than 29 °C.</string>
+    <string name="disease_rust_symptoms">Light spots on the upper side of the leaf and rusty orange or brown powder, usually on the underside. It leaves a rusty mark on a finger.</string>
+    <string name="disease_rust_causes">Fungi. Their spores spread through the air and with water and infect wet leaves.</string>
+    <string name="disease_rust_treatment">Remove the affected leaves and throw them away. Water the soil in the morning, keep the leaves dry and give the plant more space and air. If rust returns, use a fungicide approved for this plant.</string>
+    <string name="disease_virus_symptoms">Light and dark green mosaic, streaks or rings on the leaves. Leaves and flowers are deformed, growth slows down. Do not confuse it with the natural pattern of a variegated plant.</string>
+    <string name="disease_virus_causes">Viruses. They are carried by aphids, thrips and other pests, by sap on hands and tools, and by cuttings from an infected plant.</string>
+    <string name="disease_virus_treatment">There is no cure. Move the plant away from the others; it is safest to throw it away. Do not take cuttings from it. Disinfect the tools, wash your hands and check the plants nearby for aphids and thrips.</string>
+</resources>

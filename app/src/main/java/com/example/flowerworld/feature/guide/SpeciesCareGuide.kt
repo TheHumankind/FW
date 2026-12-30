@@ -18,6 +18,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestSpecies
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.MonthSpan
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
@@ -32,8 +33,10 @@ import com.example.flowerworld.domain.model.SpeciesToxicity
 import com.example.flowerworld.domain.model.SpeciesWatering
 import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
+import com.example.flowerworld.ui.components.AppTextButton
 import com.example.flowerworld.ui.labels.acidityText
 import com.example.flowerworld.ui.labels.everyDaysText
+import com.example.flowerworld.ui.labels.guide
 import com.example.flowerworld.ui.labels.monthsText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.labels.text
@@ -43,10 +46,10 @@ import java.time.LocalDate
 
 /**
  * Everything the plant guide knows about one species, as a column of sections; the current season is in bold.
- * A plant that can kill starts with a warning.
+ * A plant that can kill starts with a warning. [onDiseaseClick] gets a disease that has its own page.
  */
 @Composable
-fun SpeciesCareGuide(species: PlantSpecies, modifier: Modifier = Modifier) {
+fun SpeciesCareGuide(species: PlantSpecies, onDiseaseClick: (Disease) -> Unit, modifier: Modifier = Modifier) {
     val language = appLanguageCode()
     Column(modifier = modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         DangerNotice(species.toxicity)
@@ -76,7 +79,7 @@ fun SpeciesCareGuide(species: PlantSpecies, modifier: Modifier = Modifier) {
         RepottingSection(species.repotting)
         GuideSection(R.string.species_bloom) { GuideText(species.flowering?.text()) }
         SizeSection(species.size)
-        GuideSection(R.string.species_diseases) { GuideText(namesOf(species.diseases.map { it.nameRes })) }
+        DiseasesSection(species.diseases, onDiseaseClick)
         SafetySection(species.toxicity)
         Text(stringResource(R.string.species_attribution), style = MaterialTheme.typography.bodySmall)
     }
@@ -192,6 +195,17 @@ private fun SizeSection(size: SpeciesSize) {
     }
 }
 
+/** One disease per line; those with a page of their own are links. */
+@Composable
+private fun DiseasesSection(diseases: List<Disease>, onDiseaseClick: (Disease) -> Unit) {
+    GuideSection(R.string.species_diseases) {
+        diseases.forEach { disease ->
+            val name = capitalized(disease.nameRes)
+            if (disease.guide != null) AppTextButton(text = name, onClick = { onDiseaseClick(disease) }) else GuideText(name)
+        }
+    }
+}
+
 @Composable
 private fun SafetySection(toxicity: SpeciesToxicity) {
     GuideSection(R.string.species_safety) {
@@ -221,8 +235,12 @@ private fun MonthsRow(months: List<MonthSpan>) {
 private fun namesOf(names: List<Int>): String =
     names.map { stringResource(it) }.joinToString().replaceFirstChar(Char::uppercase)
 
+/** The name as the start of a line: with a capital letter. */
 @Composable
-private fun GuideSection(title: Int, content: @Composable () -> Unit) {
+internal fun capitalized(name: Int): String = stringResource(name).replaceFirstChar(Char::uppercase)
+
+@Composable
+internal fun GuideSection(title: Int, content: @Composable () -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
         Text(
             text = stringResource(title),
@@ -264,6 +282,6 @@ private fun GuideRow(label: Int, value: String?, emphasized: Boolean = false) {
 @Composable
 private fun SpeciesCareGuidePreview() {
     FlowerWorldTheme {
-        SpeciesCareGuide(TestSpecies)
+        SpeciesCareGuide(TestSpecies, onDiseaseClick = {})
     }
 }
