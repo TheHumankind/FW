@@ -1,6 +1,9 @@
 package com.example.flowerworld.feature.main
 
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.imePadding
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -57,6 +60,7 @@ fun MainScreen(
     )
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun MainContent(
     state: MainUiState,
@@ -69,7 +73,6 @@ private fun MainContent(
     onRevivePlant: (Plant) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    // the footer rides above the keyboard while the search field is used
     AppScreen(modifier = modifier.statusBarsPadding().imePadding()) {
         when (state.selectedTab) {
             FooterTab.Plants -> PlantViewer(
@@ -95,10 +98,13 @@ private fun MainContent(
             )
             FooterTab.Settings -> SettingsViewer(Modifier.weight(1f))
         }
-        AppFooter(
-            selectedTab = state.selectedTab,
-            onSelect = onFooterSelect
-        )
+        // while the user types, the space above the keyboard belongs to the search results
+        if (!WindowInsets.isImeVisible) {
+            AppFooter(
+                selectedTab = state.selectedTab,
+                onSelect = onFooterSelect
+            )
+        }
     }
 }
 

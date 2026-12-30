@@ -5,10 +5,13 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
@@ -39,6 +42,7 @@ import com.example.flowerworld.domain.model.LightLevel
 import com.example.flowerworld.data.fake.TestSpecies
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
+import com.example.flowerworld.domain.model.SpeciesFilters
 import com.example.flowerworld.domain.model.SpeciesGroup
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCenteredMessage
@@ -50,7 +54,11 @@ import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalDate
 
+private val FilterSpacing = 8.dp
+private const val FiltersKey = "filters"
+
 /** The bundled plant guide: search by name in any language, narrow by kind, light and pet safety. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun GuideSearch(
     onSpeciesClick: (PlantSpecies) -> Unit,
@@ -60,77 +68,126 @@ fun GuideSearch(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val focusManager = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current
-    Column(modifier.fillMaxSize()) {
-        Column(
-            modifier = Modifier.padding(horizontal = Dimens.ListPadding),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            AppTextField(
-                value = state.query,
-                onValueChange = viewModel::onQueryChange,
-                label = stringResource(R.string.search_hint),
-                imeAction = ImeAction.Search,
-                onImeAction = {
-                    focusManager.clearFocus()
-                    keyboard?.hide()
-                },
-                modifier = Modifier.fillMaxWidth()
-            )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                AppDropdown(
-                    items = listOf<SpeciesGroup?>(null) + SpeciesGroup.entries,
-                    selected = state.filters.group,
-                    onSelect = viewModel::onGroupSelect,
-                    label = stringResource(R.string.guide_kind),
-                    itemLabel = { group -> stringResource(group?.nameRes ?: R.string.search_any) },
-                    modifier = Modifier.weight(1f)
-                )
-                AppDropdown(
-                    items = listOf<LightLevel?>(null) + LightLevel.entries,
-                    selected = state.filters.light,
-                    onSelect = viewModel::onLightSelect,
-                    label = stringResource(R.string.guide_light),
-                    itemLabel = { light -> stringResource(light?.nameRes ?: R.string.search_any) },
-                    modifier = Modifier.weight(1f)
-                )
-            }
-            FilterChip(
-                selected = state.filters.petSafeOnly,
-                onClick = viewModel::onPetSafeToggle,
-                label = { Text(stringResource(R.string.guide_pet_safe)) },
-                colors = selectableChipColors()
-            )
-        }
-        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
-            when (val results = state.results) {
-                GuideResults.Loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                    CircularProgressIndicator()
-                }
-                GuideResults.Error -> AppCenteredMessage(text = stringResource(R.string.guide_error))
-                is GuideResults.Success -> if (results.species.isEmpty()) {
-                    AppCenteredMessage(text = stringResource(R.string.search_empty))
-                } else {
-                    SpeciesList(results.species, onSpeciesClick)
-                }
-            }
-        }
-        Text(
-            text = stringResource(R.string.guide_attribution),
-            style = MaterialTheme.typography.bodySmall,
-            modifier = Modifier.fillMaxWidth().padding(8.dp)
+    val filters: @Composable (Modifier) -> Unit = { filtersModifier ->
+        GuideFilters(
+            filters = state.filters,
+            onGroupSelect = viewModel::onGroupSelect,
+            onLightSelect = viewModel::onLightSelect,
+            onPetSafeToggle = viewModel::onPetSafeToggle,
+            modifier = filtersModifier
         )
+    }
+    Column(modifier.fillMaxSize()) {
+        AppTextField(
+            value = state.query,
+            onValueChange = viewModel::onQueryChange,
+            label = stringResource(R.string.search_hint),
+            imeAction = ImeAction.Search,
+            onImeAction = {
+                focusManager.clearFocus()
+                keyboard?.hide()
+            },
+            modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.ListPadding)
+        )
+        Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
+            val results = state.results
+            if (results is GuideResults.Success && results.species.isNotEmpty()) {
+                SpeciesList(results.species, onSpeciesClick, filters)
+            } else {
+                Column(Modifier.fillMaxSize()) {
+                    filters(
+                        Modifier.padding(
+                            start = Dimens.ListPadding,
+                            end = Dimens.ListPadding,
+                            top = FilterSpacing
+                        )
+                    )
+                    GuideMessage(results, Modifier.weight(1f))
+                }
+            }
+        }
+        // hidden while the user types: the results need the space above the keyboard
+        if (!WindowInsets.isImeVisible) {
+            Text(
+                text = stringResource(R.string.guide_attribution),
+                style = MaterialTheme.typography.bodySmall,
+                modifier = Modifier.fillMaxWidth().padding(8.dp)
+            )
+        }
+    }
+}
+
+/** What is shown instead of the list: loading, an error or "nothing found". */
+@Composable
+private fun GuideMessage(results: GuideResults, modifier: Modifier = Modifier) {
+    when (results) {
+        GuideResults.Loading -> Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+            CircularProgressIndicator()
+        }
+        GuideResults.Error -> AppCenteredMessage(stringResource(R.string.guide_error), modifier)
+        is GuideResults.Success -> AppCenteredMessage(stringResource(R.string.search_empty), modifier)
     }
 }
 
 @Composable
-private fun SpeciesList(species: List<PlantSpecies>, onSpeciesClick: (PlantSpecies) -> Unit) {
+private fun GuideFilters(
+    filters: SpeciesFilters,
+    onGroupSelect: (SpeciesGroup?) -> Unit,
+    onLightSelect: (LightLevel?) -> Unit,
+    onPetSafeToggle: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(FilterSpacing)) {
+        Row(horizontalArrangement = Arrangement.spacedBy(FilterSpacing)) {
+            AppDropdown(
+                items = listOf<SpeciesGroup?>(null) + SpeciesGroup.entries,
+                selected = filters.group,
+                onSelect = onGroupSelect,
+                label = stringResource(R.string.guide_kind),
+                itemLabel = { group -> stringResource(group?.nameRes ?: R.string.search_any) },
+                modifier = Modifier.weight(1f)
+            )
+            AppDropdown(
+                items = listOf<LightLevel?>(null) + LightLevel.entries,
+                selected = filters.light,
+                onSelect = onLightSelect,
+                label = stringResource(R.string.guide_light),
+                itemLabel = { light -> stringResource(light?.nameRes ?: R.string.search_any) },
+                modifier = Modifier.weight(1f)
+            )
+        }
+        FilterChip(
+            selected = filters.petSafeOnly,
+            onClick = onPetSafeToggle,
+            label = { Text(stringResource(R.string.guide_pet_safe)) },
+            colors = selectableChipColors()
+        )
+    }
+}
+
+/** The found species; [filters] are the first item, so they scroll away and leave room for results. */
+@Composable
+private fun SpeciesList(
+    species: List<PlantSpecies>,
+    onSpeciesClick: (PlantSpecies) -> Unit,
+    filters: @Composable (Modifier) -> Unit
+) {
     val language = appLanguageCode()
     val season = Season.of(LocalDate.now().month)
     LazyColumn(
-        contentPadding = PaddingValues(Dimens.ListPadding),
+        contentPadding = PaddingValues(
+            start = Dimens.ListPadding,
+            end = Dimens.ListPadding,
+            top = FilterSpacing,
+            bottom = Dimens.ListPadding
+        ),
         verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing),
         modifier = Modifier.fillMaxSize()
     ) {
+        item(key = FiltersKey) {
+            // together with the item spacing this makes the usual list padding above the first card
+            filters(Modifier.padding(bottom = Dimens.ListPadding - Dimens.ListItemSpacing))
+        }
         items(species, key = { it.id }) { item ->
             SpeciesCard(item, language, season, onClick = { onSpeciesClick(item) })
         }
