@@ -120,3 +120,6 @@ val DiseaseSymptoms: Map<Disease, Set<Symptom>> = linkedMapOf(
 
 /** Typical symptoms of this disease; empty when they are not known. */
 val Disease.symptoms: Set<Symptom> get() = DiseaseSymptoms[this].orEmpty()
+
+/** Whether there is a page about this disease: at least its symptoms are known, see [DiseaseSymptoms]. */
+val Disease.hasPage: Boolean get() = this in DiseaseSymptoms

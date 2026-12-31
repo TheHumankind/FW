@@ -35,6 +35,7 @@ import com.example.flowerworld.domain.model.SpeciesTemperature
 import com.example.flowerworld.domain.model.SpeciesToxicity
 import com.example.flowerworld.domain.model.SpeciesWatering
 import com.example.flowerworld.domain.model.ToxicityLevel
+import com.example.flowerworld.domain.model.hasPage
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCard
 import com.example.flowerworld.ui.components.AppLinkButton
@@ -43,7 +44,6 @@ import com.example.flowerworld.ui.components.AppSection
 import com.example.flowerworld.ui.labels.acidityText
 import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.everyDaysText
-import com.example.flowerworld.ui.labels.guide
 import com.example.flowerworld.ui.labels.monthsText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.labels.text
@@ -218,7 +218,7 @@ private fun DiseasesSection(diseases: List<Disease>, onDiseaseClick: (Disease) -
     AppSection(stringResource(R.string.species_diseases)) {
         diseases.forEach { disease ->
             val name = capitalized(disease.nameRes)
-            if (disease.guide != null) {
+            if (disease.hasPage) {
                 AppLinkButton(text = name, onClick = { onDiseaseClick(disease) }, icon = Icons.Filled.LocalHospital)
             } else {
                 AppCard { GuideText(name) }

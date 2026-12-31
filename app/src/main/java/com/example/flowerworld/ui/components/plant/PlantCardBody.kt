@@ -18,7 +18,6 @@ import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -42,7 +41,8 @@ private val WateredIconSize = 20.dp
 /**
  * Inside of a [AppMenuCard] row: the latest photo on the left; on the right the plant's [heading] pinned
  * to the top, [middleText] under it and [bottomText] pinned to the bottom (nothing where a text is null).
- * With [onWateredClick] there is a water drop button in the bottom right corner that marks the plant as watered.
+ * With [onWateredClick] there is a water drop button in the bottom right corner that marks the plant as watered;
+ * its color shows how urgent that is at [nowMillis].
  */
 @Composable
 fun RowScope.PlantCardBody(
@@ -50,6 +50,7 @@ fun RowScope.PlantCardBody(
     heading: PlantHeading,
     bottomText: AnnotatedString?,
     middleText: String? = null,
+    nowMillis: Long = 0L,
     onWateredClick: (() -> Unit)? = null
 ) {
     AppPhotoBox(
@@ -83,7 +84,7 @@ fun RowScope.PlantCardBody(
         }
         if (onWateredClick != null) {
             WateredButton(
-                state = remember(plant) { plant.wateringState(System.currentTimeMillis()) },
+                state = plant.wateringState(nowMillis),
                 onClick = onWateredClick,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)

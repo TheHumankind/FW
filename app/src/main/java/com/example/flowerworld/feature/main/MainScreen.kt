@@ -99,6 +99,7 @@ private fun MainContent(
         if (!state.isLoading) when (state.selectedTab) {
             FooterTab.Plants -> PlantViewer(
                 plants = state.plants,
+                nowMillis = state.nowMillis,
                 hasPlants = state.hasPlants,
                 filters = state.filters,
                 species = state.plantSpecies,
@@ -117,6 +118,7 @@ private fun MainContent(
             )
             FooterTab.Hospital -> HospitalViewer(
                 sickPlants = state.sickPlants,
+                nowMillis = state.nowMillis,
                 onPlantClick = onPlantClick,
                 onWaterPlant = onWaterPlant,
                 onPlantRecovered = onPlantRecovered,
@@ -151,7 +153,7 @@ private fun MainContent(
 private fun MainContentPreview() {
     FlowerWorldTheme {
         MainContent(
-            state = MainUiState(plants = TestPlants, hasPlants = true),
+            state = MainUiState(plants = TestPlants, hasPlants = true, nowMillis = System.currentTimeMillis()),
             onFooterSelect = {},
             onFiltersChange = {},
             onFilterPanelToggle = {},

@@ -15,6 +15,8 @@ import com.example.flowerworld.domain.repository.SettingsRepository
 import com.example.flowerworld.domain.repository.SpeciesCatalogRepository
 import com.example.flowerworld.ui.components.FooterTab
 import com.example.flowerworld.ui.stateInViewModel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
@@ -32,6 +34,8 @@ import java.util.Locale
 data class MainUiState(
     // The plants are not read from the database yet, so the lists being empty means nothing
     val isLoading: Boolean = false,
+    // The moment the lists are shown for: the time left until watering is counted from it
+    val nowMillis: Long = 0L,
     // Selected footer tab; plants are shown by default
     val selectedTab: FooterTab = FooterTab.Plants,
     // Healthy plants that match the filters
@@ -84,14 +88,25 @@ class MainViewModel(
         ::CardSettings
     )
 
+    /**
+     * The current time, again every minute. It starts anew when the user comes back to the app, so the cards do not
+     * keep the time left (and the filters the watering state) of the moment the app was opened.
+     */
+    private val currentTime: Flow<Long> = flow {
+        while (true) {
+            emit(System.currentTimeMillis())
+            delay(TimeRefreshMillis)
+        }
+    }
+
     val uiState: StateFlow<MainUiState> = combine(
         selectedTab,
         plantRepository.plants,
         plantRepository.deadPlants,
-        // combine() takes at most five typed flows, so some go in as pairs
-        combine(settingsRepository.reminderHintShown, cardSettings, ::Pair),
+        // combine() takes at most five typed flows, so some go in together
+        combine(settingsRepository.reminderHintShown, cardSettings, currentTime, ::Triple),
         combine(filterState, species, ::Pair)
-    ) { tab, plants, deadPlants, (hintShown, cards), (filterState, species) ->
+    ) { tab, plants, deadPlants, (hintShown, cards, nowMillis), (filterState, species) ->
         // the plant that needs watering first (overdue ones included) goes to the top
         val (sickPlants, healthyPlants) = plants.sortedBy { it.nextWateringAt }.partition { it.illness != null }
         val plantSpecies = healthyPlants.mapNotNull { species[it.speciesId] }.distinct()
@@ -99,11 +114,12 @@ class MainViewModel(
         val filters = filterState.filters.run { copy(speciesId = speciesId?.takeIf { id -> plantSpecies.any { it.id == id } }) }
         MainUiState(
             selectedTab = tab,
+            nowMillis = nowMillis,
             plants = healthyPlants.applyFilters(
                 filters = filters,
                 species = species,
                 heading = cards.heading,
-                nowMillis = System.currentTimeMillis(),
+                nowMillis = nowMillis,
                 collator = Collator.getInstance(Locale.forLanguageTag(cards.language.tag))
             ),
             hasPlants = healthyPlants.isNotEmpty(),
@@ -152,6 +168,8 @@ class MainViewModel(
     }
 
     companion object {
+        private const val TimeRefreshMillis = 60_000L
+
         val Factory = containerViewModelFactory {
             MainViewModel(it.plantRepository, it.settingsRepository, it.speciesCatalogRepository)
         }

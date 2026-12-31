@@ -25,6 +25,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 @Composable
 fun SickPlantCard(
     plant: Plant,
+    nowMillis: Long,
     onClick: () -> Unit,
     onWateredClick: () -> Unit,
     onRecoveredClick: () -> Unit,
@@ -73,7 +74,8 @@ fun SickPlantCard(
             plant = plant,
             heading = heading,
             middleText = plant.illness?.let { capitalized(it.disease.nameRes) },
-            bottomText = wateringText(plant, timeUnit),
+            bottomText = wateringText(plant, nowMillis, timeUnit),
+            nowMillis = nowMillis,
             onWateredClick = onWateredClick
         )
     }
@@ -85,6 +87,7 @@ private fun SickPlantCardPreview() {
     FlowerWorldTheme {
         SickPlantCard(
             plant = TestPlants.first().copy(illness = Illness(Disease.SpiderMites, since = 0L)),
+            nowMillis = System.currentTimeMillis(),
             onClick = {},
             onWateredClick = {},
             onRecoveredClick = {},

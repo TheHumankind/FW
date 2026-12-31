@@ -37,6 +37,10 @@ adb shell am start -n com.example.flowerworld/.MainActivity   # launch the app
 ```
 `adb` lives in `<sdk>\platform-tools`; it is not on PATH.
 
+The release build (`assembleRelease`) is shrunk by R8 (3 MB instead of 23) and can crash where the debug build works: always install
+and launch it on the phone. It has no signing config yet; the APK given to the user is signed with the local debug key by hand
+(`zipalign`, `apksigner`), so it updates the installed app and keeps its data. Google Play needs a real key.
+
 ## Test device
 Huawei YAL-L21 (Nova 5T / Honor 20, Android 10), connected over USB, USB debugging enabled.
 It **has Google services** (Play Services), so FCM and Google sign-in can be tested on it.
@@ -54,7 +58,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - `ui` and `feature` never import `data` (only the fake previews data) and `domain` never knows codes of an external API.
 - Search in names goes through `normalizeForSearch` (`domain/model/SearchText.kt`); lengths of days come from `IntervalUnit`, the current season from `Season.current()`.
 - Formatting: no trailing comma before a closing bracket, no unused imports.
-- Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at 09:00; `ReminderReceiver` shows one summary notification "to water today / overdue / sick, need care" (`DailySummary`) and re-arms the next day; `BootReceiver`). `FlowerWorldApp` keeps alarms in sync with the database.
+- Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at the time chosen in the settings, 09:00 by default; `ReminderReceiver` shows one summary notification "to water today / overdue / sick, need care" (`DailySummary`) and re-arms the next day; `BootReceiver` sets the alarm again after a reboot and a change of the clock or time zone). `FlowerWorldApp` keeps alarms in sync with the database.
 - Online plant search (currently hidden): `feature/onlinesearch/` over `OnlineCatalogRepository`; `data/remote/TreflePlantCatalog` (Trefle API, CC-BY-4.0, free token `TREFLE_TOKEN` in `local.properties`/gradle properties -> `BuildConfig`, never committed). Picking a result opens add-plant with the title prefilled. Attribution "Data: Trefle.io (CC-BY-4.0)" must stay on the screen.
 - Settings and one-time flags live behind `SettingsRepository` (`PrefsSettingsRepository`, SharedPreferences for now; move to DataStore when real settings arrive).
 - Backup: `BackupRepository` (`LocalBackupRepository`) saves plants, photos and settings as one zip (`data/backup/`: `data.json` + `photos/`) to a folder the user picks with the system folder picker, so it survives uninstalling. Manual in the settings (`BackupSection`), automatic once a day from `ReminderReceiver` right after the notification; the 3 newest automatic files are kept, manual ones are never deleted. Restoring replaces all data. A new column of an entity or a new setting must be added to `BackupJson` as an optional field (a change that old versions would misread needs a new `FormatVersion`).
@@ -63,13 +67,13 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Room schemas are exported to `app/schemas/` (commit them). Changing an entity needs a new database version and a migration.
 - Theme, colors, fonts and spacing live in `ui/theme`; strings live in `strings.xml`.
 - Design rules:
-  - White background and white cards with a thin border (`AppCard`, `cardSurface`); green is only for actions and accents, never for large areas. The cards of the user's plants also have a light shadow, and their watering button is green, yellow (20% of the interval or less left) or red (overdue): `Plant.wateringState`.
+  - White background and white cards with a thin border (`AppCard`, `cardSurface`); green is only for actions and accents, never for large areas. The cards of the user's plants also have a light shadow, and their watering button is green, yellow (20% of the interval or less left) or red (overdue): `Plant.wateringState`. Cards get the current time from `MainUiState.nowMillis` (refreshed every minute); never remember it in a composable.
   - Corners are 4 / 6 / 8 dp through `MaterialTheme.shapes` (`small` chips, `medium` buttons, fields and menus, `large` cards, dialogs and bars). No own `RoundedCornerShape`.
   - Data is grouped into `AppSection`s (title + content). The gap between sections (`Dimens.SectionSpacing`) is twice the gap under a title (`Dimens.SectionTitleSpacing`).
   - What can be tapped looks like it: `AppButton` (main action), `AppOutlinedButton` (secondary), `AppLinkButton` (opens a page). An editable value is an `AppInfoRow` with a pencil; a tap on the row edits it.
   - Bars and floating controls are glass: `AppGlassScreen` / `AppPageScreen` with `Modifier.glass()` / `floatingGlass()`, blurred by our own `GlassBlur` on the GPU (the system blur needs Android 12, and the Haze library showed stale content on the test device). Content scrolls under them and must use the padding it gets (`bottomPadding` in the footer tabs).
 - `ui/components` holds the generic `App*` building blocks (every shared one has the prefix; e.g. `AppMenuBox` for a long-press menu, `AppIntervalField`, `AppFilterChip`), `ui/components/plant` the plant cards, `ui/labels` the `nameRes`/label mappers of domain enums (one place, one import: `ui.labels.nameRes`), `ui/AppLanguageContext.kt` the in-app language switch (`Context.withLanguage` outside Compose) and `appLanguageCode()`.
-- Disease guide: `Disease.guide` (`ui/labels/DiseaseGuide.kt`) gives the texts of a disease page, null for diseases without one; the texts are in `strings_diseases.xml` of every language. The species page links to `DiseaseScreen`, and the catalog tab (`GuideSearch`, scopes All / Plants / Diseases) lists all diseases of `DiseaseSymptoms`; a disease without texts shows only its symptoms. Only the 12 most common diseases of houseplants are covered.
+- Disease guide: `Disease.guide` (`ui/labels/DiseaseGuide.kt`) gives the texts of a disease page, null for diseases without one (`Disease.hasPage` tells whether there is a page at all: known symptoms are enough); the texts are in `strings_diseases.xml` of every language. The species page links to `DiseaseScreen`, and the catalog tab (`GuideSearch`, scopes All / Plants / Diseases) lists all diseases of `DiseaseSymptoms`; a disease without texts shows only its symptoms. Only the 12 most common diseases of houseplants are covered.
 - Hospital: `Plant.illness` (disease + since) marks a sick plant; it stays in `PlantRepository.plants`, `MainViewModel` splits the list into tabs. `feature/hospital/` has the tab and the diagnosis screen (search by disease name or symptom, `domain/model/DiseaseSearch`). What can be diagnosed, in which order, and with which symptoms is `DiseaseSymptoms` (`domain/model/Symptom.kt`): a new `Disease` needs an entry there. The database stores `Disease.code`.
 - Filters of the plants tab: `PlantFilters` + `applyFilters` (`domain/model/PlantFilters.kt`), kept in `MainViewModel` until the app restarts. The filter button and the panel that slides out of the footer are `AppFilterControls`, shared with the catalog tab; they are solid white (`floatingSurface`), because the filters were hard to read on glass. "Watered" means more than half of the interval is left; "not toxic" only what the guide calls safe for adults, children and animals.
 - Unit tests (JVM, no Android) are in `app/src/test`: `./gradlew testDebugUnitTest`. Pure logic (watering summary, seasons, interval parsing, guide parsing and suggested watering) is covered; keep new pure logic testable the same way.
@@ -114,7 +118,7 @@ so any backend can be plugged in later by one new class; do not tie the code to 
 - [x] Project created (Empty Activity, Compose), `assembleDebug` passes
 - [x] App installed and launched on the phone
 - [x] Git repository created, first commit, remote added
-- [x] Feature branch `claude/android-app-first-feature-9ead0f` pushed to GitHub (not merged into `main` yet)
+- [x] Feature branch `claude/android-app-first-feature-9ead0f` pushed to GitHub and merged into `main`
 - [x] Theme (palette, font, light by default), localization (5 languages)
 - [x] Components: `AppButton`, `AppOutlinedButton`, `AppLinkButton`, `AppTextField`, `AppPasswordField`, `AppFooter`, `AppIconButton`, `AppTopBar`, `AppPhotoPicker`, `PlantCard`
 - [x] Screens: welcome, login form, main (footer only); state-based navigation

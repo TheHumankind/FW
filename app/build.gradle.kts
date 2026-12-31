@@ -38,8 +38,9 @@ android {
     buildTypes {
         release {
             optimization {
+                // the whole app: with packageScope only for the libraries R8 broke the access to package-private
+                // Kotlin classes, and the release build crashed at start (IllegalAccessError on Android 10)
                 enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
             }
         }
     }

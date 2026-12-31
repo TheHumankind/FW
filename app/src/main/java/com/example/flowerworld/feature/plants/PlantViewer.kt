@@ -39,6 +39,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 @Composable
 fun PlantViewer(
     plants: List<Plant>,
+    nowMillis: Long,
     hasPlants: Boolean,
     filters: PlantFilters,
     species: List<PlantSpecies>,
@@ -65,7 +66,9 @@ fun PlantViewer(
                 modifier = Modifier.padding(bottom = coveredHeight)
             )
         } else {
-            PlantList(plants, timeUnit, heading, coveredHeight, onPlantClick, onWaterPlant, onPlantSick, onPlantDied)
+            PlantList(
+                plants, nowMillis, timeUnit, heading, coveredHeight, onPlantClick, onWaterPlant, onPlantSick, onPlantDied
+            )
         }
         PlantControls(
             filters = filters,
@@ -86,6 +89,7 @@ fun PlantViewer(
 @Composable
 private fun PlantList(
     plants: List<Plant>,
+    nowMillis: Long,
     timeUnit: IntervalUnit,
     heading: PlantHeading,
     bottomPadding: Dp,
@@ -107,6 +111,7 @@ private fun PlantList(
         items(plants, key = { it.id }) { plant ->
             PlantCard(
                 plant = plant,
+                nowMillis = nowMillis,
                 onClick = { onPlantClick(plant) },
                 onWateredClick = { onWaterPlant(plant) },
                 onSickClick = { onPlantSick(plant) },
@@ -124,6 +129,7 @@ private fun PlantViewerPreview() {
     FlowerWorldTheme {
         PlantViewer(
             plants = TestPlants,
+            nowMillis = System.currentTimeMillis(),
             hasPlants = true,
             filters = PlantFilters(),
             species = emptyList(),

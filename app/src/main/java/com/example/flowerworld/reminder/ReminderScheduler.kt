@@ -11,7 +11,7 @@ import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.repository.SettingsRepository
 import kotlinx.coroutines.flow.first
 import java.time.Clock
-import java.time.ZonedDateTime
+import java.time.ZoneId
 
 /**
  * Keeps one repeating daily alarm that shows the summary of plants to water and to care for (see [DailySummary]).
@@ -23,7 +23,7 @@ import java.time.ZonedDateTime
 class ReminderScheduler(
     private val context: Context,
     private val settings: SettingsRepository,
-    private val clock: Clock = Clock.systemDefaultZone()
+    private val clock: Clock = Clock.systemUTC()
 ) {
     private val alarmManager = context.getSystemService<AlarmManager>()!!
 
@@ -39,7 +39,8 @@ class ReminderScheduler(
 
     /** Sets (or replaces) the alarm for the next occurrence of the time chosen in the settings (device time zone). */
     suspend fun scheduleNextDaily() {
-        val now = ZonedDateTime.now(clock)
+        // the zone is read every time: it may change while the app is running
+        val now = clock.instant().atZone(ZoneId.systemDefault())
         var next = now.with(settings.reminderTime.first())
         if (!next.isAfter(now)) next = next.plusDays(1)
         val atMillis = next.toInstant().toEpochMilli()

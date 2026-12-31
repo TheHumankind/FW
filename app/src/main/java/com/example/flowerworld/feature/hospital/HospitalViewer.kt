@@ -29,6 +29,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 @Composable
 fun HospitalViewer(
     sickPlants: List<Plant>,
+    nowMillis: Long,
     onPlantClick: (Plant) -> Unit,
     onWaterPlant: (Plant) -> Unit,
     onPlantRecovered: (Plant) -> Unit,
@@ -60,6 +61,7 @@ fun HospitalViewer(
                 items(sickPlants, key = { it.id }) { plant ->
                     SickPlantCard(
                         plant = plant,
+                        nowMillis = nowMillis,
                         onClick = { onPlantClick(plant) },
                         onWateredClick = { onWaterPlant(plant) },
                         onRecoveredClick = { onPlantRecovered(plant) },
@@ -80,6 +82,7 @@ private fun HospitalViewerPreview() {
     FlowerWorldTheme {
         HospitalViewer(
             sickPlants = TestPlants.map { it.copy(illness = Illness(Disease.SpiderMites, since = 0L)) },
+            nowMillis = System.currentTimeMillis(),
             onPlantClick = {},
             onWaterPlant = {},
             onPlantRecovered = {},

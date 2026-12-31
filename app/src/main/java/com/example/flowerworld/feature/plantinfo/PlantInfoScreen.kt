@@ -42,6 +42,7 @@ import com.example.flowerworld.domain.model.PlantHeading
 import com.example.flowerworld.domain.model.PlantPhoto
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
+import com.example.flowerworld.domain.model.hasPage
 import com.example.flowerworld.feature.guide.SpeciesPickerDialog
 import com.example.flowerworld.feature.guide.SpeciesSection
 import com.example.flowerworld.ui.components.AppButton
@@ -65,7 +66,6 @@ import com.example.flowerworld.ui.formatDateTime
 import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.countText
 import com.example.flowerworld.ui.labels.everyDaysText
-import com.example.flowerworld.ui.labels.guide
 import com.example.flowerworld.ui.labels.intervalText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
@@ -339,11 +339,11 @@ private fun WateringSection(
     }
 }
 
-/** What the plant is or was sick with; the disease is a button when the guide has a page about it. */
+/** What the plant is or was sick with; the disease is a button when it has a page. */
 @Composable
 private fun IllnessSection(illness: Illness, onDiseaseClick: (Disease) -> Unit) {
     val name = capitalized(illness.disease.nameRes)
-    val hasPage = illness.disease.guide != null
+    val hasPage = illness.disease.hasPage
     AppSection(title = stringResource(R.string.info_disease)) {
         if (hasPage) {
             AppLinkButton(text = name, onClick = { onDiseaseClick(illness.disease) }, icon = Icons.Filled.LocalHospital)
