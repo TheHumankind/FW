@@ -4,7 +4,6 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -15,7 +14,8 @@ import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.ui.components.AppButton
 import com.example.flowerworld.ui.components.AppCenteredScreen
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppOutlinedButton
+import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 @Composable
@@ -36,12 +36,11 @@ fun WelcomeScreen(
             onClick = onLoginClick,
             modifier = Modifier.fillMaxWidth()
         )
-        Spacer(Modifier.height(15.dp))
-        AppTextButton(
+        Spacer(Modifier.height(Dimens.ListItemSpacing))
+        AppOutlinedButton(
             text = stringResource(R.string.sign_up),
             onClick = onSignUpClick,
-            // offset the invisible 48dp touch-target padding so the visible gap is 15dp
-            modifier = Modifier.offset(y = (-16).dp)
+            modifier = Modifier.fillMaxWidth()
         )
     }
 }

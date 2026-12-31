@@ -2,14 +2,19 @@ package com.example.flowerworld.feature.settings
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
@@ -18,7 +23,7 @@ import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.PlantHeading
 import com.example.flowerworld.ui.components.AppDropdown
 import com.example.flowerworld.ui.components.AppListScreen
-import com.example.flowerworld.ui.components.AppSettingsSection
+import com.example.flowerworld.ui.components.AppSection
 import com.example.flowerworld.ui.components.AppTimeField
 import com.example.flowerworld.ui.labels.flag
 import com.example.flowerworld.ui.labels.nameRes
@@ -29,6 +34,7 @@ import java.time.LocalTime
 /** App settings: how the plant cards look, the language and the time of the daily reminder. */
 @Composable
 fun SettingsViewer(
+    bottomPadding: Dp,
     modifier: Modifier = Modifier,
     viewModel: SettingsViewModel = viewModel(factory = SettingsViewModel.Factory)
 ) {
@@ -39,6 +45,7 @@ fun SettingsViewer(
         onCardTimeUnitSelect = viewModel::onCardTimeUnitSelect,
         onCardHeadingSelect = viewModel::onCardHeadingSelect,
         onReminderTimeSelect = viewModel::onReminderTimeSelect,
+        bottomPadding = bottomPadding,
         modifier = modifier
     )
 }
@@ -50,15 +57,20 @@ private fun SettingsContent(
     onCardTimeUnitSelect: (IntervalUnit) -> Unit,
     onCardHeadingSelect: (PlantHeading) -> Unit,
     onReminderTimeSelect: (LocalTime) -> Unit,
+    bottomPadding: Dp,
     modifier: Modifier = Modifier
 ) {
     AppListScreen(title = stringResource(R.string.settings_header), modifier = modifier) {
         if (state is SettingsUiState.Success) {
             Column(
-                modifier = Modifier.fillMaxWidth().padding(Dimens.ListPadding),
-                verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing)
+                modifier = Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState())
+                    .padding(Dimens.ListPadding)
+                    .padding(bottom = bottomPadding),
+                verticalArrangement = Arrangement.spacedBy(Dimens.SectionSpacing)
             ) {
-                AppSettingsSection(title = stringResource(R.string.settings_cards_section)) {
+                AppSection(title = stringResource(R.string.settings_cards_section)) {
                     AppDropdown(
                         items = PlantHeading.entries,
                         selected = state.cardHeading,
@@ -76,7 +88,7 @@ private fun SettingsContent(
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
-                AppSettingsSection(title = stringResource(R.string.settings_general_section)) {
+                AppSection(title = stringResource(R.string.settings_general_section)) {
                     AppDropdown(
                         items = AppLanguage.entries,
                         selected = state.language,
@@ -107,7 +119,8 @@ private fun SettingsContentPreview() {
             onLanguageSelect = {},
             onCardTimeUnitSelect = {},
             onCardHeadingSelect = {},
-            onReminderTimeSelect = {}
+            onReminderTimeSelect = {},
+            bottomPadding = 0.dp
         )
     }
 }

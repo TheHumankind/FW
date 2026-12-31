@@ -1,7 +1,6 @@
 package com.example.flowerworld.feature.main
 
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.isImeVisible
@@ -23,7 +22,7 @@ import com.example.flowerworld.feature.plants.PlantViewer
 import com.example.flowerworld.feature.settings.SettingsViewer
 import com.example.flowerworld.reminder.ReminderSettings
 import com.example.flowerworld.ui.components.AppFooter
-import com.example.flowerworld.ui.components.AppScreen
+import com.example.flowerworld.ui.components.AppGlassScreen
 import com.example.flowerworld.ui.components.FooterTab
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
@@ -79,11 +78,16 @@ private fun MainContent(
     onRevivePlant: (Plant) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    AppScreen(modifier = modifier.statusBarsPadding().imePadding()) {
-        if (state.isLoading) {
-            // a local read takes a moment: an empty space flickers less than a spinner or an "empty list" text
-            Spacer(Modifier.weight(1f))
-        } else when (state.selectedTab) {
+    AppGlassScreen(
+        modifier = modifier.imePadding(),
+        bottomBar = {
+            // while the user types, the space above the keyboard belongs to the search results
+            if (!WindowInsets.isImeVisible) AppFooter(selectedTab = state.selectedTab, onSelect = onFooterSelect)
+        }
+    ) { bars ->
+        val bottomPadding = bars.calculateBottomPadding()
+        // a local read takes a moment: an empty space flickers less than a spinner or an "empty list" text
+        if (!state.isLoading) when (state.selectedTab) {
             FooterTab.Plants -> PlantViewer(
                 plants = state.plants,
                 onAddPlantClick = onAddPlantClick,
@@ -93,7 +97,8 @@ private fun MainContent(
                 onPlantDied = onPlantDied,
                 timeUnit = state.cardTimeUnit,
                 heading = state.cardHeading,
-                modifier = Modifier.weight(1f)
+                bottomPadding = bottomPadding,
+                modifier = Modifier.statusBarsPadding()
             )
             FooterTab.Hospital -> HospitalViewer(
                 sickPlants = state.sickPlants,
@@ -104,27 +109,23 @@ private fun MainContent(
                 onPlantDied = onPlantDied,
                 timeUnit = state.cardTimeUnit,
                 heading = state.cardHeading,
-                modifier = Modifier.weight(1f)
+                bottomPadding = bottomPadding,
+                modifier = Modifier.statusBarsPadding()
             )
             FooterTab.Graveyard -> GraveyardViewer(
                 deadPlants = state.deadPlants,
                 onPlantClick = onPlantClick,
                 onRevivePlant = onRevivePlant,
                 heading = state.cardHeading,
-                modifier = Modifier.weight(1f)
+                bottomPadding = bottomPadding,
+                modifier = Modifier.statusBarsPadding()
             )
             FooterTab.Search -> GuideViewer(
                 onSpeciesClick = onSpeciesClick,
-                modifier = Modifier.weight(1f)
+                bottomPadding = bottomPadding,
+                modifier = Modifier.statusBarsPadding()
             )
-            FooterTab.Settings -> SettingsViewer(Modifier.weight(1f))
-        }
-        // while the user types, the space above the keyboard belongs to the search results
-        if (!WindowInsets.isImeVisible) {
-            AppFooter(
-                selectedTab = state.selectedTab,
-                onSelect = onFooterSelect
-            )
+            FooterTab.Settings -> SettingsViewer(bottomPadding, Modifier.statusBarsPadding())
         }
     }
 }

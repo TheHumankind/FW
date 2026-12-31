@@ -67,7 +67,7 @@ private fun PageDots(count: Int, selected: Int, modifier: Modifier = Modifier) {
                     .size(8.dp)
                     .clip(CircleShape)
                     .background(
-                        MaterialTheme.colorScheme.primaryContainer.copy(alpha = if (index == selected) 1f else 0.5f)
+                        MaterialTheme.colorScheme.surface.copy(alpha = if (index == selected) 1f else 0.5f)
                     )
             )
         }

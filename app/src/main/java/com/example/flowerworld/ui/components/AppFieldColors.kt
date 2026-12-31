@@ -9,7 +9,7 @@ import androidx.compose.runtime.Composable
 @Composable
 internal fun appFieldColors(): TextFieldColors = OutlinedTextFieldDefaults.colors(
     focusedBorderColor = MaterialTheme.colorScheme.primary,
-    unfocusedBorderColor = MaterialTheme.colorScheme.primaryContainer,
+    unfocusedBorderColor = MaterialTheme.colorScheme.outline,
     focusedLabelColor = MaterialTheme.colorScheme.primary,
     cursorColor = MaterialTheme.colorScheme.primary
 )

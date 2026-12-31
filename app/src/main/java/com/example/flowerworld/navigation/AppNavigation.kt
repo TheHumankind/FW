@@ -1,7 +1,13 @@
 package com.example.flowerworld.navigation
 
 import android.net.Uri
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.foundation.background
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -53,11 +59,21 @@ private object Routes {
 // TODO: switch back to Routes.Welcome once login and sign up are really used
 private const val StartDestination = Routes.Main
 
+private const val FadeOutMillis = 80
+private const val FadeInMillis = 160
+
 @Composable
 fun AppNavigation() {
     val navController = rememberNavController()
 
-    NavHost(navController = navController, startDestination = StartDestination) {
+    NavHost(
+        navController = navController,
+        startDestination = StartDestination,
+        modifier = Modifier.background(MaterialTheme.colorScheme.background),
+        // the old screen is gone before the new one appears, so their buttons never show through each other
+        enterTransition = { fadeIn(tween(FadeInMillis, delayMillis = FadeOutMillis)) },
+        exitTransition = { fadeOut(tween(FadeOutMillis)) }
+    ) {
         composable(Routes.Welcome) {
             WelcomeScreen(
                 onLoginClick = { navController.navigate(Routes.Login) },
@@ -145,7 +161,10 @@ fun AppNavigation() {
                 }
             )
         ) {
-            AddPlantScreen(onClose = { navController.popBackStack() })
+            AddPlantScreen(
+                onClose = { navController.popBackStack() },
+                onSpeciesClick = { id -> navController.navigate(Routes.species(id, canAdd = false)) }
+            )
         }
     }
 }

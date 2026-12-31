@@ -1,12 +1,14 @@
 package com.example.flowerworld.feature.hospital
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
-import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
@@ -14,7 +16,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -23,8 +24,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalResources
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.tooling.preview.Preview
@@ -35,14 +37,20 @@ import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Symptom
 import com.example.flowerworld.domain.model.symptoms
+import com.example.flowerworld.ui.components.AppCard
 import com.example.flowerworld.ui.components.AppFilterChip
-import com.example.flowerworld.ui.components.AppScreen
+import com.example.flowerworld.ui.components.AppGlassScreen
 import com.example.flowerworld.ui.components.AppTextField
 import com.example.flowerworld.ui.components.AppTopBar
 import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
+
+private const val SearchKey = "search"
+
+/** Invisible touch area above and below a chip; it is a part of the gaps around the row of chips. */
+private val ChipTouchPadding = 8.dp
 
 /**
  * Full screen search for the disease of a plant, by its name or by symptoms. A tap on a disease
@@ -93,31 +101,62 @@ private fun DiagnosisContent(
         search.find(state.query, state.selectedSymptoms)
     }
 
-    AppScreen(modifier = modifier.navigationBarsPadding().imePadding()) {
-        AppTopBar(title = stringResource(R.string.diagnosis_title), onBackClick = onBackClick)
-        AppTextField(
-            value = state.query,
-            onValueChange = onQueryChange,
-            label = stringResource(R.string.diagnosis_search),
-            imeAction = ImeAction.Search,
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = Dimens.ListPadding)
-        )
-        SymptomChips(
-            selected = state.selectedSymptoms,
-            suggested = result.symptoms,
-            onSelect = onSymptomSelect,
-            onRemove = onSymptomRemove
-        )
-        LazyColumn(modifier = Modifier.weight(1f)) {
+    AppGlassScreen(
+        modifier = modifier.imePadding(),
+        topBar = { AppTopBar(title = stringResource(R.string.diagnosis_title), onBackClick = onBackClick) }
+    ) { bars ->
+        LazyColumn(
+            contentPadding = PaddingValues(
+                top = bars.calculateTopPadding() + Dimens.ListPadding,
+                bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding() + Dimens.ListPadding
+            ),
+            verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing),
+            modifier = Modifier.fillMaxSize()
+        ) {
+            item(key = SearchKey) {
+                Column(verticalArrangement = Arrangement.spacedBy(Dimens.SectionSpacing)) {
+                    AppTextField(
+                        value = state.query,
+                        onValueChange = onQueryChange,
+                        label = stringResource(R.string.diagnosis_search),
+                        imeAction = ImeAction.Search,
+                        modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.ListPadding)
+                    )
+                    if (state.selectedSymptoms.isNotEmpty() || result.symptoms.isNotEmpty()) {
+                        Column(verticalArrangement = Arrangement.spacedBy(Dimens.SectionTitleSpacing - ChipTouchPadding)) {
+                            SectionTitle(R.string.disease_symptoms)
+                            SymptomChips(
+                                selected = state.selectedSymptoms,
+                                suggested = result.symptoms,
+                                onSelect = onSymptomSelect,
+                                onRemove = onSymptomRemove,
+                                modifier = Modifier.cutBottom(ChipTouchPadding)
+                            )
+                        }
+                    }
+                    if (result.diseases.isNotEmpty()) SectionTitle(R.string.section_diseases)
+                }
+            }
             items(result.diseases, key = { it.name }) { disease ->
-                DiseaseRow(disease = disease, onClick = { onDiseaseClick(disease) })
-                HorizontalDivider(color = MaterialTheme.colorScheme.primaryContainer)
+                DiseaseCard(disease = disease, onClick = { onDiseaseClick(disease) })
             }
         }
     }
 }
+
+/** Reports a height smaller by [size], so what follows moves up over the empty bottom of this element. */
+private fun Modifier.cutBottom(size: Dp): Modifier = layout { measurable, constraints ->
+    val placeable = measurable.measure(constraints)
+    layout(placeable.width, placeable.height - size.roundToPx()) { placeable.place(0, 0) }
+}
+
+@Composable
+private fun SectionTitle(text: Int) = Text(
+    text = stringResource(text),
+    style = MaterialTheme.typography.titleMedium,
+    fontWeight = FontWeight.Bold,
+    modifier = Modifier.padding(horizontal = Dimens.ListPadding)
+)
 
 /** One scrolling line of symptoms: the selected ones first (tap removes), then the suggestions (tap adds). */
 @Composable
@@ -125,14 +164,16 @@ private fun SymptomChips(
     selected: Set<Symptom>,
     suggested: List<Symptom>,
     onSelect: (Symptom) -> Unit,
-    onRemove: (Symptom) -> Unit
+    onRemove: (Symptom) -> Unit,
+    modifier: Modifier = Modifier
 ) {
     val listState = rememberLazyListState()
     // show what was just picked and the best suggestions, both are at the start
     LaunchedEffect(selected, suggested) { listState.scrollToItem(0) }
     LazyRow(
         state = listState,
-        contentPadding = PaddingValues(horizontal = Dimens.ListPadding, vertical = 4.dp),
+        modifier = modifier,
+        contentPadding = PaddingValues(horizontal = Dimens.ListPadding),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         items(selected.toList(), key = { it.name }) { symptom ->
@@ -151,13 +192,8 @@ private fun SymptomChips(
 
 /** Name of the disease with its symptoms underneath, so the user can compare them with the plant. */
 @Composable
-private fun DiseaseRow(disease: Disease, onClick: () -> Unit) {
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .clickable(role = Role.Button, onClick = onClick)
-            .padding(horizontal = Dimens.ListPadding, vertical = 12.dp)
-    ) {
+private fun DiseaseCard(disease: Disease, onClick: () -> Unit) {
+    AppCard(onClick = onClick, modifier = Modifier.padding(horizontal = Dimens.ListPadding), spacing = 4.dp) {
         Text(
             text = capitalized(disease.nameRes),
             style = MaterialTheme.typography.titleMedium,
@@ -166,7 +202,8 @@ private fun DiseaseRow(disease: Disease, onClick: () -> Unit) {
         if (disease.symptoms.isNotEmpty()) {
             Text(
                 text = disease.symptoms.map { stringResource(it.nameRes) }.joinToString(" · "),
-                style = MaterialTheme.typography.bodyMedium
+                style = MaterialTheme.typography.bodyMedium,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
     }

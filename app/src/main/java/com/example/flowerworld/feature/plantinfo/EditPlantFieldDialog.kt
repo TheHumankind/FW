@@ -16,8 +16,9 @@ import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
+import com.example.flowerworld.ui.components.AppButton
 import com.example.flowerworld.ui.components.AppIntervalField
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppOutlinedButton
 import com.example.flowerworld.ui.components.AppTextField
 import com.example.flowerworld.ui.message
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -93,8 +94,8 @@ fun EditPlantFieldDialog(
                 )
             }
         },
-        confirmButton = { AppTextButton(text = stringResource(R.string.save), onClick = { onSave(text, unit) }) },
-        dismissButton = { AppTextButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
+        confirmButton = { AppButton(text = stringResource(R.string.save), onClick = { onSave(text, unit) }) },
+        dismissButton = { AppOutlinedButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
     )
 }
 

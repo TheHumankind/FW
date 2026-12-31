@@ -3,12 +3,15 @@ package com.example.flowerworld.feature.hospital
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.Disease
@@ -33,14 +36,24 @@ fun HospitalViewer(
     onPlantDied: (Plant) -> Unit,
     timeUnit: IntervalUnit,
     heading: PlantHeading,
+    bottomPadding: Dp,
     modifier: Modifier = Modifier
 ) {
     AppListScreen(title = stringResource(R.string.hospital_title), modifier = modifier) {
         if (sickPlants.isEmpty()) {
-            AppCenteredMessage(text = stringResource(R.string.hospital_empty))
+            AppCenteredMessage(
+                text = stringResource(R.string.hospital_empty),
+                modifier = Modifier.padding(bottom = bottomPadding)
+            )
         } else {
             LazyColumn(
-                contentPadding = PaddingValues(Dimens.ListPadding),
+                contentPadding = PaddingValues(
+                    start = Dimens.ListPadding,
+                    end = Dimens.ListPadding,
+                    top = Dimens.ListPadding,
+                    // the footer floats over the end of the list
+                    bottom = Dimens.ListPadding + bottomPadding
+                ),
                 verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing),
                 modifier = Modifier.fillMaxSize()
             ) {
@@ -73,7 +86,8 @@ private fun HospitalViewerPreview() {
             onChangeDisease = {},
             onPlantDied = {},
             timeUnit = IntervalUnit.Days,
-            heading = PlantHeading.Title
+            heading = PlantHeading.Title,
+            bottomPadding = 0.dp
         )
     }
 }

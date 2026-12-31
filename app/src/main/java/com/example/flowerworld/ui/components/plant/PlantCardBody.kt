@@ -37,10 +37,10 @@ fun RowScope.PlantCardBody(
         photoUri = plant.latestPhoto,
         contentDescription = plant.name,
         placeholder = Icons.Filled.Eco,
-        placeholderTint = MaterialTheme.colorScheme.onSecondary,
+        placeholderTint = MaterialTheme.colorScheme.primary,
         modifier = Modifier
             .size(MenuCardHeight)
-            .background(MaterialTheme.colorScheme.secondary)
+            .background(MaterialTheme.colorScheme.surfaceVariant)
     )
     Column(
         modifier = Modifier
@@ -53,7 +53,7 @@ fun RowScope.PlantCardBody(
             text = plant.headingText(heading).uppercase(),
             style = MaterialTheme.typography.titleMedium,
             fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.onPrimaryContainer,
+            color = MaterialTheme.colorScheme.onSurface,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
@@ -61,7 +61,7 @@ fun RowScope.PlantCardBody(
             Text(
                 text = middleText,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                color = MaterialTheme.colorScheme.onSurface,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
@@ -70,7 +70,7 @@ fun RowScope.PlantCardBody(
             Text(
                 text = bottomText,
                 style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                color = MaterialTheme.colorScheme.onSurface,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )

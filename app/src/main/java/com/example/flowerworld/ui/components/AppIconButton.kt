@@ -3,7 +3,6 @@ package com.example.flowerworld.ui.components
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material3.Icon
@@ -20,7 +19,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
-/** Icon-only button without a background: the icon is tinted with [tint] and scaled to [size]. */
+/** Icon-only button without a background: the icon is tinted with [tint] and scaled to [iconSize]; [size] is the touch area. */
 @Composable
 fun AppIconButton(
     icon: ImageVector,
@@ -28,12 +27,13 @@ fun AppIconButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     tint: Color = MaterialTheme.colorScheme.primary,
-    size: Dp = 40.dp
+    size: Dp = 40.dp,
+    iconSize: Dp = size
 ) {
     Box(
         modifier = modifier
             .size(size)
-            .clip(CircleShape)
+            .clip(MaterialTheme.shapes.medium)
             .clickable(role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center
     ) {
@@ -41,7 +41,7 @@ fun AppIconButton(
             imageVector = icon,
             contentDescription = contentDescription,
             tint = tint,
-            modifier = Modifier.size(size)
+            modifier = Modifier.size(iconSize)
         )
     }
 }

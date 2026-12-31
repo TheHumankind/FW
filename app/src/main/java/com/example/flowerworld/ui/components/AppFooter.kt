@@ -2,7 +2,6 @@ package com.example.flowerworld.ui.components
 
 import androidx.annotation.StringRes
 import androidx.compose.animation.core.animateDpAsState
-import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -25,6 +24,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.ui.icons.Tombstone
+import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /** Sections the footer switches between, in display order. */
@@ -36,12 +36,13 @@ enum class FooterTab(val icon: ImageVector, @param:StringRes val label: Int) {
     Settings(Icons.Filled.Settings, R.string.footer_settings)
 }
 
-private val ButtonSize = 38.dp
-private val SelectedButtonSize = ButtonSize + 12.dp
+private val ButtonSize = 48.dp
+private val IconSize = 26.dp
+private val SelectedIconSize = 34.dp
 
 /**
- * Bottom bar of the screen: fills the width and extends under the system navigation.
- * State-switching icon buttons are centered; the selected one is slightly larger.
+ * Glass bottom bar that floats over the content, above the system navigation.
+ * The icon buttons switch the tabs; the selected one is larger and has the accent color.
  */
 @Composable
 fun AppFooter(
@@ -51,29 +52,30 @@ fun AppFooter(
 ) {
     Row(
         modifier = modifier
-            .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.primaryContainer)
             .navigationBarsPadding()
-            .padding(horizontal = 16.dp, vertical = 12.dp)
-            // fixed content height: the bar does not resize when buttons switch
-            .height(SelectedButtonSize),
-        horizontalArrangement = Arrangement.spacedBy(13.dp, Alignment.CenterHorizontally),
+            .padding(horizontal = Dimens.ListPadding, vertical = 8.dp)
+            .fillMaxWidth()
+            .floatingGlass(MaterialTheme.shapes.large)
+            .padding(horizontal = Dimens.CardPadding, vertical = 4.dp)
+            .height(ButtonSize),
+        horizontalArrangement = Arrangement.SpaceEvenly,
         verticalAlignment = Alignment.CenterVertically
     ) {
         FooterTab.entries.forEach { tab ->
-            val size by animateDpAsState(
-                targetValue = if (tab == selectedTab) SelectedButtonSize else ButtonSize,
-                label = "footerButtonSize"
+            val iconSize by animateDpAsState(
+                targetValue = if (tab == selectedTab) SelectedIconSize else IconSize,
+                label = "footerIconSize"
             )
             AppIconButton(
                 icon = tab.icon,
                 contentDescription = stringResource(tab.label),
                 tint = if (tab == selectedTab) {
-                    MaterialTheme.colorScheme.onPrimaryContainer
-                } else {
                     MaterialTheme.colorScheme.primary
+                } else {
+                    MaterialTheme.colorScheme.onSurfaceVariant
                 },
-                size = size,
+                size = ButtonSize,
+                iconSize = iconSize,
                 onClick = { onSelect(tab) }
             )
         }

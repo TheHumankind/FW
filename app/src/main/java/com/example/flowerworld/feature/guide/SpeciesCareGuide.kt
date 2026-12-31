@@ -2,9 +2,12 @@ package com.example.flowerworld.feature.guide
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.LocalHospital
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -33,7 +36,10 @@ import com.example.flowerworld.domain.model.SpeciesToxicity
 import com.example.flowerworld.domain.model.SpeciesWatering
 import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppCard
+import com.example.flowerworld.ui.components.AppLinkButton
+import com.example.flowerworld.ui.components.AppNote
+import com.example.flowerworld.ui.components.AppSection
 import com.example.flowerworld.ui.labels.acidityText
 import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.everyDaysText
@@ -42,34 +48,22 @@ import com.example.flowerworld.ui.labels.monthsText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.labels.text
 import com.example.flowerworld.ui.labels.textIn
+import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
- * Everything the plant guide knows about one species, as a column of sections; the current season is in bold.
+ * Everything the plant guide knows about one species, as a column of sections; the current season is highlighted.
  * A plant that can kill starts with a warning. [onDiseaseClick] gets a disease that has its own page.
  */
 @Composable
 fun SpeciesCareGuide(species: PlantSpecies, onDiseaseClick: (Disease) -> Unit, modifier: Modifier = Modifier) {
     val language = appLanguageCode()
-    Column(modifier = modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+    Column(modifier = modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(Dimens.SectionSpacing)) {
         DangerNotice(species.toxicity)
-        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            if (species.latinNames.isNotEmpty()) {
-                Text(
-                    text = species.latinNames.joinToString(),
-                    style = MaterialTheme.typography.bodyMedium,
-                    fontStyle = FontStyle.Italic
-                )
-            }
-            Text(species.description(language), style = MaterialTheme.typography.bodyLarge)
-            if (language != "en" && language !in species.descriptions) {
-                Text(stringResource(R.string.species_description_fallback), style = MaterialTheme.typography.bodySmall)
-            }
-            GuideRow(R.string.species_difficulty, stringResource(species.difficulty.nameRes))
-        }
+        AboutSection(species, language)
         WateringSection(species.watering)
         GuideSection(R.string.guide_light) {
-            GuideRow(R.string.guide_light, stringResource(species.light.nameRes))
+            GuideText(stringResource(species.light.nameRes))
             GuideRow(R.string.species_sun_hours, species.sunHours?.textIn(R.string.species_hours_a_day))
         }
         TemperatureSection(species.temperature)
@@ -81,7 +75,30 @@ fun SpeciesCareGuide(species: PlantSpecies, onDiseaseClick: (Disease) -> Unit, m
         SizeSection(species.size)
         DiseasesSection(species.diseases, onDiseaseClick)
         SafetySection(species.toxicity)
-        Text(stringResource(R.string.species_attribution), style = MaterialTheme.typography.bodySmall)
+        AppNote(stringResource(R.string.species_attribution))
+    }
+}
+
+/** Names, description and how hard the plant is to care for. */
+@Composable
+private fun AboutSection(species: PlantSpecies, language: String) {
+    GuideSection(R.string.section_about_plant) {
+        // the catalog name is the title of the page when there is no translated one
+        if (species.displayName(language) != species.name) {
+            Text(text = species.name, style = MaterialTheme.typography.titleMedium)
+        }
+        if (species.latinNames.isNotEmpty()) {
+            Text(
+                text = species.latinNames.joinToString(),
+                style = MaterialTheme.typography.bodyMedium,
+                fontStyle = FontStyle.Italic
+            )
+        }
+        Text(species.description(language), style = MaterialTheme.typography.bodyLarge)
+        if (language != "en" && language !in species.descriptions) {
+            AppNote(stringResource(R.string.species_description_fallback))
+        }
+        GuideRow(R.string.species_difficulty, stringResource(species.difficulty.nameRes))
     }
 }
 
@@ -91,7 +108,7 @@ private fun DangerNotice(toxicity: SpeciesToxicity) {
     Surface(
         color = MaterialTheme.colorScheme.errorContainer,
         contentColor = MaterialTheme.colorScheme.onErrorContainer,
-        shape = MaterialTheme.shapes.medium,
+        shape = MaterialTheme.shapes.large,
         modifier = Modifier.fillMaxWidth()
     ) {
         Column(modifier = Modifier.padding(12.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -118,7 +135,7 @@ private fun WateringSection(watering: SpeciesWatering) {
             )
         }
         if (watering.forYoungPlantsOnly) {
-            Text(stringResource(R.string.species_watering_young), style = MaterialTheme.typography.bodySmall)
+            AppNote(stringResource(R.string.species_watering_young))
         }
     }
 }
@@ -195,13 +212,17 @@ private fun SizeSection(size: SpeciesSize) {
     }
 }
 
-/** One disease per line; those with a page of their own are links. */
+/** One disease per line; those with a page of their own are buttons. */
 @Composable
 private fun DiseasesSection(diseases: List<Disease>, onDiseaseClick: (Disease) -> Unit) {
-    GuideSection(R.string.species_diseases) {
+    AppSection(stringResource(R.string.species_diseases)) {
         diseases.forEach { disease ->
             val name = capitalized(disease.nameRes)
-            if (disease.guide != null) AppTextButton(text = name, onClick = { onDiseaseClick(disease) }) else GuideText(name)
+            if (disease.guide != null) {
+                AppLinkButton(text = name, onClick = { onDiseaseClick(disease) }, icon = Icons.Filled.LocalHospital)
+            } else {
+                AppCard { GuideText(name) }
+            }
         }
     }
 }
@@ -235,16 +256,11 @@ private fun MonthsRow(months: List<MonthSpan>) {
 private fun namesOf(names: List<Int>): String =
     names.map { stringResource(it) }.joinToString().replaceFirstChar(Char::uppercase)
 
+/** A category of the guide: the title and a card with its rows. */
 @Composable
-internal fun GuideSection(title: Int, content: @Composable () -> Unit) {
-    Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text(
-            text = stringResource(title),
-            style = MaterialTheme.typography.titleMedium,
-            fontWeight = FontWeight.Bold,
-            color = MaterialTheme.colorScheme.primary
-        )
-        content()
+private fun GuideSection(title: Int, content: @Composable ColumnScope.() -> Unit) {
+    AppSection(title = stringResource(title)) {
+        AppCard(content = content)
     }
 }
 
@@ -261,12 +277,14 @@ private fun GuideRow(label: Int, value: String?, emphasized: Boolean = false) {
         Text(
             text = stringResource(label),
             style = MaterialTheme.typography.bodyMedium,
+            color = if (emphasized) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
             fontWeight = if (emphasized) FontWeight.Bold else null,
             modifier = Modifier.weight(2f)
         )
         Text(
             text = value ?: stringResource(R.string.no_data),
             style = MaterialTheme.typography.bodyMedium,
+            color = if (emphasized) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
             fontWeight = FontWeight.Bold,
             textAlign = TextAlign.End,
             modifier = Modifier.weight(3f)

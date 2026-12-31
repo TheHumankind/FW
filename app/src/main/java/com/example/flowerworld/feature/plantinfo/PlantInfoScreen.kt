@@ -1,10 +1,8 @@
 package com.example.flowerworld.feature.plantinfo
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -16,10 +14,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Eco
+import androidx.compose.material.icons.filled.LocalHospital
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Icon
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -29,7 +27,6 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -46,14 +43,20 @@ import com.example.flowerworld.domain.model.PlantPhoto
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.feature.guide.SpeciesPickerDialog
-import com.example.flowerworld.ui.appLanguageCode
+import com.example.flowerworld.feature.guide.SpeciesSection
+import com.example.flowerworld.ui.components.AppButton
+import com.example.flowerworld.ui.components.AppCard
 import com.example.flowerworld.ui.components.AppCenteredMessage
+import com.example.flowerworld.ui.components.AppGlassScreen
 import com.example.flowerworld.ui.components.AppIconButton
+import com.example.flowerworld.ui.components.AppInfoRow
+import com.example.flowerworld.ui.components.AppLinkButton
 import com.example.flowerworld.ui.components.AppMenuBox
 import com.example.flowerworld.ui.components.AppMenuItem
+import com.example.flowerworld.ui.components.AppOutlinedButton
 import com.example.flowerworld.ui.components.AppPhotoPager
-import com.example.flowerworld.ui.components.AppScreen
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppSection
+import com.example.flowerworld.ui.components.floatingGlass
 import com.example.flowerworld.ui.components.photoPageCount
 import com.example.flowerworld.ui.components.rememberPhotoPicker
 import com.example.flowerworld.ui.formatDate
@@ -68,8 +71,10 @@ import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 private val PhotoHeight = 240.dp
-private val BackButtonSize = 36.dp
+private val BackButtonSize = 48.dp
+private val BackIconSize = 28.dp
 private val BackButtonPadding = 16.dp
+private val RowPadding = PaddingValues()
 private const val EmptyValue = "\u2014"
 
 /**
@@ -125,50 +130,50 @@ private fun PlantInfoContent(
     onUseRecommendedWatering: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    AppScreen(modifier = modifier) {
-        Box(modifier = Modifier.fillMaxSize()) {
-            when (state) {
-                PlantInfoUiState.Loading -> Unit
-                PlantInfoUiState.NotFound -> AppCenteredMessage(text = stringResource(R.string.plant_not_found))
-                is PlantInfoUiState.Success -> {
-                    PlantDetails(
-                        plant = state.plant,
-                        species = state.species,
-                        photoFailed = state.photoFailed,
-                        onAddPhotoClick = onAddPhotoClick,
-                        onDeletePhoto = onDeletePhoto,
-                        onEditRequest = onEditRequest,
-                        onSpeciesClick = onSpeciesClick,
-                        onDiseaseClick = onDiseaseClick,
-                        onSpeciesPickRequest = onSpeciesPickRequest,
-                        onSpeciesUnlink = onSpeciesUnlink,
-                        onUseRecommendedWatering = onUseRecommendedWatering
-                    )
-                    if (state.pickingSpecies) {
-                        SpeciesPickerDialog(onPicked = onSpeciesPicked, onDismiss = onSpeciesPickDismiss)
-                    }
-                    state.edit?.let { edit ->
-                        EditPlantFieldDialog(
-                            plant = state.plant,
-                            edit = edit,
-                            onSave = onEditSave,
-                            onInput = onEditInput,
-                            onDismiss = onEditDismiss
-                        )
-                    }
-                }
-            }
-            // sticky: stays in the bottom-right corner while the details scroll, within thumb reach
+    AppGlassScreen(
+        modifier = modifier,
+        // floats at the bottom while the details scroll, within thumb reach
+        floatingButton = {
             AppIconButton(
                 icon = Icons.AutoMirrored.Filled.ArrowBack,
                 contentDescription = stringResource(R.string.back),
                 onClick = onBackClick,
                 size = BackButtonSize,
-                modifier = Modifier
-                    .align(Alignment.BottomEnd)
-                    .navigationBarsPadding()
-                    .padding(BackButtonPadding)
+                iconSize = BackIconSize,
+                modifier = Modifier.navigationBarsPadding().floatingGlass(MaterialTheme.shapes.large)
             )
+        }
+    ) {
+        when (state) {
+            PlantInfoUiState.Loading -> Unit
+            PlantInfoUiState.NotFound -> AppCenteredMessage(text = stringResource(R.string.plant_not_found))
+            is PlantInfoUiState.Success -> {
+                PlantDetails(
+                    plant = state.plant,
+                    species = state.species,
+                    photoFailed = state.photoFailed,
+                    onAddPhotoClick = onAddPhotoClick,
+                    onDeletePhoto = onDeletePhoto,
+                    onEditRequest = onEditRequest,
+                    onSpeciesClick = onSpeciesClick,
+                    onDiseaseClick = onDiseaseClick,
+                    onSpeciesPickRequest = onSpeciesPickRequest,
+                    onSpeciesUnlink = onSpeciesUnlink,
+                    onUseRecommendedWatering = onUseRecommendedWatering
+                )
+                if (state.pickingSpecies) {
+                    SpeciesPickerDialog(onPicked = onSpeciesPicked, onDismiss = onSpeciesPickDismiss)
+                }
+                state.edit?.let { edit ->
+                    EditPlantFieldDialog(
+                        plant = state.plant,
+                        edit = edit,
+                        onSave = onEditSave,
+                        onInput = onEditInput,
+                        onDismiss = onEditDismiss
+                    )
+                }
+            }
         }
     }
 }
@@ -208,8 +213,7 @@ private fun PlantDetails(
     Column(
         modifier = Modifier
             .fillMaxSize()
-            .statusBarsPadding(),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+            .statusBarsPadding()
     ) {
         // a long press on the photos offers to add a photo or to delete the one on screen
         AppMenuBox(
@@ -248,130 +252,126 @@ private fun PlantDetails(
                 text = stringResource(R.string.error_save_failed),
                 color = MaterialTheme.colorScheme.error,
                 style = MaterialTheme.typography.bodySmall,
-                modifier = Modifier.padding(horizontal = Dimens.ScreenHorizontalPadding)
+                modifier = Modifier.padding(start = Dimens.ListPadding, end = Dimens.ListPadding, top = Dimens.CardRowSpacing)
             )
         }
         Column(
             modifier = Modifier
                 .weight(1f)
                 .verticalScroll(rememberScrollState())
-                .padding(horizontal = Dimens.ScreenHorizontalPadding)
+                .navigationBarsPadding()
+                .padding(Dimens.ListPadding)
                 // room for the back button that floats over the bottom
-                .padding(bottom = BackButtonSize + BackButtonPadding * 2),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(bottom = BackButtonSize + BackButtonPadding),
+            verticalArrangement = Arrangement.spacedBy(Dimens.SectionSpacing)
         ) {
-            plant.illness?.let { IllnessRows(it, onDiseaseClick) }
-            if (species == null) {
-                PlantFields(plant, onEditRequest)
-                AppTextButton(text = stringResource(R.string.guide_link), onClick = onSpeciesPickRequest)
-            } else {
-                SpeciesRow(
-                    species = species,
-                    onClick = { onSpeciesClick(species.id) },
-                    onChangeClick = onSpeciesPickRequest,
-                    onUnlinkClick = onSpeciesUnlink
-                )
-                PlantFields(plant, onEditRequest)
-                RecommendedWatering(plant, species, onUseRecommendedWatering)
+            plant.illness?.let { IllnessSection(it, onDiseaseClick) }
+            SpeciesSection(
+                species = species,
+                onSpeciesClick = onSpeciesClick,
+                onPickClick = onSpeciesPickRequest,
+                onUnlinkClick = onSpeciesUnlink
+            )
+            AboutSection(plant, onEditRequest)
+            WateringSection(plant, species, onEditRequest, onUseRecommendedWatering)
+            AppSection(title = stringResource(R.string.field_notes)) {
+                AppCard(contentPadding = RowPadding) {
+                    // an empty note still has a row, otherwise there would be nothing to tap to add one
+                    AppInfoRow(
+                        label = null,
+                        value = plant.notes.ifBlank { EmptyValue },
+                        onEditClick = { onEditRequest(PlantField.Notes) }
+                    )
+                }
             }
         }
     }
 }
 
-/** The plant's own data. A long press on an editable row offers to edit it; the system rows cannot be edited. */
+/** How the user calls the plant, and when it died if it did. */
 @Composable
-private fun PlantFields(plant: Plant, onEditRequest: (PlantField) -> Unit) {
-    EditableInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
-    EditableInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
-    // an empty note still has a row, otherwise there would be nothing to long press to add one
-    EditableInfoRow(stringResource(R.string.field_notes), plant.notes.ifBlank { EmptyValue }) {
-        onEditRequest(PlantField.Notes)
-    }
-    EditableInfoRow(
-        stringResource(R.string.field_watering_interval),
-        intervalText(plant.wateringIntervalHours)
-    ) { onEditRequest(PlantField.WateringInterval) }
-    InfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
-    // a dead plant has no next watering, it has a date of death instead
-    plant.diedAt
-        ?.let { InfoRow(stringResource(R.string.info_died), formatDateTime(it)) }
-        ?: InfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
-}
-
-/** The kind of plant: a tap opens its page in the guide, a long press offers to change or remove the link. */
-@Composable
-private fun SpeciesRow(
-    species: PlantSpecies,
-    onClick: () -> Unit,
-    onChangeClick: () -> Unit,
-    onUnlinkClick: () -> Unit
-) {
-    AppMenuBox(
-        menu = { dismiss ->
-            AppMenuItem(
-                text = stringResource(R.string.guide_change),
-                onClick = {
-                    dismiss()
-                    onChangeClick()
-                }
-            )
-            AppMenuItem(
-                text = stringResource(R.string.guide_unlink),
-                onClick = {
-                    dismiss()
-                    onUnlinkClick()
-                }
-            )
-        },
-        onClick = onClick
-    ) {
-        LinkInfoRow(stringResource(R.string.plant_type), species.displayName(appLanguageCode()))
-    }
-}
-
-/** What the plant is or was sick with; a tap on the disease opens its page when the guide has one. */
-@Composable
-private fun IllnessRows(illness: Illness, onDiseaseClick: (Disease) -> Unit) {
-    val label = stringResource(R.string.info_disease)
-    val name = capitalized(illness.disease.nameRes)
-    if (illness.disease.guide != null) {
-        LinkInfoRow(label, name, Modifier.clickable { onDiseaseClick(illness.disease) })
-    } else {
-        InfoRow(label, name)
-    }
-    InfoRow(stringResource(R.string.info_sick_since), formatDate(illness.since))
-}
-
-/** An [InfoRow] with an arrow that shows that the row opens something. */
-@Composable
-private fun LinkInfoRow(label: String, value: String, modifier: Modifier = Modifier) {
-    Row(modifier = modifier, verticalAlignment = Alignment.CenterVertically) {
-        Box(modifier = Modifier.weight(1f)) {
-            InfoRow(label, value)
+private fun AboutSection(plant: Plant, onEditRequest: (PlantField) -> Unit) {
+    AppSection(title = stringResource(R.string.section_about_plant)) {
+        AppCard(contentPadding = RowPadding, spacing = 0.dp) {
+            AppInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
+            RowDivider()
+            AppInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
+            plant.diedAt?.let {
+                RowDivider()
+                AppInfoRow(stringResource(R.string.info_died), formatDateTime(it))
+            }
         }
-        Icon(
-            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
-            contentDescription = null,
-            tint = MaterialTheme.colorScheme.primary
-        )
     }
 }
 
-/** How often the guide says to water in this season, with a button to use it when the plant's interval differs. */
+/** The watering schedule of the plant and what the guide recommends in this season. */
 @Composable
-private fun RecommendedWatering(plant: Plant, species: PlantSpecies, onUseClick: () -> Unit) {
+private fun WateringSection(
+    plant: Plant,
+    species: PlantSpecies?,
+    onEditRequest: (PlantField) -> Unit,
+    onUseRecommendedClick: () -> Unit
+) {
+    AppSection(title = stringResource(R.string.species_watering)) {
+        AppCard(contentPadding = RowPadding, spacing = 0.dp) {
+            AppInfoRow(
+                stringResource(R.string.field_watering_interval),
+                intervalText(plant.wateringIntervalHours)
+            ) { onEditRequest(PlantField.WateringInterval) }
+            RowDivider()
+            AppInfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
+            // a dead plant has no next watering
+            if (plant.diedAt == null) {
+                RowDivider()
+                AppInfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
+            }
+            if (species != null) {
+                RowDivider()
+                AppInfoRow(
+                    stringResource(R.string.guide_recommended),
+                    species.watering.days[Season.current()]?.let { everyDaysText(it) }
+                        ?: stringResource(R.string.species_no_watering)
+                )
+            }
+        }
+        if (species != null) UseRecommendedButton(plant, species, onUseRecommendedClick)
+    }
+}
+
+/** What the plant is or was sick with; the disease is a button when the guide has a page about it. */
+@Composable
+private fun IllnessSection(illness: Illness, onDiseaseClick: (Disease) -> Unit) {
+    val name = capitalized(illness.disease.nameRes)
+    val hasPage = illness.disease.guide != null
+    AppSection(title = stringResource(R.string.info_disease)) {
+        if (hasPage) {
+            AppLinkButton(text = name, onClick = { onDiseaseClick(illness.disease) }, icon = Icons.Filled.LocalHospital)
+        }
+        AppCard(contentPadding = RowPadding, spacing = 0.dp) {
+            if (!hasPage) {
+                AppInfoRow(label = null, value = name)
+                RowDivider()
+            }
+            AppInfoRow(stringResource(R.string.info_sick_since), formatDate(illness.since))
+        }
+    }
+}
+
+@Composable
+private fun RowDivider() = HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
+
+/** Sets the interval the guide recommends for this season; hidden when the plant's own interval already fits. */
+@Composable
+private fun UseRecommendedButton(plant: Plant, species: PlantSpecies, onClick: () -> Unit) {
     val season = Season.current()
     val recommended = species.watering.days[season]
     val suggested = species.watering.suggestedDays(season)
-    InfoRow(
-        stringResource(R.string.guide_recommended),
-        recommended?.let { everyDaysText(it) } ?: stringResource(R.string.species_no_watering)
-    )
     // any interval inside the recommended range is fine; in a season without watering there is nothing to set
     if (recommended != null && suggested != null && !recommended.fits(plant.wateringIntervalHours)) {
-        AppTextButton(
+        AppOutlinedButton(
             text = stringResource(R.string.guide_use_recommended, IntervalUnit.Days.countText(suggested)),
-            onClick = onUseClick
+            onClick = onClick,
+            modifier = Modifier.fillMaxWidth()
         )
     }
 }
@@ -385,40 +385,9 @@ private fun DeletePhotoDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
         onDismissRequest = onDismiss,
         title = { Text(stringResource(R.string.delete_photo_title)) },
         text = { Text(stringResource(R.string.delete_photo_text)) },
-        confirmButton = { AppTextButton(text = stringResource(R.string.delete), onClick = onConfirm) },
-        dismissButton = { AppTextButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
+        confirmButton = { AppButton(text = stringResource(R.string.delete), onClick = onConfirm) },
+        dismissButton = { AppOutlinedButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
     )
-}
-
-/** An [InfoRow] whose long press opens a small menu with "Edit"; [onEditClick] opens the editor. */
-@Composable
-private fun EditableInfoRow(label: String, value: String, onEditClick: () -> Unit) {
-    AppMenuBox(
-        menu = { dismiss ->
-            AppMenuItem(
-                text = stringResource(R.string.edit),
-                onClick = {
-                    dismiss()
-                    onEditClick()
-                }
-            )
-        }
-    ) {
-        InfoRow(label, value)
-    }
-}
-
-/** A small label with its value underneath. */
-@Composable
-private fun InfoRow(label: String, value: String) {
-    Column {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.primary
-        )
-        Text(text = value, style = MaterialTheme.typography.bodyLarge)
-    }
 }
 
 @Preview(showBackground = true)

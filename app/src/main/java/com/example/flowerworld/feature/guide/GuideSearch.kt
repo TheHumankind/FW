@@ -1,22 +1,19 @@
 package com.example.flowerworld.feature.guide
 
-import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.isImeVisible
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -28,10 +25,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -47,7 +46,9 @@ import com.example.flowerworld.ui.components.AppCenteredMessage
 import com.example.flowerworld.ui.components.AppDropdown
 import com.example.flowerworld.ui.components.AppFilterChip
 import com.example.flowerworld.ui.components.AppLoading
+import com.example.flowerworld.ui.components.AppNote
 import com.example.flowerworld.ui.components.AppTextField
+import com.example.flowerworld.ui.components.cardSurface
 import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
@@ -60,6 +61,7 @@ private const val FiltersKey = "filters"
 @Composable
 fun GuideSearch(
     onSpeciesClick: (PlantSpecies) -> Unit,
+    bottomPadding: Dp,
     modifier: Modifier = Modifier,
     viewModel: SpeciesSearchViewModel = viewModel(factory = SpeciesSearchViewModel.Factory)
 ) {
@@ -78,11 +80,11 @@ fun GuideSearch(
         onLightSelect = viewModel::onLightSelect,
         onPetSafeToggle = viewModel::onPetSafeToggle,
         onSpeciesClick = onSpeciesClick,
+        bottomPadding = bottomPadding,
         modifier = modifier
     )
 }
 
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun GuideSearchContent(
     state: SpeciesSearchUiState,
@@ -92,6 +94,7 @@ private fun GuideSearchContent(
     onLightSelect: (LightLevel?) -> Unit,
     onPetSafeToggle: () -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    bottomPadding: Dp,
     modifier: Modifier = Modifier
 ) {
     val filters: @Composable (Modifier) -> Unit = { filtersModifier ->
@@ -110,32 +113,23 @@ private fun GuideSearchContent(
             label = stringResource(R.string.search_hint),
             imeAction = ImeAction.Search,
             onImeAction = onSearch,
-            modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.ListPadding)
+            modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.ListPadding, vertical = FilterSpacing)
         )
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
             val results = state.results
             if (results is SpeciesSearchResults.Success && results.species.isNotEmpty()) {
-                SpeciesList(results.species, onSpeciesClick, filters)
+                SpeciesList(results.species, onSpeciesClick, bottomPadding, filters)
             } else {
                 Column(Modifier.fillMaxSize()) {
                     filters(
                         Modifier.padding(
                             start = Dimens.ListPadding,
-                            end = Dimens.ListPadding,
-                            top = FilterSpacing
+                            end = Dimens.ListPadding
                         )
                     )
-                    GuideMessage(results, Modifier.weight(1f))
+                    GuideMessage(results, Modifier.weight(1f).padding(bottom = bottomPadding))
                 }
             }
-        }
-        // hidden while the user types: the results need the space above the keyboard
-        if (!WindowInsets.isImeVisible) {
-            Text(
-                text = stringResource(R.string.guide_attribution),
-                style = MaterialTheme.typography.bodySmall,
-                modifier = Modifier.fillMaxWidth().padding(8.dp)
-            )
         }
     }
 }
@@ -182,6 +176,7 @@ private fun GuideFilters(
             selected = filters.petSafeOnly,
             onClick = onPetSafeToggle
         )
+        AppNote(stringResource(R.string.guide_attribution))
     }
 }
 
@@ -190,6 +185,7 @@ private fun GuideFilters(
 private fun SpeciesList(
     species: List<PlantSpecies>,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    bottomPadding: Dp,
     filters: @Composable (Modifier) -> Unit
 ) {
     val language = appLanguageCode()
@@ -198,8 +194,7 @@ private fun SpeciesList(
         contentPadding = PaddingValues(
             start = Dimens.ListPadding,
             end = Dimens.ListPadding,
-            top = FilterSpacing,
-            bottom = Dimens.ListPadding
+            bottom = Dimens.ListPadding + bottomPadding
         ),
         verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing),
         modifier = Modifier.fillMaxSize()
@@ -220,9 +215,9 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.primaryContainer)
-            .clickable(onClick = onClick)
-            .padding(12.dp),
+            .cardSurface()
+            .clickable(role = Role.Button, onClick = onClick)
+            .padding(Dimens.CardPadding),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(12.dp)
     ) {
@@ -237,7 +232,6 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
                 text = title,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
@@ -245,7 +239,7 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
                 Text(
                     text = species.name,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -256,11 +250,16 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
                     species.watering.days[season]?.let { everyDaysText(it) }
                 ).joinToString(" · "),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
-                maxLines = 1,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
         }
+        Icon(
+            imageVector = Icons.AutoMirrored.Filled.KeyboardArrowRight,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary
+        )
     }
 }
 
@@ -275,7 +274,8 @@ private fun GuideSearchContentPreview() {
             onGroupSelect = {},
             onLightSelect = {},
             onPetSafeToggle = {},
-            onSpeciesClick = {}
+            onSpeciesClick = {},
+            bottomPadding = 0.dp
         )
     }
 }

@@ -1,21 +1,10 @@
 package com.example.flowerworld.feature.guide
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ColumnScope
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
@@ -26,9 +15,9 @@ import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppButton
 import com.example.flowerworld.ui.components.AppCenteredMessage
+import com.example.flowerworld.ui.components.AppPageScreen
 import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTopBar
-import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
@@ -47,63 +36,55 @@ fun SpeciesDetailScreen(
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val language = appLanguageCode()
-    AppScreen(modifier = modifier.navigationBarsPadding()) {
-        when (val current = state) {
-            SpeciesDetailUiState.Loading -> AppTopBar(title = "", onBackClick = onBackClick)
-            SpeciesDetailUiState.NotFound -> {
-                AppTopBar(title = "", onBackClick = onBackClick)
-                AppCenteredMessage(text = stringResource(R.string.species_not_found))
-            }
-            SpeciesDetailUiState.Error -> {
-                AppTopBar(title = "", onBackClick = onBackClick)
-                AppCenteredMessage(text = stringResource(R.string.guide_error))
-            }
-            is SpeciesDetailUiState.Success -> SpeciesDetailContent(
-                species = current.species,
-                language = language,
-                onBackClick = onBackClick,
-                onDiseaseClick = onDiseaseClick,
-                onAddClick = onAddClick?.let { add ->
-                    {
-                        val days = current.species.watering.suggestedDays(Season.current())
-                        add(current.species.displayName(language), days, current.species.id)
-                    }
+    when (val current = state) {
+        SpeciesDetailUiState.Loading -> AppPageScreen(title = "", onBackClick = onBackClick, modifier = modifier) {}
+        SpeciesDetailUiState.NotFound -> SpeciesMessage(R.string.species_not_found, onBackClick, modifier)
+        SpeciesDetailUiState.Error -> SpeciesMessage(R.string.guide_error, onBackClick, modifier)
+        is SpeciesDetailUiState.Success -> SpeciesDetailContent(
+            species = current.species,
+            language = language,
+            onBackClick = onBackClick,
+            onDiseaseClick = onDiseaseClick,
+            onAddClick = onAddClick?.let { add ->
+                {
+                    val days = current.species.watering.suggestedDays(Season.current())
+                    add(current.species.displayName(language), days, current.species.id)
                 }
-            )
-        }
+            },
+            modifier = modifier
+        )
+    }
+}
+
+/** The page without a species: only a back button and the reason. */
+@Composable
+private fun SpeciesMessage(text: Int, onBackClick: () -> Unit, modifier: Modifier = Modifier) {
+    AppScreen(modifier = modifier) {
+        AppTopBar(title = "", onBackClick = onBackClick)
+        AppCenteredMessage(text = stringResource(text))
     }
 }
 
 @Composable
-private fun ColumnScope.SpeciesDetailContent(
+private fun SpeciesDetailContent(
     species: PlantSpecies,
     language: String,
     onBackClick: () -> Unit,
     onDiseaseClick: (Disease) -> Unit,
-    onAddClick: (() -> Unit)?
+    onAddClick: (() -> Unit)?,
+    modifier: Modifier = Modifier
 ) {
-    val title = species.displayName(language)
-    AppTopBar(title = title, onBackClick = onBackClick)
-    Column(
-        modifier = Modifier
-            .weight(1f)
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = Dimens.ListPadding, vertical = 8.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        if (title != species.name) {
-            Text(text = species.name, style = MaterialTheme.typography.titleMedium)
+    AppPageScreen(
+        title = species.displayName(language),
+        onBackClick = onBackClick,
+        modifier = modifier,
+        button = onAddClick?.let { add ->
+            { buttonModifier ->
+                AppButton(text = stringResource(R.string.species_add), onClick = add, modifier = buttonModifier)
+            }
         }
+    ) {
         SpeciesCareGuide(species, onDiseaseClick)
-    }
-    if (onAddClick != null) {
-        AppButton(
-            text = stringResource(R.string.species_add),
-            onClick = onAddClick,
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(horizontal = Dimens.ScreenHorizontalPadding, vertical = 16.dp)
-        )
     }
 }
 
@@ -111,14 +92,12 @@ private fun ColumnScope.SpeciesDetailContent(
 @Composable
 private fun SpeciesDetailContentPreview() {
     FlowerWorldTheme {
-        AppScreen {
-            SpeciesDetailContent(
-                species = TestSpecies,
-                language = "ru",
-                onBackClick = {},
-                onDiseaseClick = {},
-                onAddClick = {}
-            )
-        }
+        SpeciesDetailContent(
+            species = TestSpecies,
+            language = "ru",
+            onBackClick = {},
+            onDiseaseClick = {},
+            onAddClick = {}
+        )
     }
 }

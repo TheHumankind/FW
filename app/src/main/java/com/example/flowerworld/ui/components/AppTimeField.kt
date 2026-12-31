@@ -4,9 +4,9 @@ import android.text.format.DateFormat
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.PressInteraction
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TimePicker
@@ -23,7 +23,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.flowerworld.R
 import com.example.flowerworld.ui.formatTime
-import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalTime
 
@@ -50,7 +49,7 @@ fun AppTimeField(
         singleLine = true,
         label = { Text(label) },
         interactionSource = interactionSource,
-        shape = RoundedCornerShape(Dimens.ControlCornerRadius),
+        shape = MaterialTheme.shapes.medium,
         colors = appFieldColors(),
         modifier = modifier.fillMaxWidth()
     )
@@ -66,7 +65,7 @@ fun AppTimeField(
             title = { Text(label) },
             text = { TimePicker(state = state) },
             confirmButton = {
-                AppTextButton(
+                AppButton(
                     text = stringResource(R.string.action_ok),
                     onClick = {
                         showDialog = false
@@ -75,7 +74,7 @@ fun AppTimeField(
                 )
             },
             dismissButton = {
-                AppTextButton(text = stringResource(R.string.cancel), onClick = { showDialog = false })
+                AppOutlinedButton(text = stringResource(R.string.cancel), onClick = { showDialog = false })
             }
         )
     }

@@ -1,8 +1,8 @@
 package com.example.flowerworld.ui.components
 
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -11,7 +11,6 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.tooling.preview.Preview
-import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 @Composable
@@ -40,7 +39,7 @@ fun AppTextField(
         minLines = minLines,
         isError = errorText != null,
         supportingText = errorText?.let { { Text(it) } },
-        shape = RoundedCornerShape(Dimens.ControlCornerRadius),
+        shape = MaterialTheme.shapes.medium,
         visualTransformation = visualTransformation,
         trailingIcon = trailingContent,
         keyboardOptions = KeyboardOptions(

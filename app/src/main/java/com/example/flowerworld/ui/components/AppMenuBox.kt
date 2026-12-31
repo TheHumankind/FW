@@ -124,10 +124,10 @@ private fun TouchPointMenu(
         properties = PopupProperties(focusable = true)
     ) {
         Surface(
-            shape = MaterialTheme.shapes.extraSmall,
+            shape = MaterialTheme.shapes.medium,
             color = MaterialTheme.colorScheme.surface,
-            shadowElevation = 6.dp,
-            tonalElevation = 3.dp
+            border = appBorder(),
+            shadowElevation = 6.dp
         ) {
             Column(modifier = Modifier.width(IntrinsicSize.Max).padding(vertical = 4.dp), content = content)
         }

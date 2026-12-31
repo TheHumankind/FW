@@ -10,10 +10,14 @@ val Sage = Color(0xFFA3B18A)
 val Timberwolf = Color(0xFFDAD7CD)
 val TextPrimary = Color(0xFF1E1E1E)
 
-// Neutral tones between the palette colors: dialogs, menus, secondary text and thin borders
-val TimberwolfLight = Color(0xFFE8E6DF)
-val TimberwolfDark = Color(0xFFCDCBBD)
-val TextSecondary = Color(0xFF474D45)
+// Light theme: white surfaces separated by thin borders; green is only for actions and accents
+val White = Color(0xFFFFFFFF)
+val Mist = Color(0xFFF1F4F0)
+val BorderLight = Color(0xFFDCE2DA)
+val BorderStrong = Color(0xFFB4BFB2)
+val TextSecondary = Color(0xFF5A6358)
+
+// Dark theme: fields and menus above the background
 val BrunswickGreenLight = Color(0xFF40604F)
 
 // Status colors: danger (delete, errors) and good

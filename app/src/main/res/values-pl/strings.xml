@@ -29,6 +29,8 @@
     <string name="back">Wstecz</string>
     <string name="choose_photo">Wybierz zdjęcie</string>
     <string name="change_photo">Zmień zdjęcie</string>
+    <string name="section_about_plant">O roślinie</string>
+    <string name="section_diseases">Choroby</string>
     <string name="field_title">Nazwa</string>
     <string name="field_notes">Notatki</string>
     <string name="field_name">Imię</string>

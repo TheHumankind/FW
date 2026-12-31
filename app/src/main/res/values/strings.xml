@@ -25,6 +25,8 @@
     <string name="back">Back</string>
     <string name="choose_photo">Choose photo</string>
     <string name="change_photo">Change photo</string>
+    <string name="section_about_plant">About the plant</string>
+    <string name="section_diseases">Diseases</string>
     <string name="field_title">Title</string>
     <string name="field_notes">Notes</string>
     <string name="field_name">Name</string>

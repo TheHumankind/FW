@@ -27,6 +27,7 @@ fun AppFilterChip(
         selected = selected,
         onClick = onClick,
         modifier = modifier,
+        shape = MaterialTheme.shapes.small,
         label = { Text(text) },
         trailingIcon = trailingIcon?.let { icon ->
             { Icon(imageVector = icon, contentDescription = null, modifier = Modifier.size(FilterChipDefaults.IconSize)) }

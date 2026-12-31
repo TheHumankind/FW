@@ -44,6 +44,7 @@ import com.example.flowerworld.ui.components.AppFilterChip
 import com.example.flowerworld.ui.components.AppLoading
 import com.example.flowerworld.ui.components.AppPhotoBox
 import com.example.flowerworld.ui.components.AppTextField
+import com.example.flowerworld.ui.components.cardSurface
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -197,7 +198,7 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(MaterialTheme.colorScheme.primaryContainer)
+            .cardSurface()
             .clickable(onClick = onClick),
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -205,15 +206,15 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
             photoUri = plant.imageUrl,
             contentDescription = plant.displayName,
             placeholder = Icons.Filled.Eco,
-            placeholderTint = MaterialTheme.colorScheme.onSecondary,
-            modifier = Modifier.size(80.dp).background(MaterialTheme.colorScheme.secondary)
+            placeholderTint = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.size(80.dp).background(MaterialTheme.colorScheme.surfaceVariant)
         )
         Column(modifier = Modifier.weight(1f).padding(horizontal = 12.dp, vertical = 8.dp)) {
             Text(
                 text = plant.displayName,
                 style = MaterialTheme.typography.titleMedium,
                 fontWeight = FontWeight.Bold,
-                color = MaterialTheme.colorScheme.onPrimaryContainer,
+                color = MaterialTheme.colorScheme.onSurface,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
@@ -221,7 +222,7 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
                 Text(
                     text = plant.scientificName,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
@@ -230,7 +231,7 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
                 Text(
                     text = it,
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onPrimaryContainer,
+                    color = MaterialTheme.colorScheme.onSurface,
                     maxLines = 1
                 )
             }

@@ -1,6 +1,8 @@
 package com.example.flowerworld.feature.main
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -9,7 +11,9 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.flowerworld.R
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppButton
+import com.example.flowerworld.ui.components.AppOutlinedButton
+import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
@@ -28,19 +32,19 @@ fun ReminderHintDialog(
         modifier = modifier,
         title = { Text(stringResource(R.string.reminder_hint_title)) },
         text = {
-            Column {
+            Column(verticalArrangement = Arrangement.spacedBy(Dimens.CardRowSpacing)) {
                 Text(
                     text = stringResource(R.string.reminder_hint_text),
                     style = MaterialTheme.typography.bodyMedium
                 )
-                AppTextButton(text = stringResource(R.string.reminder_hint_battery), onClick = onBatteryClick)
+                AppOutlinedButton(text = stringResource(R.string.reminder_hint_battery), onClick = onBatteryClick, modifier = Modifier.fillMaxWidth())
                 if (onAutostartClick != null) {
-                    AppTextButton(text = stringResource(R.string.reminder_hint_autostart), onClick = onAutostartClick)
+                    AppOutlinedButton(text = stringResource(R.string.reminder_hint_autostart), onClick = onAutostartClick, modifier = Modifier.fillMaxWidth())
                 }
             }
         },
         confirmButton = {
-            AppTextButton(text = stringResource(R.string.reminder_hint_dismiss), onClick = onDismiss)
+            AppButton(text = stringResource(R.string.reminder_hint_dismiss), onClick = onDismiss)
         }
     )
 }

@@ -29,6 +29,8 @@
     <string name="back">Назад</string>
     <string name="choose_photo">Обрати фото</string>
     <string name="change_photo">Змінити фото</string>
+    <string name="section_about_plant">Про рослину</string>
+    <string name="section_diseases">Хвороби</string>
     <string name="field_title">Назва</string>
     <string name="field_notes">Нотатки</string>
     <string name="field_name">Імʼя</string>

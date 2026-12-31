@@ -22,7 +22,7 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.ui.appLanguageCode
-import com.example.flowerworld.ui.components.AppTextButton
+import com.example.flowerworld.ui.components.AppOutlinedButton
 import com.example.flowerworld.ui.components.AppTextField
 
 /** A dialog to pick a plant guide entry by name; calls [onPicked] with the chosen one. */
@@ -64,7 +64,6 @@ fun SpeciesPickerDialog(
                 }
             }
         },
-        confirmButton = {},
-        dismissButton = { AppTextButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
+        confirmButton = { AppOutlinedButton(text = stringResource(R.string.cancel), onClick = onDismiss) }
     )
 }

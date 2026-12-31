@@ -1,7 +1,9 @@
 package com.example.flowerworld.ui.theme
 
 import android.os.Build
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
@@ -36,27 +38,39 @@ private val DarkColorScheme = darkColorScheme(
 
 private val LightColorScheme = lightColorScheme(
     primary = HunterGreen,
-    onPrimary = Timberwolf,
-    primaryContainer = Sage,
-    onPrimaryContainer = BrunswickGreen,
+    onPrimary = White,
+    primaryContainer = Mist,
+    onPrimaryContainer = HunterGreen,
     secondary = FernGreen,
-    onSecondary = Timberwolf,
+    onSecondary = White,
+    secondaryContainer = Mist,
+    onSecondaryContainer = HunterGreen,
     tertiary = BrunswickGreen,
-    onTertiary = Timberwolf,
-    background = Timberwolf,
+    onTertiary = White,
+    tertiaryContainer = Mist,
+    onTertiaryContainer = HunterGreen,
+    background = White,
     onBackground = TextPrimary,
-    surface = Timberwolf,
+    surface = White,
     onSurface = TextPrimary,
-    surfaceVariant = TimberwolfDark,
+    surfaceVariant = Mist,
     onSurfaceVariant = TextSecondary,
     // menus, dialogs and fields inside dialogs; without them Material falls back to its lilac defaults
-    surfaceContainer = TimberwolfLight,
-    surfaceContainerHigh = TimberwolfLight,
-    surfaceContainerHighest = TimberwolfDark,
-    outline = Sage,
-    outlineVariant = Sage,
+    surfaceContainer = White,
+    surfaceContainerHigh = White,
+    surfaceContainerHighest = Mist,
+    outline = BorderStrong,
+    outlineVariant = BorderLight,
     error = AlertDanger,
-    onError = Timberwolf
+    onError = White
+)
+
+private val AppShapes = Shapes(
+    extraSmall = RoundedCornerShape(Dimens.CornerSmall),
+    small = RoundedCornerShape(Dimens.CornerSmall),
+    medium = RoundedCornerShape(Dimens.CornerMedium),
+    large = RoundedCornerShape(Dimens.CornerLarge),
+    extraLarge = RoundedCornerShape(Dimens.CornerLarge)
 )
 
 @Composable
@@ -79,6 +93,7 @@ fun FlowerWorldTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
+        shapes = AppShapes,
         content = content
     )
 }
