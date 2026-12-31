@@ -14,6 +14,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.Plant
+import com.example.flowerworld.domain.model.PlantFilters
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.feature.graveyard.GraveyardViewer
 import com.example.flowerworld.feature.guide.GuideViewer
@@ -51,6 +52,8 @@ fun MainScreen(
     MainContent(
         state = state,
         onFooterSelect = viewModel::onFooterSelect,
+        onFiltersChange = viewModel::onFiltersChange,
+        onFilterPanelToggle = viewModel::onFilterPanelToggle,
         onAddPlantClick = onAddPlantClick,
         onPlantClick = onPlantClick,
         onSpeciesClick = onSpeciesClick,
@@ -68,6 +71,8 @@ fun MainScreen(
 private fun MainContent(
     state: MainUiState,
     onFooterSelect: (FooterTab) -> Unit,
+    onFiltersChange: (PlantFilters) -> Unit,
+    onFilterPanelToggle: () -> Unit,
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
@@ -90,6 +95,12 @@ private fun MainContent(
         if (!state.isLoading) when (state.selectedTab) {
             FooterTab.Plants -> PlantViewer(
                 plants = state.plants,
+                hasPlants = state.hasPlants,
+                filters = state.filters,
+                species = state.plantSpecies,
+                isFilterPanelOpen = state.isFilterPanelOpen,
+                onFiltersChange = onFiltersChange,
+                onFilterPanelToggle = onFilterPanelToggle,
                 onAddPlantClick = onAddPlantClick,
                 onPlantClick = onPlantClick,
                 onWaterPlant = onWaterPlant,
@@ -135,8 +146,10 @@ private fun MainContent(
 private fun MainContentPreview() {
     FlowerWorldTheme {
         MainContent(
-            state = MainUiState(plants = TestPlants),
+            state = MainUiState(plants = TestPlants, hasPlants = true),
             onFooterSelect = {},
+            onFiltersChange = {},
+            onFilterPanelToggle = {},
             onAddPlantClick = {},
             onPlantClick = {},
             onSpeciesClick = {},

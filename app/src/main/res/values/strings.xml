@@ -30,6 +30,7 @@
     <string name="field_title">Title</string>
     <string name="field_notes">Notes</string>
     <string name="field_name">Name</string>
+    <string name="field_name_optional">Name (optional)</string>
     <string name="field_watering_interval">Watering interval</string>
     <string name="unit_days">Days</string>
     <string name="unit_hours">Hours</string>
@@ -47,6 +48,18 @@
     <string name="info_next_watering">Next watering</string>
     <string name="plant_not_found">Plant not found</string>
     <string name="plants_header">Your plants</string>
+    <string name="filters_show">Filters and sorting</string>
+    <string name="filters_hide">Hide the filters</string>
+    <string name="filters_reset">Reset filters</string>
+    <string name="filter_species">Species</string>
+    <string name="filter_watered">Watered</string>
+    <string name="filter_not_watered">Not watered</string>
+    <string name="filter_toxic">Toxic</string>
+    <string name="filter_not_toxic">Not toxic</string>
+    <string name="filter_toxic_note">From the plant guide. Plants without a species or without enough data are not shown.</string>
+    <string name="sort_label">Sort by</string>
+    <string name="sort_next_watering">Days to watering</string>
+    <string name="sort_title">Title</string>
     <string name="mark_dead">Dead</string>
     <string name="reminder_hint_title">Keep reminders reliable</string>
     <string name="reminder_hint_text">Some phones stop apps in the background, so watering reminders may arrive late or not at all. Exclude FlowerWorld from battery optimization and allow it to autostart.</string>

@@ -34,6 +34,7 @@
     <string name="field_title">Nazwa</string>
     <string name="field_notes">Notatki</string>
     <string name="field_name">Imię</string>
+    <string name="field_name_optional">Imię (opcjonalnie)</string>
     <string name="field_watering_interval">Odstęp między podlewaniami</string>
     <string name="unit_days">Dni</string>
     <string name="unit_hours">Godziny</string>
@@ -51,6 +52,18 @@
     <string name="info_next_watering">Następne podlewanie</string>
     <string name="plant_not_found">Nie znaleziono rośliny</string>
     <string name="plants_header">Twoje rośliny</string>
+    <string name="filters_show">Filtry i sortowanie</string>
+    <string name="filters_hide">Ukryj filtry</string>
+    <string name="filters_reset">Wyczyść filtry</string>
+    <string name="filter_species">Gatunek</string>
+    <string name="filter_watered">Podlane</string>
+    <string name="filter_not_watered">Niepodlane</string>
+    <string name="filter_toxic">Trujące</string>
+    <string name="filter_not_toxic">Nietrujące</string>
+    <string name="filter_toxic_note">Według przewodnika. Rośliny bez gatunku lub bez dokładnych danych nie są pokazane.</string>
+    <string name="sort_label">Sortowanie</string>
+    <string name="sort_next_watering">Dni do podlania</string>
+    <string name="sort_title">Nazwa</string>
     <string name="mark_dead">Martwa</string>
     <string name="reminder_hint_title">Niezawodne przypomnienia</string>
     <string name="reminder_hint_text">Niektóre telefony wyłączają aplikacje w tle, przez co przypomnienia o podlewaniu mogą się spóźniać lub nie przychodzić. Wyłącz dla FlowerWorld optymalizację baterii i zezwól na autostart.</string>

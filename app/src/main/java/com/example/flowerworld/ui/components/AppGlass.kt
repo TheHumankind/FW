@@ -80,6 +80,17 @@ fun Modifier.floatingGlass(shape: Shape): Modifier =
         .glass()
         .border(appBorder(), shape)
 
+/**
+ * A solid white panel or button that floats over the content. For what has to stay readable over anything, and for
+ * what is a part of the content of an [AppGlassScreen]: glass cannot blur the content it belongs to.
+ */
+@Composable
+fun Modifier.floatingSurface(shape: Shape): Modifier =
+    shadow(GlassElevation, shape)
+        .background(MaterialTheme.colorScheme.surface, shape)
+        .border(appBorder(), shape)
+        .clip(shape)
+
 /** The thin border of cards and glass panels. */
 @Composable
 internal fun appBorder(): BorderStroke = BorderStroke(Dimens.BorderWidth, MaterialTheme.colorScheme.outlineVariant)

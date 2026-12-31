@@ -50,7 +50,7 @@ fun EditPlantFieldDialog(
     var unit by rememberSaveable(field) { mutableStateOf(initialUnit) }
     val label = stringResource(
         when (field) {
-            PlantField.Name -> R.string.field_name
+            PlantField.Name -> R.string.field_name_optional
             PlantField.Title -> R.string.field_title
             PlantField.Notes -> R.string.field_notes
             PlantField.WateringInterval -> R.string.field_watering_interval

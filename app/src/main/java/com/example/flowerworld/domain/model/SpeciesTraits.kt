@@ -164,7 +164,7 @@ enum class RepottingNote(override val code: String) : CodedTrait {
     AfterFrost("after_frost"),
 }
 
-/** How harmful a species is. [NotListed]: only one source, and it mentions no harm; too little to call the plant safe. */
+/** How harmful a species is. [NotListed]: only one source, and it mentions no harm; too little to call the plant safe. From the least to the most harmful. */
 enum class ToxicityLevel(override val code: String) : CodedTrait {
     Safe("safe"),
     NotListed("not_listed"),

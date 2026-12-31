@@ -136,8 +136,7 @@ private fun AddPlantContent(
             AppTextField(
                 value = state.name,
                 onValueChange = onNameChange,
-                label = stringResource(R.string.field_name),
-                errorText = state.nameError?.message(),
+                label = stringResource(R.string.field_name_optional),
                 modifier = Modifier.fillMaxWidth()
             )
         }

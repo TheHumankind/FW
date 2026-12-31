@@ -73,7 +73,8 @@ fun SickPlantCard(
             plant = plant,
             heading = heading,
             middleText = plant.illness?.let { capitalized(it.disease.nameRes) },
-            bottomText = wateringText(plant, timeUnit)
+            bottomText = wateringText(plant, timeUnit),
+            onWateredClick = onWateredClick
         )
     }
 }

@@ -72,6 +72,15 @@ class DomainModelTest {
     }
 
     @Test
+    fun plantWithoutPersonalNameIsHeadedByItsTitle() {
+        val plant = Plant(id = "1", title = "Monstera", notes = "", name = "Bob", wateringIntervalHours = 24, photos = emptyList())
+
+        assertEquals("Bob", plant.headingText(PlantHeading.Name))
+        assertEquals("Monstera", plant.headingText(PlantHeading.Title))
+        assertEquals("Monstera", plant.copy(name = "").headingText(PlantHeading.Name))
+    }
+
+    @Test
     fun suggestedWateringIsTheMiddleOfTheSeasonRange() {
         val watering = TestSpecies.watering.copy(days = mapOf(Season.Summer to 3..7, Season.Autumn to 10..14))
 

@@ -38,6 +38,7 @@ import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Illness
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
+import com.example.flowerworld.domain.model.PlantHeading
 import com.example.flowerworld.domain.model.PlantPhoto
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
@@ -240,7 +241,7 @@ private fun PlantDetails(
             AppPhotoPager(
                 photoPaths = photos.map { it.path },
                 pagerState = pagerState,
-                contentDescription = plant.name,
+                contentDescription = plant.headingText(PlantHeading.Name),
                 placeholder = Icons.Filled.Eco,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -293,7 +294,7 @@ private fun PlantDetails(
 private fun AboutSection(plant: Plant, onEditRequest: (PlantField) -> Unit) {
     AppSection(title = stringResource(R.string.section_about_plant)) {
         AppCard(contentPadding = RowPadding, spacing = 0.dp) {
-            AppInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
+            AppInfoRow(stringResource(R.string.field_name), plant.name.ifBlank { EmptyValue }) { onEditRequest(PlantField.Name) }
             AppRowDivider()
             AppInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
             plant.diedAt?.let {

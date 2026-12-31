@@ -149,7 +149,7 @@ class PlantInfoViewModel(
         var notes = plant.notes
         var hours = plant.wateringIntervalHours
         val error: FieldError? = when (field) {
-            PlantField.Name -> FieldError.Required.takeIf { value.isEmpty() }.also { name = value }
+            PlantField.Name -> null.also { name = value }
             PlantField.Title -> FieldError.Required.takeIf { value.isEmpty() }.also { title = value }
             PlantField.Notes -> null.also { notes = value }
             PlantField.WateringInterval -> {

@@ -10,7 +10,7 @@ import java.util.concurrent.TimeUnit
  * @property id string UUID, generated on the client.
  * @property title species or kind of the plant, e.g. "Monstera deliciosa".
  * @property notes free-form notes about the plant.
- * @property name the user's personal name for this plant, e.g. "Bob".
+ * @property name the user's personal name for this plant, e.g. "Bob"; empty if the user gave none.
  * @property wateringIntervalHours hours between waterings, set by the user per plant.
  * @property photos photo history, in any order (see [photosNewestFirst]); empty if there are none.
  * @property lastWateredAt epoch millis of the last watering; for a new plant, the time it was added.
@@ -40,11 +40,15 @@ data class Plant(
     /** The photos, the most recent first. */
     val photosNewestFirst: List<PlantPhoto> get() = photos.sortedByDescending { it.takenAt }
 
-    /** The text a card shows as the plant's heading: its title (species) or its personal name. */
+    /** The text a card shows as the plant's heading: its title (species) or its personal name, if it has one. */
     fun headingText(heading: PlantHeading): String = when (heading) {
         PlantHeading.Title -> title
-        PlantHeading.Name -> name
+        PlantHeading.Name -> name.ifBlank { title }
     }
+
+    /** True while more than half of the time between two waterings is left. */
+    fun isFreshlyWatered(nowMillis: Long): Boolean =
+        (nextWateringAt - nowMillis) * 2 > TimeUnit.HOURS.toMillis(wateringIntervalHours.toLong())
 
     /** True when the plant has to be watered already. */
     fun isWateringDue(nowMillis: Long): Boolean = nextWateringAt <= nowMillis

@@ -36,6 +36,9 @@ enum class FooterTab(val icon: ImageVector, @param:StringRes val label: Int) {
     Settings(Icons.Filled.Settings, R.string.footer_settings)
 }
 
+/** Free space above and below the footer; it is a part of the height of the footer. */
+val FooterMargin = 8.dp
+
 private val ButtonSize = 48.dp
 private val IconSize = 26.dp
 private val SelectedIconSize = 34.dp
@@ -53,7 +56,7 @@ fun AppFooter(
     Row(
         modifier = modifier
             .navigationBarsPadding()
-            .padding(horizontal = Dimens.ListPadding, vertical = 8.dp)
+            .padding(horizontal = Dimens.ListPadding, vertical = FooterMargin)
             .fillMaxWidth()
             .floatingGlass(MaterialTheme.shapes.large)
             .padding(horizontal = Dimens.CardPadding, vertical = 4.dp)

@@ -34,6 +34,7 @@
     <string name="field_title">Назва</string>
     <string name="field_notes">Нотатки</string>
     <string name="field_name">Імʼя</string>
+    <string name="field_name_optional">Імʼя (необовʼязково)</string>
     <string name="field_watering_interval">Інтервал поливу</string>
     <string name="unit_days">Дні</string>
     <string name="unit_hours">Години</string>
@@ -51,6 +52,18 @@
     <string name="info_next_watering">Наступний полив</string>
     <string name="plant_not_found">Рослину не знайдено</string>
     <string name="plants_header">Ваші рослини</string>
+    <string name="filters_show">Фільтри та сортування</string>
+    <string name="filters_hide">Сховати фільтри</string>
+    <string name="filters_reset">Скинути фільтри</string>
+    <string name="filter_species">Вид</string>
+    <string name="filter_watered">Политі</string>
+    <string name="filter_not_watered">Не политі</string>
+    <string name="filter_toxic">Отруйні</string>
+    <string name="filter_not_toxic">Не отруйні</string>
+    <string name="filter_toxic_note">За даними довідника. Рослини без виду або без точних даних не показано.</string>
+    <string name="sort_label">Сортування</string>
+    <string name="sort_next_watering">Дні до поливу</string>
+    <string name="sort_title">Назва</string>
     <string name="mark_dead">Мертва</string>
     <string name="reminder_hint_title">Надійні нагадування</string>
     <string name="reminder_hint_text">Деякі телефони зупиняють застосунки у фоні, тому нагадування про полив можуть запізнюватися або не надходити. Виключіть FlowerWorld з оптимізації батареї та дозвольте автозапуск.</string>

@@ -135,6 +135,20 @@ data class SpeciesToxicity(
 ) {
     val isDangerousForPeople: Boolean get() = adults == ToxicityLevel.Dangerous || children == ToxicityLevel.Dangerous
     val isDangerousForAnimals: Boolean get() = animals == ToxicityLevel.Dangerous
+
+    /**
+     * True when the species harms people or animals at least mildly, false when it is known to be safe for all of them,
+     * null when the sources are not enough to tell.
+     */
+    val isToxic: Boolean?
+        get() {
+            val levels = listOf(adults, children, animals)
+            return when {
+                levels.any { it != null && it >= ToxicityLevel.Mild } -> true
+                levels.all { it == ToxicityLevel.Safe } -> false
+                else -> null
+            }
+        }
 }
 
 /** Narrows a catalog search; null / false means "any". */

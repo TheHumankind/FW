@@ -34,7 +34,6 @@ data class AddPlantUiState(
     val filledTitle: String = "",
     val filledInterval: String = "",
     val titleError: FieldError? = null,
-    val nameError: FieldError? = null,
     val intervalError: FieldError? = null,
     val isSaving: Boolean = false,
     val saveFailed: Boolean = false,
@@ -90,7 +89,7 @@ class AddPlantViewModel(
 
     fun onNotesChange(value: String) = updateState { copy(notes = value) }
 
-    fun onNameChange(value: String) = updateState { copy(name = value, nameError = null) }
+    fun onNameChange(value: String) = updateState { copy(name = value) }
 
     fun onWateringIntervalChange(value: String) =
         updateState { copy(wateringInterval = value, intervalError = null) }
@@ -116,15 +115,14 @@ class AddPlantViewModel(
         val title = state.title.trim()
         val name = state.name.trim()
         val titleError = FieldError.Required.takeIf { title.isEmpty() }
-        val nameError = FieldError.Required.takeIf { name.isEmpty() }
         val interval = parseIntervalHours(state.wateringInterval, state.intervalUnit)
         val intervalError = when {
             state.wateringInterval.isBlank() -> FieldError.Required
             interval == null -> FieldError.InvalidNumber
             else -> null
         }
-        if (titleError != null || nameError != null || intervalError != null || interval == null) {
-            updateState { copy(titleError = titleError, nameError = nameError, intervalError = intervalError) }
+        if (titleError != null || intervalError != null || interval == null) {
+            updateState { copy(titleError = titleError, intervalError = intervalError) }
             return
         }
 

@@ -23,7 +23,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
  * Card of a healthy plant: the latest photo, the name and the time left until the next watering.
- * Tap opens the plant, long press opens a menu with "Watered", "Sick" and "Dead" under the finger.
+ * Tap opens the plant, the water drop button marks it as watered, long press opens a menu with "Watered", "Sick" and "Dead" under the finger.
  */
 @Composable
 fun PlantCard(
@@ -64,7 +64,12 @@ fun PlantCard(
             )
         }
     ) {
-        PlantCardBody(plant = plant, heading = heading, bottomText = wateringText(plant, timeUnit))
+        PlantCardBody(
+            plant = plant,
+            heading = heading,
+            bottomText = wateringText(plant, timeUnit),
+            onWateredClick = onWateredClick
+        )
     }
 }
 
