@@ -24,7 +24,7 @@
         <item quantity="many">%1$d godzin</item>
         <item quantity="other">%1$d godziny</item>
     </plurals>
-    <string name="next_watering_in">Do następnego podlewania: %1$s</string>
+    <string name="next_watering_in">Do podlewania: %1$s</string>
     <string name="next_watering_overdue">Podlewanie jest spóźnione</string>
     <string name="back">Wstecz</string>
     <string name="choose_photo">Wybierz zdjęcie</string>

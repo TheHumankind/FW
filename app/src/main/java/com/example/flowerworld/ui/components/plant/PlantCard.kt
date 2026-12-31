@@ -79,7 +79,7 @@ internal fun wateringText(plant: Plant, timeUnit: IntervalUnit): AnnotatedString
     }
 }
 
-/** "9 hours until next watering" (or days) with only the time ("9 hours") in bold. */
+/** "9 hours until watering" (or days) with only the time ("9 hours") in bold. */
 @Composable
 private fun nextWateringText(count: Int, unit: IntervalUnit): AnnotatedString {
     val duration = unit.countText(count)

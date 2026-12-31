@@ -24,7 +24,7 @@
         <item quantity="many">%1$d часов</item>
         <item quantity="other">%1$d часа</item>
     </plurals>
-    <string name="next_watering_in">До следующего полива: %1$s</string>
+    <string name="next_watering_in">До полива: %1$s</string>
     <string name="next_watering_overdue">Полив просрочен</string>
     <string name="back">Назад</string>
     <string name="choose_photo">Выбрать фото</string>

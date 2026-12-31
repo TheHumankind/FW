@@ -22,6 +22,14 @@ private val DarkColorScheme = darkColorScheme(
     onBackground = Timberwolf,
     surface = BrunswickGreen,
     onSurface = Timberwolf,
+    surfaceVariant = BrunswickGreenLight,
+    onSurfaceVariant = Sage,
+    // menus, dialogs and fields inside dialogs; without them Material falls back to its lilac defaults
+    surfaceContainer = HunterGreen,
+    surfaceContainerHigh = HunterGreen,
+    surfaceContainerHighest = BrunswickGreenLight,
+    outline = FernGreen,
+    outlineVariant = FernGreen,
     error = AlertDanger,
     onError = Timberwolf
 )
@@ -39,6 +47,14 @@ private val LightColorScheme = lightColorScheme(
     onBackground = TextPrimary,
     surface = Timberwolf,
     onSurface = TextPrimary,
+    surfaceVariant = TimberwolfDark,
+    onSurfaceVariant = TextSecondary,
+    // menus, dialogs and fields inside dialogs; without them Material falls back to its lilac defaults
+    surfaceContainer = TimberwolfLight,
+    surfaceContainerHigh = TimberwolfLight,
+    surfaceContainerHighest = TimberwolfDark,
+    outline = Sage,
+    outlineVariant = Sage,
     error = AlertDanger,
     onError = Timberwolf
 )
