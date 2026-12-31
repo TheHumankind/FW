@@ -2,12 +2,10 @@ package com.example.flowerworld.feature.addplant
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
@@ -18,7 +16,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
-import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -27,13 +24,12 @@ import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.ui.FieldError
 import com.example.flowerworld.ui.components.AppButton
-import com.example.flowerworld.ui.components.AppDropdown
+import com.example.flowerworld.ui.components.AppIntervalField
 import com.example.flowerworld.ui.components.AppPhotoPicker
 import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTextField
 import com.example.flowerworld.ui.components.AppTopBar
 import com.example.flowerworld.ui.components.rememberPhotoPicker
-import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.message
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -110,25 +106,14 @@ private fun AddPlantContent(
                 errorText = state.nameError?.message(),
                 modifier = Modifier.fillMaxWidth()
             )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                AppTextField(
-                    value = state.wateringInterval,
-                    onValueChange = onWateringIntervalChange,
-                    label = stringResource(R.string.field_watering_interval),
-                    keyboardType = KeyboardType.Number,
-                    errorText = state.intervalError?.message(),
-                    modifier = Modifier.weight(1f)
-                )
-                AppDropdown(
-                    items = IntervalUnit.entries,
-                    selected = state.intervalUnit,
-                    onSelect = onIntervalUnitChange,
-                    label = null,
-                    itemLabel = { stringResource(it.nameRes) },
-                    // the text field starts half a label lower than a field without one
-                    modifier = Modifier.padding(top = 8.dp).width(UnitFieldWidth)
-                )
-            }
+            AppIntervalField(
+                value = state.wateringInterval,
+                onValueChange = onWateringIntervalChange,
+                unit = state.intervalUnit,
+                onUnitChange = onIntervalUnitChange,
+                label = stringResource(R.string.field_watering_interval),
+                errorText = state.intervalError?.message()
+            )
             AppTextField(
                 value = state.notes,
                 onValueChange = onNotesChange,
@@ -149,8 +134,6 @@ private fun AddPlantContent(
         )
     }
 }
-
-private val UnitFieldWidth = 116.dp
 
 @Preview(showBackground = true)
 @Composable

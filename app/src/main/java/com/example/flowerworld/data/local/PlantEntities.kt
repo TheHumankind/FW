@@ -30,7 +30,7 @@ data class PlantEntity(
     val sickSince: Long? = null,
     val createdAt: Long,
     val updatedAt: Long,
-    val isDeleted: Boolean = false,
+    val isDeleted: Boolean = false
 )
 
 /** One photo of a plant, added at [takenAt] (epoch millis). A deleted photo stays as a row until the server knows about it. */
@@ -41,10 +41,10 @@ data class PlantEntity(
             entity = PlantEntity::class,
             parentColumns = ["id"],
             childColumns = ["plantId"],
-            onDelete = ForeignKey.CASCADE,
-        ),
+            onDelete = ForeignKey.CASCADE
+        )
     ],
-    indices = [Index("plantId")],
+    indices = [Index("plantId")]
 )
 data class PlantPhotoEntity(
     @PrimaryKey val id: String,
@@ -52,12 +52,12 @@ data class PlantPhotoEntity(
     val takenAt: Long,
     val path: String,
     val updatedAt: Long,
-    val isDeleted: Boolean = false,
+    val isDeleted: Boolean = false
 )
 
 /** A plant together with all its photo rows, loaded in one query. */
 data class PlantWithPhotos(
     @Embedded val plant: PlantEntity,
     @Relation(parentColumn = "id", entityColumn = "plantId")
-    val photos: List<PlantPhotoEntity>,
+    val photos: List<PlantPhotoEntity>
 )

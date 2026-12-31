@@ -8,17 +8,13 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Close
-import androidx.compose.material3.FilterChip
-import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -39,6 +35,7 @@ import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Symptom
 import com.example.flowerworld.domain.model.symptoms
+import com.example.flowerworld.ui.components.AppFilterChip
 import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTextField
 import com.example.flowerworld.ui.components.AppTopBar
@@ -139,37 +136,17 @@ private fun SymptomChips(
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         items(selected.toList(), key = { it.name }) { symptom ->
-            SymptomChip(symptom = symptom, selected = true, onClick = { onRemove(symptom) })
+            AppFilterChip(
+                text = stringResource(symptom.nameRes),
+                selected = true,
+                onClick = { onRemove(symptom) },
+                trailingIcon = Icons.Filled.Close
+            )
         }
         items(suggested, key = { it.name }) { symptom ->
-            SymptomChip(symptom = symptom, selected = false, onClick = { onSelect(symptom) })
+            AppFilterChip(text = stringResource(symptom.nameRes), selected = false, onClick = { onSelect(symptom) })
         }
     }
-}
-
-@Composable
-private fun SymptomChip(symptom: Symptom, selected: Boolean, onClick: () -> Unit) {
-    FilterChip(
-        selected = selected,
-        onClick = onClick,
-        label = { Text(stringResource(symptom.nameRes)) },
-        trailingIcon = if (selected) {
-            {
-                Icon(
-                    imageVector = Icons.Filled.Close,
-                    contentDescription = null,
-                    modifier = Modifier.size(FilterChipDefaults.IconSize)
-                )
-            }
-        } else {
-            null
-        },
-        colors = FilterChipDefaults.filterChipColors(
-            selectedContainerColor = MaterialTheme.colorScheme.primary,
-            selectedLabelColor = MaterialTheme.colorScheme.onPrimary,
-            selectedTrailingIconColor = MaterialTheme.colorScheme.onPrimary
-        )
-    )
 }
 
 /** Name of the disease with its symptoms underneath, so the user can compare them with the plant. */

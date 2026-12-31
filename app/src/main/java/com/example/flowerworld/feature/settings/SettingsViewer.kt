@@ -26,7 +26,7 @@ import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalTime
 
-/** App settings: the language of the app. */
+/** App settings: how the plant cards look, the language and the time of the daily reminder. */
 @Composable
 fun SettingsViewer(
     modifier: Modifier = Modifier,
@@ -102,7 +102,8 @@ private fun SettingsContent(
 @Composable
 private fun SettingsContentPreview() {
     FlowerWorldTheme {
-        SettingsContent(state = SettingsUiState.Success(AppLanguage.English, IntervalUnit.Days, PlantHeading.Title, LocalTime.of(9, 0)),
+        SettingsContent(
+            state = SettingsUiState.Success(AppLanguage.English, IntervalUnit.Days, PlantHeading.Title, LocalTime.of(9, 0)),
             onLanguageSelect = {},
             onCardTimeUnitSelect = {},
             onCardHeadingSelect = {},

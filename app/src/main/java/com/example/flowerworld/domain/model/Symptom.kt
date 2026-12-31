@@ -115,7 +115,7 @@ val DiseaseSymptoms: Map<Disease, Set<Symptom>> = linkedMapOf(
     Disease.RiceBlast to setOf(Symptom.BrownSpots),
     Disease.DollarSpot to setOf(Symptom.YellowSpots),
     Disease.RedThread to setOf(Symptom.RedSpots),
-    Disease.SnowMold to setOf(Symptom.WhiteCoating, Symptom.GreyCoating),
+    Disease.SnowMold to setOf(Symptom.WhiteCoating, Symptom.GreyCoating)
 )
 
 /** Typical symptoms of this disease; empty when they are not known. */

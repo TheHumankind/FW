@@ -48,7 +48,12 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - A single `app` module until there is a reason to split it.
 - Packages: `domain/` (models, repository and storage interfaces, use cases; no Android types), `data/` (implementations: repositories, file storage, fake data), `di/` (manual `AppContainer`, ViewModel factories), `feature/<name>/`, `ui/components`, `navigation/`.
 - Navigation: Navigation Compose with string routes (`navigation/AppNavigation.kt`); every route has its own ViewModels.
-- ViewModels get dependencies from `AppContainer` through `containerViewModelFactory` (see `MainViewModel.Factory`); `FlowerWorldApp` owns the container.
+- ViewModels get dependencies from `AppContainer` through `containerViewModelFactory`, the only way to build one (`createSavedStateHandle()` works inside it for navigation arguments, see `DiagnosisViewModel.Factory`); `FlowerWorldApp` owns the container.
+- UI state: a ViewModel that owns its state extends `UiStateViewModel`; one that derives it from repository flows ends with `stateInViewModel(this, initial)`. States are named `Loading` / `Success` / `NotFound` (no such entity) / `Error` (reading failed).
+- A screen is a stateful `XxxScreen`/`XxxViewer` that talks to the ViewModel plus a private stateless `XxxContent` with a preview. Parameters: data and event lambdas first (required), then `modifier`, then `viewModel`.
+- `ui` and `feature` never import `data` (only the fake previews data) and `domain` never knows codes of an external API.
+- Search in names goes through `normalizeForSearch` (`domain/model/SearchText.kt`); lengths of days come from `IntervalUnit`, the current season from `Season.current()`.
+- Formatting: no trailing comma before a closing bracket, no unused imports.
 - Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at 09:00; `ReminderReceiver` shows one summary notification "to water today / overdue / sick, need care" (`DailySummary`) and re-arms the next day; `BootReceiver`). `FlowerWorldApp` keeps alarms in sync with the database.
 - Online plant search (currently hidden): `feature/onlinesearch/` over `OnlineCatalogRepository`; `data/remote/TreflePlantCatalog` (Trefle API, CC-BY-4.0, free token `TREFLE_TOKEN` in `local.properties`/gradle properties -> `BuildConfig`, never committed). Picking a result opens add-plant with the title prefilled. Attribution "Data: Trefle.io (CC-BY-4.0)" must stay on the screen.
 - Settings and one-time flags live behind `SettingsRepository` (`PrefsSettingsRepository`, SharedPreferences for now; move to DataStore when real settings arrive).
@@ -56,7 +61,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Plants live behind `PlantRepository`; `RoomPlantRepository` stores them in Room (`data/local/`: entities `plants` + `plant_photos`, DAO, mappers; sync fields `createdAt`/`updatedAt`/`isDeleted`). The database starts empty; `TestPlants` is only for previews.
 - Room schemas are exported to `app/schemas/` (commit them). Changing an entity needs a new database version and a migration.
 - Theme, colors, fonts and spacing live in `ui/theme`; strings live in `strings.xml`.
-- `ui/components` holds the generic `App*` building blocks, `ui/components/plant` the plant cards, `ui/labels` the `nameRes`/label mappers of domain enums (one place, one import: `ui.labels.nameRes`), `ui/AppLanguageContext.kt` the in-app language switch and `appLanguageCode()`.
+- `ui/components` holds the generic `App*` building blocks (every shared one has the prefix; e.g. `AppMenuBox` for a long-press menu, `AppIntervalField`, `AppFilterChip`), `ui/components/plant` the plant cards, `ui/labels` the `nameRes`/label mappers of domain enums (one place, one import: `ui.labels.nameRes`), `ui/AppLanguageContext.kt` the in-app language switch (`Context.withLanguage` outside Compose) and `appLanguageCode()`.
 - Disease guide: `Disease.guide` (`ui/labels/DiseaseGuide.kt`) gives the texts of a disease page, null for diseases without one; the texts are in `strings_diseases.xml` of every language. The species page links to `DiseaseScreen`. Only the 12 most common diseases of houseplants are covered.
 - Hospital: `Plant.illness` (disease + since) marks a sick plant; it stays in `PlantRepository.plants`, `MainViewModel` splits the list into tabs. `feature/hospital/` has the tab and the diagnosis screen (search by disease name or symptom, `DiseaseSearch`). What can be diagnosed, in which order, and with which symptoms is `DiseaseSymptoms` (`domain/model/Symptom.kt`): a new `Disease` needs an entry there. The database stores `Disease.code`.
 - Unit tests (JVM, no Android) are in `app/src/test`: `./gradlew testDebugUnitTest`. Pure logic (watering summary, seasons, interval parsing, guide parsing and suggested watering) is covered; keep new pure logic testable the same way.
@@ -72,7 +77,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - A screen that has state or logic gets its own ViewModel (one screen, one ViewModel, one `UiState`). A screen without logic (e.g. `WelcomeScreen`) does not need one.
 - Small components (`AppButton`, `AppTextField`, `AppPasswordField`, etc.) are "dumb": state comes in as parameters, events go out as lambdas. They have no ViewModel.
 - Global state does not live in a ViewModel or in global variables (`object` holding a `var` is forbidden). It lives in singleton repositories; screen ViewModels subscribe to them via `Flow`/`StateFlow`.
-  - User settings (theme, language, etc.): `DataStore` + `SettingsRepository`; applied from the top: a root ViewModel passes the values to `FlowerWorldTheme`.
+  - User settings (theme, language, etc.): `DataStore` + `SettingsRepository`; applied from the top: the `RootViewModel` passes the values to `FlowerWorldTheme`.
   - Current user and session: `SessionRepository` with `StateFlow<User?>`.
   - App data: Room as the single source of truth (local-first).
 - Repositories are created once per app. While there are few screens, use a manual `AppContainer`; pick a DI library (Koin or Hilt) when the first real shared state appears, and only on the user's command.

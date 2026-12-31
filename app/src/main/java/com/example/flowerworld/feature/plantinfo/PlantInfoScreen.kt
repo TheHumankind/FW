@@ -31,7 +31,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -50,26 +49,28 @@ import com.example.flowerworld.feature.guide.SpeciesPickerDialog
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCenteredMessage
 import com.example.flowerworld.ui.components.AppIconButton
+import com.example.flowerworld.ui.components.AppMenuBox
+import com.example.flowerworld.ui.components.AppMenuItem
+import com.example.flowerworld.ui.components.AppPhotoPager
 import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTextButton
-import com.example.flowerworld.ui.components.LongPressMenuBox
-import com.example.flowerworld.ui.components.MenuCardItem
-import com.example.flowerworld.ui.components.PhotoPager
 import com.example.flowerworld.ui.components.photoPageCount
 import com.example.flowerworld.ui.components.rememberPhotoPicker
 import com.example.flowerworld.ui.formatDate
 import com.example.flowerworld.ui.formatDateTime
 import com.example.flowerworld.ui.labels.capitalized
+import com.example.flowerworld.ui.labels.countText
 import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.guide
+import com.example.flowerworld.ui.labels.intervalText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
-import java.time.LocalDate
 
 private val PhotoHeight = 240.dp
 private val BackButtonSize = 36.dp
 private val BackButtonPadding = 16.dp
+private const val EmptyValue = "\u2014"
 
 /**
  * Everything known about one plant, as a column: the latest photo on top, then the details. [onSpeciesClick]
@@ -128,7 +129,7 @@ private fun PlantInfoContent(
         Box(modifier = Modifier.fillMaxSize()) {
             when (state) {
                 PlantInfoUiState.Loading -> Unit
-                PlantInfoUiState.Error -> AppCenteredMessage(text = stringResource(R.string.plant_not_found))
+                PlantInfoUiState.NotFound -> AppCenteredMessage(text = stringResource(R.string.plant_not_found))
                 is PlantInfoUiState.Success -> {
                     PlantDetails(
                         plant = state.plant,
@@ -211,9 +212,9 @@ private fun PlantDetails(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         // a long press on the photos offers to add a photo or to delete the one on screen
-        LongPressMenuBox(
+        AppMenuBox(
             menu = { dismiss ->
-                MenuCardItem(
+                AppMenuItem(
                     text = stringResource(R.string.add_photo),
                     onClick = {
                         dismiss()
@@ -221,7 +222,7 @@ private fun PlantDetails(
                     }
                 )
                 photos.getOrNull(pagerState.currentPage)?.let { photo ->
-                    MenuCardItem(
+                    AppMenuItem(
                         text = stringResource(R.string.delete_photo),
                         color = MaterialTheme.colorScheme.error,
                         onClick = {
@@ -232,7 +233,7 @@ private fun PlantDetails(
                 }
             }
         ) {
-            PhotoPager(
+            AppPhotoPager(
                 photoPaths = photos.map { it.path },
                 pagerState = pagerState,
                 contentDescription = plant.name,
@@ -288,7 +289,7 @@ private fun PlantFields(plant: Plant, onEditRequest: (PlantField) -> Unit) {
     }
     EditableInfoRow(
         stringResource(R.string.field_watering_interval),
-        wateringIntervalText(plant.wateringIntervalHours)
+        intervalText(plant.wateringIntervalHours)
     ) { onEditRequest(PlantField.WateringInterval) }
     InfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
     // a dead plant has no next watering, it has a date of death instead
@@ -305,16 +306,16 @@ private fun SpeciesRow(
     onChangeClick: () -> Unit,
     onUnlinkClick: () -> Unit
 ) {
-    LongPressMenuBox(
+    AppMenuBox(
         menu = { dismiss ->
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.guide_change),
                 onClick = {
                     dismiss()
                     onChangeClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.guide_unlink),
                 onClick = {
                     dismiss()
@@ -359,7 +360,7 @@ private fun LinkInfoRow(label: String, value: String, modifier: Modifier = Modif
 /** How often the guide says to water in this season, with a button to use it when the plant's interval differs. */
 @Composable
 private fun RecommendedWatering(plant: Plant, species: PlantSpecies, onUseClick: () -> Unit) {
-    val season = Season.of(LocalDate.now().month)
+    val season = Season.current()
     val recommended = species.watering.days[season]
     val suggested = species.watering.suggestedDays(season)
     InfoRow(
@@ -369,14 +370,14 @@ private fun RecommendedWatering(plant: Plant, species: PlantSpecies, onUseClick:
     // any interval inside the recommended range is fine; in a season without watering there is nothing to set
     if (recommended != null && suggested != null && !recommended.fits(plant.wateringIntervalHours)) {
         AppTextButton(
-            text = stringResource(R.string.guide_use_recommended, pluralStringResource(R.plurals.days_count, suggested, suggested)),
+            text = stringResource(R.string.guide_use_recommended, IntervalUnit.Days.countText(suggested)),
             onClick = onUseClick
         )
     }
 }
 
 /** True when an interval of [hours] lies in this range of days. */
-private fun IntRange.fits(hours: Int): Boolean = hours in first * HoursInDay..last * HoursInDay
+private fun IntRange.fits(hours: Int): Boolean = hours in first * IntervalUnit.Days.hours..last * IntervalUnit.Days.hours
 
 @Composable
 private fun DeletePhotoDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
@@ -392,9 +393,9 @@ private fun DeletePhotoDialog(onConfirm: () -> Unit, onDismiss: () -> Unit) {
 /** An [InfoRow] whose long press opens a small menu with "Edit"; [onEditClick] opens the editor. */
 @Composable
 private fun EditableInfoRow(label: String, value: String, onEditClick: () -> Unit) {
-    LongPressMenuBox(
+    AppMenuBox(
         menu = { dismiss ->
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.edit),
                 onClick = {
                     dismiss()
@@ -406,8 +407,6 @@ private fun EditableInfoRow(label: String, value: String, onEditClick: () -> Uni
         InfoRow(label, value)
     }
 }
-
-private const val EmptyValue = "\u2014"
 
 /** A small label with its value underneath. */
 @Composable
@@ -421,7 +420,6 @@ private fun InfoRow(label: String, value: String) {
         Text(text = value, style = MaterialTheme.typography.bodyLarge)
     }
 }
-
 
 @Preview(showBackground = true)
 @Composable
@@ -446,14 +444,3 @@ private fun PlantInfoContentPreview() {
         )
     }
 }
-
-/** The interval in whole days when it is a multiple of 24 hours, otherwise in hours. */
-@Composable
-private fun wateringIntervalText(hours: Int): String =
-    if (hours % HoursInDay == 0) {
-        pluralStringResource(R.plurals.days_count, hours / HoursInDay, hours / HoursInDay)
-    } else {
-        pluralStringResource(R.plurals.hours_count, hours, hours)
-    }
-
-private const val HoursInDay = 24

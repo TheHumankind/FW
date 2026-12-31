@@ -23,7 +23,7 @@ import java.time.ZonedDateTime
 class ReminderScheduler(
     private val context: Context,
     private val settings: SettingsRepository,
-    private val clock: Clock = Clock.systemDefaultZone(),
+    private val clock: Clock = Clock.systemDefaultZone()
 ) {
     private val alarmManager = context.getSystemService<AlarmManager>()!!
 
@@ -56,6 +56,6 @@ class ReminderScheduler(
         context,
         0,
         Intent(context, ReminderReceiver::class.java).setAction(ReminderReceiver.ActionDaily),
-        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
     )
 }

@@ -23,7 +23,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
  * Without a photo it shows [placeholder] in the middle. Size, shape and background come from [modifier].
  */
 @Composable
-fun PhotoBox(
+fun AppPhotoBox(
     photoUri: String?,
     contentDescription: String?,
     placeholder: ImageVector,
@@ -50,9 +50,9 @@ fun PhotoBox(
 
 @Preview(showBackground = true)
 @Composable
-private fun PhotoBoxPreview() {
+private fun AppPhotoBoxPreview() {
     FlowerWorldTheme {
-        PhotoBox(
+        AppPhotoBox(
             photoUri = null,
             contentDescription = null,
             placeholder = Icons.Filled.Eco,

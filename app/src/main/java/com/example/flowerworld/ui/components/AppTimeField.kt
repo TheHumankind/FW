@@ -7,9 +7,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
@@ -24,11 +22,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.flowerworld.R
+import com.example.flowerworld.ui.formatTime
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalTime
-import java.time.format.DateTimeFormatter
-import java.time.format.FormatStyle
 
 /** A read-only field that shows a time of day and opens a clock dialog to change it. */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -47,18 +44,14 @@ fun AppTimeField(
     }
 
     OutlinedTextField(
-        value = time.format(DateTimeFormatter.ofLocalizedTime(FormatStyle.SHORT)),
+        value = formatTime(time),
         onValueChange = {},
         readOnly = true,
         singleLine = true,
         label = { Text(label) },
         interactionSource = interactionSource,
         shape = RoundedCornerShape(Dimens.ControlCornerRadius),
-        colors = OutlinedTextFieldDefaults.colors(
-            focusedBorderColor = MaterialTheme.colorScheme.primary,
-            unfocusedBorderColor = MaterialTheme.colorScheme.primaryContainer,
-            focusedLabelColor = MaterialTheme.colorScheme.primary
-        ),
+        colors = appFieldColors(),
         modifier = modifier.fillMaxWidth()
     )
 

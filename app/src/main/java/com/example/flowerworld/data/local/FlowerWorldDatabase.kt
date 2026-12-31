@@ -9,7 +9,7 @@ import androidx.sqlite.execSQL
 @Database(
     entities = [PlantEntity::class, PlantPhotoEntity::class],
     version = 6,
-    exportSchema = true,
+    exportSchema = true
 )
 abstract class FlowerWorldDatabase : RoomDatabase() {
     abstract fun plantDao(): PlantDao

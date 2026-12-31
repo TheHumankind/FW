@@ -3,9 +3,7 @@ package com.example.flowerworld.feature.addplant
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.flowerworld.di.appContainer
+import com.example.flowerworld.di.containerViewModelFactory
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.PlantDraft
 import com.example.flowerworld.domain.model.parseIntervalHours
@@ -100,8 +98,6 @@ class AddPlantViewModel(
         const val IntervalArg = "interval"
         const val SpeciesArg = "species"
 
-        val Factory = viewModelFactory {
-            initializer { AddPlantViewModel(appContainer.addPlantUseCase, createSavedStateHandle()) }
-        }
+        val Factory = containerViewModelFactory { AddPlantViewModel(it.addPlantUseCase, createSavedStateHandle()) }
     }
 }

@@ -23,7 +23,7 @@ sealed interface OnlineSearchResults {
     data class Success(
         val plants: List<CatalogPlant>,
         val hasMore: Boolean,
-        val isLoadingMore: Boolean = false,
+        val isLoadingMore: Boolean = false
     ) : OnlineSearchResults
     data class Error(val error: OnlineSearchError) : OnlineSearchResults
 }
@@ -31,7 +31,7 @@ sealed interface OnlineSearchResults {
 data class OnlineSearchUiState(
     val query: String = "",
     val filters: CatalogFilters = CatalogFilters(),
-    val results: OnlineSearchResults = OnlineSearchResults.Idle,
+    val results: OnlineSearchResults = OnlineSearchResults.Idle
 )
 
 class OnlineSearchViewModel(
@@ -96,6 +96,6 @@ class OnlineSearchViewModel(
     }
 
     companion object {
-        val Factory = containerViewModelFactory { OnlineSearchViewModel(it.onlineCatalog) }
+        val Factory = containerViewModelFactory { OnlineSearchViewModel(it.onlineCatalogRepository) }
     }
 }

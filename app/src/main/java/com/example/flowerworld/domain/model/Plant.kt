@@ -29,7 +29,7 @@ data class Plant(
     val lastWateredAt: Long = 0L,
     val diedAt: Long? = null,
     val speciesId: String? = null,
-    val illness: Illness? = null,
+    val illness: Illness? = null
 ) {
     /** Epoch millis when the plant needs its next watering. */
     val nextWateringAt: Long get() = lastWateredAt + TimeUnit.HOURS.toMillis(wateringIntervalHours.toLong())

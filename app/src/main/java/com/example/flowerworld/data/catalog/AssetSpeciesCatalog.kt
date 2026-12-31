@@ -4,6 +4,7 @@ import android.content.Context
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.SpeciesFilters
 import com.example.flowerworld.domain.model.ToxicityLevel
+import com.example.flowerworld.domain.model.normalizeForSearch
 import com.example.flowerworld.domain.repository.SpeciesCatalogRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
@@ -11,7 +12,6 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.json.JSONException
 import java.io.IOException
-import java.text.Normalizer
 
 /**
  * Reads the plant guide from `assets/plant_db.json` (care data) and `assets/plant_names.json`
@@ -23,16 +23,16 @@ class AssetSpeciesCatalog(private val context: Context) : SpeciesCatalogReposito
 
     /** A species with the text it is searched by, lower-cased and without accents. */
     private class Entry(val species: PlantSpecies) {
-        val searchText: String = normalize(
+        val searchText: String = normalizeForSearch(
             (listOf(species.name, species.id.replace('-', ' ')) + species.latinNames + species.names.values + species.aliases)
                 .joinToString(" ")
         )
         val nameTexts: List<String> =
-            (listOf(species.name) + species.latinNames + species.names.values + species.aliases).map(::normalize)
+            (listOf(species.name) + species.latinNames + species.names.values + species.aliases).map(::normalizeForSearch)
     }
 
     override suspend fun search(query: String, filters: SpeciesFilters): List<PlantSpecies> {
-        val words = normalize(query).split(' ').filter { it.isNotEmpty() }
+        val words = normalizeForSearch(query).split(' ').filter { it.isNotEmpty() }
         return load()
             .filter { entry ->
                 val species = entry.species
@@ -63,10 +63,4 @@ class AssetSpeciesCatalog(private val context: Context) : SpeciesCatalogReposito
     }
 
     private fun readAsset(name: String): String = context.assets.open(name).bufferedReader().use { it.readText() }
-
-    private companion object {
-        /** Lower case, accents and diacritics removed (so "ё" matches "е"), for forgiving search. */
-        fun normalize(text: String): String =
-            Normalizer.normalize(text.lowercase(), Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").trim()
-    }
 }

@@ -3,7 +3,7 @@ package com.example.flowerworld.feature.hospital
 import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.DiseaseSymptoms
 import com.example.flowerworld.domain.model.Symptom
-import java.text.Normalizer
+import com.example.flowerworld.domain.model.normalizeForSearch
 
 /**
  * What the search shows.
@@ -57,13 +57,11 @@ class DiseaseSearch(
         const val MinStemLength = 4
         const val MaxEndingLength = 3
 
-        val Diacritics = Regex("\\p{Mn}+")
         val Separators = Regex("[^\\p{L}\\p{N}]+")
 
         /** Lowercase words without diacritics, so "zolte" finds "żółte" and "желтые" finds "жёлтые". */
         fun words(text: String): List<String> =
-            Normalizer.normalize(text.lowercase().replace('ł', 'l'), Normalizer.Form.NFD)
-                .replace(Diacritics, "")
+            normalizeForSearch(text)
                 // an apostrophe is a part of the word: "в'янення"
                 .replace("'", "")
                 .replace("’", "")

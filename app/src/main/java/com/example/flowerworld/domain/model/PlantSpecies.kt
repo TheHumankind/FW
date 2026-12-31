@@ -35,7 +35,7 @@ data class PlantSpecies(
     val temperature: SpeciesTemperature,
     val size: SpeciesSize,
     val toxicity: SpeciesToxicity,
-    val difficulty: Difficulty,
+    val difficulty: Difficulty
 ) {
     /** The name in [languageCode] when the guide has one, otherwise the English name. */
     fun displayName(languageCode: String): String = names[languageCode] ?: name
@@ -54,7 +54,7 @@ data class MonthSpan(val first: Month, val last: Month)
 data class SpeciesSoil(
     val mix: SoilMix,
     val acidity: List<SoilAcidity>,
-    val phRange: ClosedFloatingPointRange<Double>?,
+    val phRange: ClosedFloatingPointRange<Double>?
 )
 
 /**
@@ -65,7 +65,7 @@ data class SpeciesSoil(
 data class SpeciesWatering(
     val rule: WateringRule,
     val days: Map<Season, IntRange>,
-    val forYoungPlantsOnly: Boolean = false,
+    val forYoungPlantsOnly: Boolean = false
 ) {
     /**
      * One interval in days to start with: the middle of this [season]'s range, or of the nearest known one when
@@ -87,7 +87,7 @@ data class SpeciesPot(
     val style: PotStyle? = null,
     val spacingCm: NumberSpan? = null,
     val containerCm: NumberSpan? = null,
-    val containerLitres: NumberSpan? = null,
+    val containerLitres: NumberSpan? = null
 )
 
 /** Either [everyDays] or [timesPerYear] is set, or none when there is nothing to schedule. */
@@ -95,26 +95,26 @@ data class SpeciesFertilizer(
     val type: FertilizerType,
     val everyDays: NumberSpan? = null,
     val timesPerYear: NumberSpan? = null,
-    val months: List<MonthSpan> = emptyList(),
+    val months: List<MonthSpan> = emptyList()
 )
 
 data class SpeciesPruning(
     val kinds: List<PruningKind>,
     val months: List<MonthSpan>,
-    val afterFlowering: Boolean,
+    val afterFlowering: Boolean
 )
 
 data class SpeciesRepotting(
     val kind: RepottingKind,
     val everyYears: NumberSpan? = null,
     val months: List<MonthSpan> = emptyList(),
-    val note: RepottingNote? = null,
+    val note: RepottingNote? = null
 )
 
 data class SpeciesFlowering(
     val kind: FloweringKind,
     val months: List<MonthSpan> = emptyList(),
-    val isIndoors: Boolean = false,
+    val isIndoors: Boolean = false
 )
 
 /** @property survivesMin true when [minC] is the frost the plant survives, false when it must be kept above it. */
@@ -131,7 +131,7 @@ data class SpeciesToxicity(
     val children: ToxicityLevel?,
     val animals: ToxicityLevel?,
     val harmedPets: List<Pet> = emptyList(),
-    val causes: List<ToxicCause> = emptyList(),
+    val causes: List<ToxicCause> = emptyList()
 ) {
     val isDangerousForPeople: Boolean get() = adults == ToxicityLevel.Dangerous || children == ToxicityLevel.Dangerous
     val isDangerousForAnimals: Boolean get() = animals == ToxicityLevel.Dangerous
@@ -141,5 +141,5 @@ data class SpeciesToxicity(
 data class SpeciesFilters(
     val group: SpeciesGroup? = null,
     val light: LightLevel? = null,
-    val petSafeOnly: Boolean = false,
+    val petSafeOnly: Boolean = false
 )

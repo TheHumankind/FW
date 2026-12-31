@@ -16,7 +16,7 @@ private fun drawableUri(resId: Int): String = ResourceUriPrefix + resId
 private fun photo(id: Int, date: LocalDate, resId: Int) = PlantPhoto(
     id = "10000000-0000-4000-8000-%012d".format(id),
     path = drawableUri(resId),
-    takenAt = date.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli(),
+    takenAt = date.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli()
 )
 
 /** Plants for rendering the UI before real data exists. */
@@ -29,8 +29,8 @@ val TestPlants: List<Plant> = listOf(
         wateringIntervalHours = 48,
         photos = listOf(
             photo(1, LocalDate.of(2026, 10, 1), R.drawable.test_plant_1),
-            photo(2, LocalDate.of(2026, 10, 20), R.drawable.test_plant_2),
-        ),
+            photo(2, LocalDate.of(2026, 10, 20), R.drawable.test_plant_2)
+        )
     ),
     Plant(
         id = "00000000-0000-4000-8000-000000000002",
@@ -39,8 +39,8 @@ val TestPlants: List<Plant> = listOf(
         name = "Lindy",
         wateringIntervalHours = 72,
         photos = listOf(
-            photo(3, LocalDate.of(2026, 10, 15), R.drawable.test_plant_2),
-        ),
+            photo(3, LocalDate.of(2026, 10, 15), R.drawable.test_plant_2)
+        )
     ),
     Plant(
         id = "00000000-0000-4000-8000-000000000003",
@@ -50,8 +50,8 @@ val TestPlants: List<Plant> = listOf(
         wateringIntervalHours = 168,
         photos = listOf(
             photo(4, LocalDate.of(2026, 9, 28), R.drawable.test_plant_3),
-            photo(5, LocalDate.of(2026, 10, 25), R.drawable.test_plant_3),
-        ),
+            photo(5, LocalDate.of(2026, 10, 25), R.drawable.test_plant_3)
+        )
     ),
     Plant(
         id = "00000000-0000-4000-8000-000000000004",
@@ -59,6 +59,6 @@ val TestPlants: List<Plant> = listOf(
         notes = "",
         name = "Mystery",
         wateringIntervalHours = 96,
-        photos = emptyList(),
-    ),
+        photos = emptyList()
+    )
 )

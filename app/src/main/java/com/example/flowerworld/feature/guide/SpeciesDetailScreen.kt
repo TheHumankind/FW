@@ -30,7 +30,6 @@ import com.example.flowerworld.ui.components.AppScreen
 import com.example.flowerworld.ui.components.AppTopBar
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
-import java.time.LocalDate
 
 /**
  * The care guide of one catalog species. "Add to my plants" calls [onAddClick] with the name to show, the
@@ -55,6 +54,10 @@ fun SpeciesDetailScreen(
                 AppTopBar(title = "", onBackClick = onBackClick)
                 AppCenteredMessage(text = stringResource(R.string.species_not_found))
             }
+            SpeciesDetailUiState.Error -> {
+                AppTopBar(title = "", onBackClick = onBackClick)
+                AppCenteredMessage(text = stringResource(R.string.guide_error))
+            }
             is SpeciesDetailUiState.Success -> SpeciesDetailContent(
                 species = current.species,
                 language = language,
@@ -62,7 +65,7 @@ fun SpeciesDetailScreen(
                 onDiseaseClick = onDiseaseClick,
                 onAddClick = onAddClick?.let { add ->
                     {
-                        val days = current.species.watering.suggestedDays(Season.of(LocalDate.now().month))
+                        val days = current.species.watering.suggestedDays(Season.current())
                         add(current.species.displayName(language), days, current.species.id)
                     }
                 }
@@ -106,12 +109,15 @@ private fun ColumnScope.SpeciesDetailContent(
 
 @Preview(showBackground = true)
 @Composable
-private fun SpeciesDetailPreview() {
+private fun SpeciesDetailContentPreview() {
     FlowerWorldTheme {
         AppScreen {
             SpeciesDetailContent(
                 species = TestSpecies,
-                language = "ru", onBackClick = {}, onDiseaseClick = {}, onAddClick = {}
+                language = "ru",
+                onBackClick = {},
+                onDiseaseClick = {},
+                onAddClick = {}
             )
         }
     }

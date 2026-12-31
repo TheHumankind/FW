@@ -14,7 +14,7 @@ import java.util.UUID
 class AddPlantUseCase(
     private val plantRepository: PlantRepository,
     private val photoStorage: PhotoStorage,
-    private val clock: Clock = Clock.systemDefaultZone(),
+    private val clock: Clock = Clock.systemDefaultZone()
 ) {
     /** @throws java.io.IOException if the photo cannot be stored; nothing is saved then. */
     suspend operator fun invoke(draft: PlantDraft) {
@@ -30,7 +30,7 @@ class AddPlantUseCase(
             wateringIntervalHours = draft.wateringIntervalHours,
             photos = photos,
             lastWateredAt = clock.millis(),
-            speciesId = draft.speciesId,
+            speciesId = draft.speciesId
         )
         try {
             plantRepository.add(plant)

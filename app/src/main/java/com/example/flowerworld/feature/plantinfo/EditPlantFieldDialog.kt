@@ -1,10 +1,6 @@
 package com.example.flowerworld.feature.plantinfo
 
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -15,22 +11,16 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.input.ImeAction
-import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
-import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
-import com.example.flowerworld.ui.components.AppDropdown
+import com.example.flowerworld.ui.components.AppIntervalField
 import com.example.flowerworld.ui.components.AppTextButton
 import com.example.flowerworld.ui.components.AppTextField
-import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.message
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
-
-private const val HoursInDay = 24
-private val UnitFieldWidth = 116.dp
 
 /**
  * Dialog that edits one detail of [plant] (see [PlantEdit.field]). The text lives here while the user types;
@@ -45,20 +35,18 @@ fun EditPlantFieldDialog(
     onDismiss: () -> Unit
 ) {
     val field = edit.field
-    // an interval of whole days is edited in days, any other in hours
-    val inDays = plant.wateringIntervalHours % HoursInDay == 0
+    val initialUnit = IntervalUnit.of(plant.wateringIntervalHours)
     var text by rememberSaveable(field) {
         mutableStateOf(
             when (field) {
                 PlantField.Name -> plant.name
                 PlantField.Title -> plant.title
                 PlantField.Notes -> plant.notes
-                PlantField.WateringInterval ->
-                    (if (inDays) plant.wateringIntervalHours / HoursInDay else plant.wateringIntervalHours).toString()
+                PlantField.WateringInterval -> (plant.wateringIntervalHours / initialUnit.hours).toString()
             }
         )
     }
-    var unit by rememberSaveable(field) { mutableStateOf(if (inDays) IntervalUnit.Days else IntervalUnit.Hours) }
+    var unit by rememberSaveable(field) { mutableStateOf(initialUnit) }
     val label = stringResource(
         when (field) {
             PlantField.Name -> R.string.field_name
@@ -73,32 +61,21 @@ fun EditPlantFieldDialog(
         title = { Text(label) },
         text = {
             if (field == PlantField.WateringInterval) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    AppTextField(
-                        value = text,
-                        onValueChange = {
-                            text = it
-                            onInput()
-                        },
-                        label = label,
-                        keyboardType = KeyboardType.Number,
-                        imeAction = ImeAction.Done,
-                        errorText = edit.error?.message(),
-                        modifier = Modifier.weight(1f)
-                    )
-                    AppDropdown(
-                        items = IntervalUnit.entries,
-                        selected = unit,
-                        onSelect = {
-                            unit = it
-                            onInput()
-                        },
-                        label = null,
-                        itemLabel = { stringResource(it.nameRes) },
-                        // the text field starts half a label lower than a field without one
-                        modifier = Modifier.padding(top = 8.dp).width(UnitFieldWidth)
-                    )
-                }
+                AppIntervalField(
+                    value = text,
+                    onValueChange = {
+                        text = it
+                        onInput()
+                    },
+                    unit = unit,
+                    onUnitChange = {
+                        unit = it
+                        onInput()
+                    },
+                    label = label,
+                    imeAction = ImeAction.Done,
+                    errorText = edit.error?.message()
+                )
             } else {
                 val isNotes = field == PlantField.Notes
                 AppTextField(

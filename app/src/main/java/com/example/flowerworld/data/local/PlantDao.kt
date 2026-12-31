@@ -25,7 +25,7 @@ interface PlantDao {
 
     /** Brings the plant back from the graveyard; also bumps the sync modification time. */
     @Query("UPDATE plants SET diedAt = NULL, updatedAt = :revivedAt WHERE id = :id AND isDeleted = 0")
-    suspend fun markAlive(id: String, revivedAt: Long)
+    suspend fun revive(id: String, revivedAt: Long)
 
     /** Moves the plant to the graveyard at [diedAt] (epoch millis); also bumps the sync modification time. */
     @Query("UPDATE plants SET diedAt = :diedAt, updatedAt = :diedAt WHERE id = :id AND isDeleted = 0")
@@ -42,7 +42,7 @@ interface PlantDao {
         name: String,
         notes: String,
         wateringIntervalHours: Int,
-        updatedAt: Long,
+        updatedAt: Long
     )
 
     /** Links the plant to a plant guide entry, or unlinks it when [speciesId] is null; also bumps the sync time. */

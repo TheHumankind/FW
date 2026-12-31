@@ -20,7 +20,7 @@ import java.util.UUID
  */
 class FilePhotoStorage(
     private val context: Context,
-    private val dispatcher: CoroutineDispatcher = Dispatchers.IO,
+    private val dispatcher: CoroutineDispatcher = Dispatchers.IO
 ) : PhotoStorage {
 
     private val photosDir: File

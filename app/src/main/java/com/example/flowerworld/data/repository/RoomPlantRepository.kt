@@ -15,7 +15,7 @@ import java.time.Clock
 /** Stores plants in the local Room database; the UI only ever reads from here (local-first). */
 class RoomPlantRepository(
     private val plantDao: PlantDao,
-    private val clock: Clock = Clock.systemDefaultZone(),
+    private val clock: Clock = Clock.systemDefaultZone()
 ) : PlantRepository {
 
     override val plants: Flow<List<Plant>> =
@@ -67,7 +67,7 @@ class RoomPlantRepository(
     }
 
     override suspend fun revive(plantId: String) {
-        plantDao.markAlive(plantId, clock.millis())
+        plantDao.revive(plantId, clock.millis())
     }
 
     override suspend fun markDead(plantId: String) {

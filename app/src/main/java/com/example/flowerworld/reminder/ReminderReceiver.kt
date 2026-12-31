@@ -9,29 +9,10 @@ import android.content.Context
 import android.content.Intent
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
-import com.example.flowerworld.FlowerWorldApp
 import com.example.flowerworld.MainActivity
 import com.example.flowerworld.R
-import com.example.flowerworld.di.AppContainer
-import com.example.flowerworld.ui.withAppLanguage
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.SupervisorJob
+import com.example.flowerworld.ui.withLanguage
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.launch
-
-/** Runs [block] in the app container off the main thread, keeping the receiver alive until it ends. */
-internal fun BroadcastReceiver.launchAsync(context: Context, block: suspend (AppContainer) -> Unit) {
-    val pending = goAsync()
-    val container = (context.applicationContext as FlowerWorldApp).container
-    CoroutineScope(SupervisorJob() + Dispatchers.Default).launch {
-        try {
-            block(container)
-        } finally {
-            pending.finish()
-        }
-    }
-}
 
 /** Fires once a day: shows how many plants are to be watered today, how many are overdue and how many are sick. */
 class ReminderReceiver : BroadcastReceiver() {
@@ -46,33 +27,32 @@ class ReminderReceiver : BroadcastReceiver() {
             if (summary.isEmpty) {
                 NotificationManagerCompat.from(context).cancel(SummaryNotificationId)
             } else {
-                showNotification(context, summary)
+                showNotification(context.withLanguage(container.settingsRepository.language.value), summary)
             }
         }
     }
 
+    /** [context] gives the strings, so it must be in the language chosen in the settings, not the device one. */
     private fun showNotification(context: Context, summary: DailySummary) {
         // false when the user denied the notification permission (Android 13+) or turned the app's notifications off
         if (!NotificationManagerCompat.from(context).areNotificationsEnabled()) return
         createChannel(context)
-        // strings in the language chosen in the settings, not the device one
-        val localized = context.withAppLanguage()
 
         val open = PendingIntent.getActivity(
             context,
             0,
             Intent(context, MainActivity::class.java),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         )
         val lines = buildList {
-            if (summary.dueToday > 0) add(localized.getString(R.string.reminder_due_today, summary.dueToday))
-            if (summary.overdue > 0) add(localized.getString(R.string.reminder_overdue, summary.overdue))
-            if (summary.sick > 0) add(localized.getString(R.string.reminder_sick, summary.sick))
+            if (summary.dueToday > 0) add(context.getString(R.string.reminder_due_today, summary.dueToday))
+            if (summary.overdue > 0) add(context.getString(R.string.reminder_overdue, summary.overdue))
+            if (summary.sick > 0) add(context.getString(R.string.reminder_sick, summary.sick))
         }
         val title = if (summary.needsWatering) R.string.reminder_title else R.string.care_reminder_title
         val notification: Notification = NotificationCompat.Builder(context, ChannelId)
             .setSmallIcon(R.drawable.ic_notification)
-            .setContentTitle(localized.getString(title))
+            .setContentTitle(context.getString(title))
             .setContentText(lines.joinToString(", "))
             .setStyle(NotificationCompat.BigTextStyle().bigText(lines.joinToString("\n")))
             .setContentIntent(open)
@@ -88,24 +68,14 @@ class ReminderReceiver : BroadcastReceiver() {
         const val ChannelId = "watering"
         const val SummaryNotificationId = 1
 
-        /** Creates the notification channel; safe to call many times. */
+        /** Creates the notification channel or renames it to the language of [context]; safe to call many times. */
         fun createChannel(context: Context) {
             val channel = NotificationChannel(
                 ChannelId,
                 context.getString(R.string.notification_channel_name),
-                NotificationManager.IMPORTANCE_DEFAULT,
+                NotificationManager.IMPORTANCE_DEFAULT
             ).apply { description = context.getString(R.string.notification_channel_description) }
             NotificationManagerCompat.from(context).createNotificationChannel(channel)
-        }
-    }
-}
-
-/** Alarms are lost on reboot: sets the daily one again. */
-class BootReceiver : BroadcastReceiver() {
-    override fun onReceive(context: Context, intent: Intent) {
-        if (intent.action != Intent.ACTION_BOOT_COMPLETED) return
-        launchAsync(context) { container ->
-            container.reminderScheduler.sync(container.plantRepository.plants.first())
         }
     }
 }

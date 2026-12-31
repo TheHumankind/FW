@@ -34,8 +34,8 @@ import com.example.flowerworld.domain.model.SpeciesWatering
 import com.example.flowerworld.domain.model.ToxicityLevel
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppTextButton
-import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.acidityText
+import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.guide
 import com.example.flowerworld.ui.labels.monthsText
@@ -43,7 +43,6 @@ import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.labels.text
 import com.example.flowerworld.ui.labels.textIn
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
-import java.time.LocalDate
 
 /**
  * Everything the plant guide knows about one species, as a column of sections; the current season is in bold.
@@ -108,7 +107,7 @@ private fun DangerNotice(toxicity: SpeciesToxicity) {
 
 @Composable
 private fun WateringSection(watering: SpeciesWatering) {
-    val currentSeason = Season.of(LocalDate.now().month)
+    val currentSeason = Season.current()
     GuideSection(R.string.species_watering) {
         GuideRow(R.string.species_watering_how, stringResource(watering.rule.nameRes))
         Season.entries.forEach { season ->

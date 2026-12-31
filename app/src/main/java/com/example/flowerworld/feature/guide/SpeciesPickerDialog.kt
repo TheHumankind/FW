@@ -21,8 +21,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.PlantSpecies
-import com.example.flowerworld.feature.guide.GuideResults
-import com.example.flowerworld.feature.guide.SpeciesSearchViewModel
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppTextButton
 import com.example.flowerworld.ui.components.AppTextField
@@ -48,7 +46,7 @@ fun SpeciesPickerDialog(
                     modifier = Modifier.fillMaxWidth()
                 )
                 val results = state.results
-                if (results is GuideResults.Success) {
+                if (results is SpeciesSearchResults.Success) {
                     LazyColumn(modifier = Modifier.heightIn(max = 320.dp)) {
                         items(results.species, key = { it.id }) { species ->
                             Text(

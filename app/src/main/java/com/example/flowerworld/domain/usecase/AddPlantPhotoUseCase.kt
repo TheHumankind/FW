@@ -12,7 +12,7 @@ import java.util.UUID
 class AddPlantPhotoUseCase(
     private val plantRepository: PlantRepository,
     private val photoStorage: PhotoStorage,
-    private val clock: Clock = Clock.systemDefaultZone(),
+    private val clock: Clock = Clock.systemDefaultZone()
 ) {
     /** @throws java.io.IOException if the photo cannot be stored; nothing is saved then. */
     suspend operator fun invoke(plantId: String, sourceUri: String) {

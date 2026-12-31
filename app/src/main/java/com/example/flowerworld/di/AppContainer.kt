@@ -39,11 +39,12 @@ class AppContainer(context: Context) {
     }
 
     val plantRepository: PlantRepository by lazy { RoomPlantRepository(database.plantDao()) }
-    val reminderScheduler: ReminderScheduler by lazy { ReminderScheduler(appContext, settingsRepository) }
     val settingsRepository: SettingsRepository by lazy { PrefsSettingsRepository(appContext) }
-    val onlineCatalog: OnlineCatalogRepository by lazy { TreflePlantCatalog(BuildConfig.TREFLE_TOKEN) }
-    val speciesCatalog: SpeciesCatalogRepository by lazy { AssetSpeciesCatalog(appContext) }
+    val speciesCatalogRepository: SpeciesCatalogRepository by lazy { AssetSpeciesCatalog(appContext) }
+    val onlineCatalogRepository: OnlineCatalogRepository by lazy { TreflePlantCatalog(BuildConfig.TREFLE_TOKEN) }
     val photoStorage: PhotoStorage by lazy { FilePhotoStorage(appContext) }
+    val reminderScheduler: ReminderScheduler by lazy { ReminderScheduler(appContext, settingsRepository) }
+
     val addPlantUseCase: AddPlantUseCase by lazy { AddPlantUseCase(plantRepository, photoStorage) }
     val addPlantPhotoUseCase: AddPlantPhotoUseCase by lazy { AddPlantPhotoUseCase(plantRepository, photoStorage) }
     val deletePlantPhotoUseCase: DeletePlantPhotoUseCase by lazy { DeletePlantPhotoUseCase(plantRepository, photoStorage) }

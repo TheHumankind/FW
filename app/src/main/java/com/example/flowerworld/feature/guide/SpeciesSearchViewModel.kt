@@ -13,22 +13,22 @@ import kotlinx.coroutines.launch
 import java.io.IOException
 
 /** What the plant guide shows below the filters. */
-sealed interface GuideResults {
-    data object Loading : GuideResults
-    data class Success(val species: List<PlantSpecies>) : GuideResults
-    data object Error : GuideResults
+sealed interface SpeciesSearchResults {
+    data object Loading : SpeciesSearchResults
+    data class Success(val species: List<PlantSpecies>) : SpeciesSearchResults
+    data object Error : SpeciesSearchResults
 }
 
-data class GuideUiState(
+data class SpeciesSearchUiState(
     val query: String = "",
     val filters: SpeciesFilters = SpeciesFilters(),
-    val results: GuideResults = GuideResults.Loading,
+    val results: SpeciesSearchResults = SpeciesSearchResults.Loading
 )
 
 /** Searches the bundled plant catalog; the list is shown right away and narrows as the user types. */
 class SpeciesSearchViewModel(
     private val catalog: SpeciesCatalogRepository
-) : UiStateViewModel<GuideUiState>(GuideUiState()) {
+) : UiStateViewModel<SpeciesSearchUiState>(SpeciesSearchUiState()) {
     private var searchJob: Job? = null
 
     init {
@@ -60,15 +60,15 @@ class SpeciesSearchViewModel(
         val state = currentState
         searchJob = viewModelScope.launch {
             val results = try {
-                GuideResults.Success(catalog.search(state.query, state.filters))
+                SpeciesSearchResults.Success(catalog.search(state.query, state.filters))
             } catch (e: IOException) {
-                GuideResults.Error
+                SpeciesSearchResults.Error
             }
             updateState { copy(results = results) }
         }
     }
 
     companion object {
-        val Factory = containerViewModelFactory { SpeciesSearchViewModel(it.speciesCatalog) }
+        val Factory = containerViewModelFactory { SpeciesSearchViewModel(it.speciesCatalogRepository) }
     }
 }

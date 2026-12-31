@@ -4,9 +4,7 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.flowerworld.di.appContainer
+import com.example.flowerworld.di.containerViewModelFactory
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
@@ -18,15 +16,13 @@ import com.example.flowerworld.domain.repository.SpeciesCatalogRepository
 import com.example.flowerworld.domain.usecase.AddPlantPhotoUseCase
 import com.example.flowerworld.domain.usecase.DeletePlantPhotoUseCase
 import com.example.flowerworld.ui.FieldError
+import com.example.flowerworld.ui.stateInViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
-import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.io.IOException
-import java.time.LocalDate
 
 /** The details of a plant the user can edit; the other rows of the screen are system data. */
 enum class PlantField { Name, Title, Notes, WateringInterval }
@@ -49,7 +45,7 @@ sealed interface PlantInfoUiState {
     ) : PlantInfoUiState
 
     /** There is no (non-deleted) plant with the requested id. */
-    data object Error : PlantInfoUiState
+    data object NotFound : PlantInfoUiState
 }
 
 /** Observes one plant, chosen by the [PlantIdArg] navigation argument, and edits its details. */
@@ -81,9 +77,9 @@ class PlantInfoViewModel(
             if (plant != null) {
                 PlantInfoUiState.Success(plant, edit, photoFailed, species, picking)
             } else {
-                PlantInfoUiState.Error
+                PlantInfoUiState.NotFound
             }
-        }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(StopTimeoutMillis), PlantInfoUiState.Loading)
+        }.stateInViewModel(this, PlantInfoUiState.Loading)
 
     /** The user picked an image to add to the plant. */
     fun onPhotoPicked(uri: String) {
@@ -123,10 +119,10 @@ class PlantInfoViewModel(
     /** Sets the watering interval to what the guide recommends for the current season. */
     fun onUseRecommendedWatering() {
         val state = uiState.value as? PlantInfoUiState.Success ?: return
-        val days = state.species?.watering?.suggestedDays(Season.of(LocalDate.now().month)) ?: return
+        val days = state.species?.watering?.suggestedDays(Season.current()) ?: return
         viewModelScope.launch {
             val plant = state.plant
-            plantRepository.updateDetails(plant.id, plant.title, plant.name, plant.notes, days * HoursInDay)
+            plantRepository.updateDetails(plant.id, plant.title, plant.name, plant.notes, days * IntervalUnit.Days.hours)
         }
     }
 
@@ -177,19 +173,15 @@ class PlantInfoViewModel(
 
     companion object {
         const val PlantIdArg = "plantId"
-        private const val StopTimeoutMillis = 5_000L
-        private const val HoursInDay = 24
 
-        val Factory = viewModelFactory {
-            initializer {
-                PlantInfoViewModel(
-                    appContainer.plantRepository,
-                    appContainer.speciesCatalog,
-                    appContainer.addPlantPhotoUseCase,
-                    appContainer.deletePlantPhotoUseCase,
-                    createSavedStateHandle()
-                )
-            }
+        val Factory = containerViewModelFactory {
+            PlantInfoViewModel(
+                it.plantRepository,
+                it.speciesCatalogRepository,
+                it.addPlantPhotoUseCase,
+                it.deletePlantPhotoUseCase,
+                createSavedStateHandle()
+            )
         }
     }
 }

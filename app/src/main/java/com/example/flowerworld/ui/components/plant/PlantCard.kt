@@ -4,7 +4,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
@@ -17,8 +16,9 @@ import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantHeading
-import com.example.flowerworld.ui.components.MenuCard
-import com.example.flowerworld.ui.components.MenuCardItem
+import com.example.flowerworld.ui.components.AppMenuCard
+import com.example.flowerworld.ui.components.AppMenuItem
+import com.example.flowerworld.ui.labels.countText
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 /**
@@ -36,25 +36,25 @@ fun PlantCard(
     timeUnit: IntervalUnit = IntervalUnit.Days,
     heading: PlantHeading = PlantHeading.Title
 ) {
-    MenuCard(
+    AppMenuCard(
         onClick = onClick,
         modifier = modifier,
         menu = { dismiss ->
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.action_watered),
                 onClick = {
                     dismiss()
                     onWateredClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.mark_sick),
                 onClick = {
                     dismiss()
                     onSickClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.mark_dead),
                 color = MaterialTheme.colorScheme.error,
                 onClick = {
@@ -82,11 +82,7 @@ internal fun wateringText(plant: Plant, timeUnit: IntervalUnit): AnnotatedString
 /** "9 hours until next watering" (or days) with only the time ("9 hours") in bold. */
 @Composable
 private fun nextWateringText(count: Int, unit: IntervalUnit): AnnotatedString {
-    val plural = when (unit) {
-        IntervalUnit.Days -> R.plurals.days_count
-        IntervalUnit.Hours -> R.plurals.hours_count
-    }
-    val duration = pluralStringResource(plural, count, count)
+    val duration = unit.countText(count)
     // the translated sentence decides where the duration goes, so split it around a marker
     val parts = stringResource(R.string.next_watering_in, DurationMarker).split(DurationMarker)
     return buildAnnotatedString {

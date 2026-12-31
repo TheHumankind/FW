@@ -44,7 +44,7 @@ val TestSpecies = PlantSpecies(
     soil = SpeciesSoil(SoilMix.Potting, listOf(SoilAcidity.Acid, SoilAcidity.Neutral), 5.5..7.0),
     watering = SpeciesWatering(
         rule = WateringRule.Top3Cm,
-        days = mapOf(Season.Spring to 5..7, Season.Summer to 3..7, Season.Autumn to 7..10),
+        days = mapOf(Season.Spring to 5..7, Season.Summer to 3..7, Season.Autumn to 7..10)
     ),
     light = LightLevel.Medium,
     sunHours = NumberSpan(0, 1),
@@ -53,7 +53,7 @@ val TestSpecies = PlantSpecies(
     fertilizer = SpeciesFertilizer(
         type = FertilizerType.BalancedHalf,
         everyDays = NumberSpan(28, 42),
-        months = listOf(MonthSpan(Month.APRIL, Month.SEPTEMBER)),
+        months = listOf(MonthSpan(Month.APRIL, Month.SEPTEMBER))
     ),
     pruning = SpeciesPruning(listOf(PruningKind.DeadParts), listOf(MonthSpan(Month.MARCH, Month.APRIL)), afterFlowering = false),
     repotting = SpeciesRepotting(RepottingKind.Repot, NumberSpan(2, 3), listOf(MonthSpan(Month.MARCH, Month.APRIL))),
@@ -64,7 +64,7 @@ val TestSpecies = PlantSpecies(
         adults = ToxicityLevel.Mild,
         children = ToxicityLevel.Toxic,
         animals = ToxicityLevel.Dangerous,
-        causes = listOf(ToxicCause.Oxalates),
+        causes = listOf(ToxicCause.Oxalates)
     ),
-    difficulty = Difficulty.Easy,
+    difficulty = Difficulty.Easy
 )

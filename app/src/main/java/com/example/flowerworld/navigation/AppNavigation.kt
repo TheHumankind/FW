@@ -24,12 +24,13 @@ import com.example.flowerworld.feature.welcome.WelcomeScreen
 /** Routes of the app; each one has its own back stack entry and so its own ViewModels. */
 private object Routes {
     const val CanAddArg = "canAdd"
+    const val DiseaseArg = "disease"
+
     const val Welcome = "welcome"
     const val Login = "login"
     const val Main = "main"
     const val AddPlant = "add_plant?title={${AddPlantViewModel.TitleArg}}&interval={${AddPlantViewModel.IntervalArg}}&species={${AddPlantViewModel.SpeciesArg}}"
     const val Species = "species/{${SpeciesDetailViewModel.SpeciesIdArg}}?canAdd={$CanAddArg}"
-    const val DiseaseArg = "disease"
     const val DiseasePage = "disease/{$DiseaseArg}"
     const val PlantInfo = "plant_info/{${PlantInfoViewModel.PlantIdArg}}"
     const val Diagnosis = "diagnosis/{${DiagnosisViewModel.PlantIdArg}}"
@@ -58,7 +59,11 @@ fun AppNavigation() {
 
     NavHost(navController = navController, startDestination = StartDestination) {
         composable(Routes.Welcome) {
-            WelcomeScreen(onLoginClick = { navController.navigate(Routes.Login) })
+            WelcomeScreen(
+                onLoginClick = { navController.navigate(Routes.Login) },
+                // there is no sign up yet: accounts arrive together with the backend
+                onSignUpClick = {}
+            )
         }
         composable(Routes.Login) {
             // No validation yet: "Confirm" goes straight to the main screen

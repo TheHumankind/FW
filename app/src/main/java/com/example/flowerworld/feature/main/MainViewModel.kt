@@ -9,15 +9,16 @@ import com.example.flowerworld.domain.model.PlantHeading
 import com.example.flowerworld.domain.repository.PlantRepository
 import com.example.flowerworld.domain.repository.SettingsRepository
 import com.example.flowerworld.ui.components.FooterTab
+import com.example.flowerworld.ui.stateInViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
-import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
 data class MainUiState(
+    // The plants are not read from the database yet, so the lists being empty means nothing
+    val isLoading: Boolean = false,
     // Selected footer tab; plants are shown by default
     val selectedTab: FooterTab = FooterTab.Plants,
     // Healthy plants
@@ -59,7 +60,7 @@ class MainViewModel(
             cardTimeUnit = cardTimeUnit,
             cardHeading = cardHeading
         )
-    }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(StopTimeoutMillis), MainUiState())
+    }.stateInViewModel(this, MainUiState(isLoading = true))
 
     fun onFooterSelect(tab: FooterTab) = selectedTab.update { tab }
 
@@ -84,8 +85,6 @@ class MainViewModel(
     }
 
     companion object {
-        private const val StopTimeoutMillis = 5_000L
-
         val Factory = containerViewModelFactory { MainViewModel(it.plantRepository, it.settingsRepository) }
     }
 }

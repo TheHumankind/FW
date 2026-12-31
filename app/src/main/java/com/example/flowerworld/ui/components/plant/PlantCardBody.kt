@@ -19,11 +19,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantHeading
+import com.example.flowerworld.ui.components.AppPhotoBox
 import com.example.flowerworld.ui.components.MenuCardHeight
-import com.example.flowerworld.ui.components.PhotoBox
 
 /**
- * Inside of a [MenuCard] row: the latest photo on the left; on the right the plant's [heading] pinned
+ * Inside of a [AppMenuCard] row: the latest photo on the left; on the right the plant's [heading] pinned
  * to the top, [middleText] under it and [bottomText] pinned to the bottom (nothing where a text is null).
  */
 @Composable
@@ -33,7 +33,7 @@ fun RowScope.PlantCardBody(
     bottomText: AnnotatedString?,
     middleText: String? = null
 ) {
-    PhotoBox(
+    AppPhotoBox(
         photoUri = plant.latestPhoto,
         contentDescription = plant.name,
         placeholder = Icons.Filled.Eco,

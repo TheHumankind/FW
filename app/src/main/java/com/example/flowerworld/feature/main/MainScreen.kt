@@ -1,6 +1,7 @@
 package com.example.flowerworld.feature.main
 
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.isImeVisible
@@ -17,7 +18,6 @@ import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.feature.graveyard.GraveyardViewer
 import com.example.flowerworld.feature.guide.GuideViewer
-import com.example.flowerworld.feature.main.ReminderHintDialog
 import com.example.flowerworld.feature.hospital.HospitalViewer
 import com.example.flowerworld.feature.plants.PlantViewer
 import com.example.flowerworld.feature.settings.SettingsViewer
@@ -80,7 +80,10 @@ private fun MainContent(
     modifier: Modifier = Modifier
 ) {
     AppScreen(modifier = modifier.statusBarsPadding().imePadding()) {
-        when (state.selectedTab) {
+        if (state.isLoading) {
+            // a local read takes a moment: an empty space flickers less than a spinner or an "empty list" text
+            Spacer(Modifier.weight(1f))
+        } else when (state.selectedTab) {
             FooterTab.Plants -> PlantViewer(
                 plants = state.plants,
                 onAddPlantClick = onAddPlantClick,

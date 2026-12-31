@@ -12,8 +12,8 @@ import com.example.flowerworld.domain.model.Illness
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantHeading
-import com.example.flowerworld.ui.components.MenuCard
-import com.example.flowerworld.ui.components.MenuCardItem
+import com.example.flowerworld.ui.components.AppMenuCard
+import com.example.flowerworld.ui.components.AppMenuItem
 import com.example.flowerworld.ui.labels.capitalized
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -34,32 +34,32 @@ fun SickPlantCard(
     timeUnit: IntervalUnit = IntervalUnit.Days,
     heading: PlantHeading = PlantHeading.Title
 ) {
-    MenuCard(
+    AppMenuCard(
         onClick = onClick,
         modifier = modifier,
         menu = { dismiss ->
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.action_watered),
                 onClick = {
                     dismiss()
                     onWateredClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.action_recovered),
                 onClick = {
                     dismiss()
                     onRecoveredClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.change_disease),
                 onClick = {
                     dismiss()
                     onChangeDiseaseClick()
                 }
             )
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.mark_dead),
                 color = MaterialTheme.colorScheme.error,
                 onClick = {

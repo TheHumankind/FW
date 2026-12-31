@@ -46,7 +46,7 @@ internal object SpeciesJson {
                 SpeciesSoil(
                     mix = soil.trait("mix"),
                     acidity = soil.traits("ph"),
-                    phRange = soil.optJSONArray("phRange")?.let { it.getDouble(0)..it.getDouble(1) },
+                    phRange = soil.optJSONArray("phRange")?.let { it.getDouble(0)..it.getDouble(1) }
                 )
             },
             watering = watering(json.getJSONObject("water")),
@@ -59,7 +59,7 @@ internal object SpeciesJson {
                     style = pot.traitOrNull("style"),
                     spacingCm = pot.span("spacingCm"),
                     containerCm = pot.span("containerCm"),
-                    containerLitres = pot.span("containerL"),
+                    containerLitres = pot.span("containerL")
                 )
             },
             diseases = json.traits("diseases"),
@@ -79,7 +79,7 @@ internal object SpeciesJson {
                 SpeciesTemperature(
                     optimumC = it.getJSONArray("optimum").intRange(),
                     minC = it.intOrNull("min"),
-                    survivesMin = it.optString("minKind") == "survives",
+                    survivesMin = it.optString("minKind") == "survives"
                 )
             },
             size = json.getJSONObject("size").let {
@@ -91,10 +91,10 @@ internal object SpeciesJson {
                     children = it.traitOrNull("children"),
                     animals = it.traitOrNull("animals"),
                     harmedPets = it.traits("pets"),
-                    causes = it.traits("causes"),
+                    causes = it.traits("causes")
                 )
             },
-            difficulty = json.trait("difficulty"),
+            difficulty = json.trait("difficulty")
         )
     }
 
@@ -104,7 +104,7 @@ internal object SpeciesJson {
             .associateWith { json.getJSONArray(it.name.lowercase()).intRange() }
             // 0 means "no watering in this season"
             .filterValues { it.last > 0 },
-        forYoungPlantsOnly = json.getBoolean("youngOnly"),
+        forYoungPlantsOnly = json.getBoolean("youngOnly")
     )
 
     private inline fun <reified T> traitOf(code: String): T where T : Enum<T>, T : CodedTrait =

@@ -10,5 +10,5 @@ package com.example.flowerworld.domain.model
 data class PlantPhoto(
     val id: String,
     val path: String,
-    val takenAt: Long,
+    val takenAt: Long
 )

@@ -12,5 +12,5 @@ data class PlantDraft(
     val name: String,
     val wateringIntervalHours: Int,
     val photoSourceUri: String?,
-    val speciesId: String? = null,
+    val speciesId: String? = null
 )

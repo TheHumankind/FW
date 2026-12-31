@@ -3,9 +3,7 @@ package com.example.flowerworld.feature.hospital
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.flowerworld.di.appContainer
+import com.example.flowerworld.di.containerViewModelFactory
 import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Symptom
 import com.example.flowerworld.domain.repository.PlantRepository
@@ -48,8 +46,6 @@ class DiagnosisViewModel(
     companion object {
         const val PlantIdArg = "plantId"
 
-        val Factory = viewModelFactory {
-            initializer { DiagnosisViewModel(appContainer.plantRepository, createSavedStateHandle()) }
-        }
+        val Factory = containerViewModelFactory { DiagnosisViewModel(it.plantRepository, createSavedStateHandle()) }
     }
 }

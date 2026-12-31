@@ -9,8 +9,8 @@ import com.example.flowerworld.R
 import com.example.flowerworld.data.fake.TestPlants
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantHeading
-import com.example.flowerworld.ui.components.MenuCard
-import com.example.flowerworld.ui.components.MenuCardItem
+import com.example.flowerworld.ui.components.AppMenuCard
+import com.example.flowerworld.ui.components.AppMenuItem
 import com.example.flowerworld.ui.formatDate
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
@@ -27,11 +27,11 @@ fun DeadPlantCard(
     heading: PlantHeading = PlantHeading.Title
 ) {
     val diedText = plant.diedAt?.let { AnnotatedString(stringResource(R.string.died_on, formatDate(it))) }
-    MenuCard(
+    AppMenuCard(
         onClick = onClick,
         modifier = modifier,
         menu = { dismiss ->
-            MenuCardItem(
+            AppMenuItem(
                 text = stringResource(R.string.revive_plant),
                 onClick = {
                     dismiss()

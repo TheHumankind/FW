@@ -20,9 +20,9 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 @Composable
 fun WelcomeScreen(
-    modifier: Modifier = Modifier,
-    onLoginClick: () -> Unit = {},
-    onSignUpClick: () -> Unit = {}
+    onLoginClick: () -> Unit,
+    onSignUpClick: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     AppCenteredScreen(modifier = modifier) {
         Image(
@@ -50,6 +50,6 @@ fun WelcomeScreen(
 @Composable
 private fun WelcomeScreenPreview() {
     FlowerWorldTheme {
-        WelcomeScreen()
+        WelcomeScreen(onLoginClick = {}, onSignUpClick = {})
     }
 }

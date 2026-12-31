@@ -10,7 +10,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalResources
-import com.example.flowerworld.data.repository.PrefsSettingsRepository
 import com.example.flowerworld.domain.model.AppLanguage
 import java.util.Locale
 
@@ -20,20 +19,17 @@ private fun Context.configurationFor(language: AppLanguage): Configuration =
 
 /** [resources] of this context in [language]. */
 private fun Context.localizedResources(language: AppLanguage): Resources =
-    createConfigurationContext(configurationFor(language)).resources
+    withLanguage(language).resources
 
 /**
- * This context with the language the user has chosen in the settings; unchanged until one is chosen.
- * Use it in the activity's attachBaseContext and wherever strings are read outside the UI (notifications).
+ * This context with its strings in [language]. Use it in the activity's attachBaseContext and wherever
+ * strings are read outside the UI (notifications).
  */
-fun Context.withAppLanguage(): Context {
-    val language = PrefsSettingsRepository.storedLanguage(this) ?: return this
-    return createConfigurationContext(configurationFor(language))
-}
+fun Context.withLanguage(language: AppLanguage): Context = createConfigurationContext(configurationFor(language))
 
 /** The two-letter language code of the app (it follows the language chosen in the settings). */
 @Composable
-fun appLanguageCode(): String = LocalConfiguration.current.locales[0].language
+fun appLanguageCode(): String = appLocale().language
 
 /**
  * Shows [content] in [language] and switches it in place when [language] changes: no activity restart,

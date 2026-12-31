@@ -25,7 +25,7 @@ class DailySummaryTest {
             name = "Name",
             wateringIntervalHours = intervalHours,
             photos = emptyList(),
-            lastWateredAt = Instant.parse(nextWatering).toEpochMilli() - TimeUnit.HOURS.toMillis(intervalHours.toLong()),
+            lastWateredAt = Instant.parse(nextWatering).toEpochMilli() - TimeUnit.HOURS.toMillis(intervalHours.toLong())
         )
     }
 
@@ -36,7 +36,7 @@ class DailySummaryTest {
             plantDueAt("2026-11-20T10:00:00Z"), // long overdue
             plantDueAt("2026-11-26T05:00:00Z"), // today, earlier than now
             plantDueAt("2026-11-26T23:59:00Z"), // today, later than now
-            plantDueAt("2026-11-27T00:00:00Z"), // tomorrow: not counted
+            plantDueAt("2026-11-27T00:00:00Z") // tomorrow: not counted
         )
 
         val summary = DailySummary.of(plants, now, zone)

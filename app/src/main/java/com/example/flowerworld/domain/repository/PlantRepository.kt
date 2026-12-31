@@ -5,7 +5,7 @@ import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantPhoto
 import kotlinx.coroutines.flow.Flow
 
-/** Single source of truth for the user's plants. The UI only observes [plants] and calls [add]. */
+/** Single source of truth for the user's plants: observed as flows, changed only through these functions. */
 interface PlantRepository {
     /** Living plants, healthy and sick ([Plant.illness]). */
     val plants: Flow<List<Plant>>

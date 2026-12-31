@@ -28,7 +28,7 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
  * [pageCount] pages, which is at least one.
  */
 @Composable
-fun PhotoPager(
+fun AppPhotoPager(
     photoPaths: List<String>,
     pagerState: PagerState,
     contentDescription: String?,
@@ -37,7 +37,7 @@ fun PhotoPager(
 ) {
     Box(modifier = modifier) {
         HorizontalPager(state = pagerState, modifier = Modifier.fillMaxSize()) { page ->
-            PhotoBox(
+            AppPhotoBox(
                 photoUri = photoPaths.getOrNull(page),
                 contentDescription = contentDescription,
                 placeholder = placeholder,
@@ -54,7 +54,7 @@ fun PhotoPager(
     }
 }
 
-/** Number of pages a [PhotoPager] needs for [photoCount] photos. */
+/** Number of pages a [AppPhotoPager] needs for [photoCount] photos. */
 fun photoPageCount(photoCount: Int): Int = photoCount.coerceAtLeast(1)
 
 @Composable
@@ -76,9 +76,9 @@ private fun PageDots(count: Int, selected: Int, modifier: Modifier = Modifier) {
 
 @Preview(showBackground = true)
 @Composable
-private fun PhotoPagerPreview() {
+private fun AppPhotoPagerPreview() {
     FlowerWorldTheme {
-        PhotoPager(
+        AppPhotoPager(
             photoPaths = emptyList(),
             pagerState = rememberPagerState { photoPageCount(0) },
             contentDescription = null,

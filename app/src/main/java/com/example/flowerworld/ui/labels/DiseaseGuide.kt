@@ -8,7 +8,7 @@ import com.example.flowerworld.domain.model.Disease
 data class DiseaseGuide(
     @get:StringRes val symptoms: Int,
     @get:StringRes val causes: Int,
-    @get:StringRes val treatment: Int,
+    @get:StringRes val treatment: Int
 )
 
 /** The page of a disease; null when the guide has none yet: only the most common diseases of houseplants have one. */

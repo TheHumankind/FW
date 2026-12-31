@@ -1,7 +1,5 @@
 package com.example.flowerworld.feature.guide
 
-import androidx.compose.material3.FilterChipDefaults
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -25,10 +23,3 @@ fun GuideViewer(
         GuideSearch(onSpeciesClick = onSpeciesClick)
     }
 }
-
-/** Colors of a chip that must be easy to see when it is on. */
-@Composable
-internal fun selectableChipColors() = FilterChipDefaults.filterChipColors(
-    selectedContainerColor = MaterialTheme.colorScheme.primary,
-    selectedLabelColor = MaterialTheme.colorScheme.onPrimary
-)

@@ -18,8 +18,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Eco
-import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -38,8 +36,8 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.R
-import com.example.flowerworld.domain.model.LightLevel
 import com.example.flowerworld.data.fake.TestSpecies
+import com.example.flowerworld.domain.model.LightLevel
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.domain.model.SpeciesFilters
@@ -47,18 +45,18 @@ import com.example.flowerworld.domain.model.SpeciesGroup
 import com.example.flowerworld.ui.appLanguageCode
 import com.example.flowerworld.ui.components.AppCenteredMessage
 import com.example.flowerworld.ui.components.AppDropdown
+import com.example.flowerworld.ui.components.AppFilterChip
+import com.example.flowerworld.ui.components.AppLoading
 import com.example.flowerworld.ui.components.AppTextField
 import com.example.flowerworld.ui.labels.everyDaysText
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
-import java.time.LocalDate
 
 private val FilterSpacing = 8.dp
 private const val FiltersKey = "filters"
 
 /** The bundled plant guide: search by name in any language, narrow by kind, light and pet safety. */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun GuideSearch(
     onSpeciesClick: (PlantSpecies) -> Unit,
@@ -68,30 +66,55 @@ fun GuideSearch(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val focusManager = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current
+    GuideSearchContent(
+        state = state,
+        onQueryChange = viewModel::onQueryChange,
+        onSearch = {
+            // results need the room the keyboard takes
+            focusManager.clearFocus()
+            keyboard?.hide()
+        },
+        onGroupSelect = viewModel::onGroupSelect,
+        onLightSelect = viewModel::onLightSelect,
+        onPetSafeToggle = viewModel::onPetSafeToggle,
+        onSpeciesClick = onSpeciesClick,
+        modifier = modifier
+    )
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun GuideSearchContent(
+    state: SpeciesSearchUiState,
+    onQueryChange: (String) -> Unit,
+    onSearch: () -> Unit,
+    onGroupSelect: (SpeciesGroup?) -> Unit,
+    onLightSelect: (LightLevel?) -> Unit,
+    onPetSafeToggle: () -> Unit,
+    onSpeciesClick: (PlantSpecies) -> Unit,
+    modifier: Modifier = Modifier
+) {
     val filters: @Composable (Modifier) -> Unit = { filtersModifier ->
         GuideFilters(
             filters = state.filters,
-            onGroupSelect = viewModel::onGroupSelect,
-            onLightSelect = viewModel::onLightSelect,
-            onPetSafeToggle = viewModel::onPetSafeToggle,
+            onGroupSelect = onGroupSelect,
+            onLightSelect = onLightSelect,
+            onPetSafeToggle = onPetSafeToggle,
             modifier = filtersModifier
         )
     }
     Column(modifier.fillMaxSize()) {
         AppTextField(
             value = state.query,
-            onValueChange = viewModel::onQueryChange,
+            onValueChange = onQueryChange,
             label = stringResource(R.string.search_hint),
             imeAction = ImeAction.Search,
-            onImeAction = {
-                focusManager.clearFocus()
-                keyboard?.hide()
-            },
+            onImeAction = onSearch,
             modifier = Modifier.fillMaxWidth().padding(horizontal = Dimens.ListPadding)
         )
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
             val results = state.results
-            if (results is GuideResults.Success && results.species.isNotEmpty()) {
+            if (results is SpeciesSearchResults.Success && results.species.isNotEmpty()) {
                 SpeciesList(results.species, onSpeciesClick, filters)
             } else {
                 Column(Modifier.fillMaxSize()) {
@@ -119,13 +142,11 @@ fun GuideSearch(
 
 /** What is shown instead of the list: loading, an error or "nothing found". */
 @Composable
-private fun GuideMessage(results: GuideResults, modifier: Modifier = Modifier) {
+private fun GuideMessage(results: SpeciesSearchResults, modifier: Modifier = Modifier) {
     when (results) {
-        GuideResults.Loading -> Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            CircularProgressIndicator()
-        }
-        GuideResults.Error -> AppCenteredMessage(stringResource(R.string.guide_error), modifier)
-        is GuideResults.Success -> AppCenteredMessage(stringResource(R.string.search_empty), modifier)
+        SpeciesSearchResults.Loading -> AppLoading(modifier)
+        SpeciesSearchResults.Error -> AppCenteredMessage(stringResource(R.string.guide_error), modifier)
+        is SpeciesSearchResults.Success -> AppCenteredMessage(stringResource(R.string.search_empty), modifier)
     }
 }
 
@@ -156,11 +177,10 @@ private fun GuideFilters(
                 modifier = Modifier.weight(1f)
             )
         }
-        FilterChip(
+        AppFilterChip(
+            text = stringResource(R.string.guide_pet_safe),
             selected = filters.petSafeOnly,
-            onClick = onPetSafeToggle,
-            label = { Text(stringResource(R.string.guide_pet_safe)) },
-            colors = selectableChipColors()
+            onClick = onPetSafeToggle
         )
     }
 }
@@ -173,7 +193,7 @@ private fun SpeciesList(
     filters: @Composable (Modifier) -> Unit
 ) {
     val language = appLanguageCode()
-    val season = Season.of(LocalDate.now().month)
+    val season = Season.current()
     LazyColumn(
         contentPadding = PaddingValues(
             start = Dimens.ListPadding,
@@ -246,13 +266,16 @@ private fun SpeciesCard(species: PlantSpecies, language: String, season: Season,
 
 @Preview(showBackground = true)
 @Composable
-private fun SpeciesCardPreview() {
+private fun GuideSearchContentPreview() {
     FlowerWorldTheme {
-        SpeciesCard(
-            species = TestSpecies,
-            language = "ru",
-            season = Season.Spring,
-            onClick = {}
+        GuideSearchContent(
+            state = SpeciesSearchUiState(results = SpeciesSearchResults.Success(listOf(TestSpecies))),
+            onQueryChange = {},
+            onSearch = {},
+            onGroupSelect = {},
+            onLightSelect = {},
+            onPetSafeToggle = {},
+            onSpeciesClick = {}
         )
     }
 }

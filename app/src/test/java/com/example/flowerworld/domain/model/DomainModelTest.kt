@@ -25,6 +25,18 @@ class DomainModelTest {
     }
 
     @Test
+    fun intervalIsShownInDaysOnlyWhenItIsWholeDays() {
+        assertEquals(IntervalUnit.Days, IntervalUnit.of(72))
+        assertEquals(IntervalUnit.Hours, IntervalUnit.of(36))
+    }
+
+    @Test
+    fun searchTextHasNoCaseAndNoDiacritics() {
+        assertEquals("zolty lisc", normalizeForSearch(" Żółty liść "))
+        assertEquals(normalizeForSearch("елка"), normalizeForSearch("Ёлка"))
+    }
+
+    @Test
     fun seasonsFollowTheNorthernHemisphere() {
         assertEquals(Season.Winter, Season.of(Month.DECEMBER))
         assertEquals(Season.Winter, Season.of(Month.FEBRUARY))
@@ -37,7 +49,7 @@ class DomainModelTest {
     fun timeUntilNextWateringRoundsDaysDownAndHoursUp() {
         val plant = Plant(
             id = "1", title = "t", notes = "", name = "n", wateringIntervalHours = 60, photos = emptyList(),
-            lastWateredAt = 0L,
+            lastWateredAt = 0L
         )
         val now = TimeUnit.HOURS.toMillis(10) // 50 hours left
 
@@ -51,7 +63,7 @@ class DomainModelTest {
     fun overduePlantHasZeroTimeLeft() {
         val plant = Plant(
             id = "1", title = "t", notes = "", name = "n", wateringIntervalHours = 24, photos = emptyList(),
-            lastWateredAt = 0L,
+            lastWateredAt = 0L
         )
         val now = TimeUnit.DAYS.toMillis(5)
 

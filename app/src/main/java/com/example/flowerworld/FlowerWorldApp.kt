@@ -3,6 +3,7 @@ package com.example.flowerworld
 import android.app.Application
 import com.example.flowerworld.di.AppContainer
 import com.example.flowerworld.reminder.ReminderReceiver
+import com.example.flowerworld.ui.withLanguage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -16,7 +17,12 @@ class FlowerWorldApp : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        ReminderReceiver.createChannel(this)
+        // the channel is visible in the system settings, so its name follows the language of the app
+        appScope.launch {
+            container.settingsRepository.language.collect {
+                ReminderReceiver.createChannel(this@FlowerWorldApp.withLanguage(it))
+            }
+        }
         // keep the watering alarms in step with the database (new plants, waterings)
         appScope.launch {
             // also re-planned when the user changes the notification time

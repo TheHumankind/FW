@@ -45,7 +45,7 @@ fun AppPhotoPicker(
             .clickable(role = Role.Button, onClick = onClick),
         contentAlignment = Alignment.Center
     ) {
-        PhotoBox(
+        AppPhotoBox(
             photoUri = photoUri,
             contentDescription = stringResource(if (photoUri != null) R.string.change_photo else R.string.choose_photo),
             placeholder = Icons.Filled.AddAPhoto,

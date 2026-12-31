@@ -3,7 +3,6 @@ package com.example.flowerworld.ui.labels
 import androidx.annotation.PluralsRes
 import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import com.example.flowerworld.R
@@ -14,6 +13,7 @@ import com.example.flowerworld.domain.model.SizeCm
 import com.example.flowerworld.domain.model.SoilAcidity
 import com.example.flowerworld.domain.model.SpeciesFlowering
 import com.example.flowerworld.domain.model.SpeciesSoil
+import com.example.flowerworld.ui.appLocale
 import java.time.Month
 import java.time.format.TextStyle
 
@@ -48,7 +48,7 @@ fun everyDaysText(days: IntRange): String {
 @Composable
 fun monthsText(months: List<MonthSpan>): String {
     if (months.any { it.first == Month.JANUARY && it.last == Month.DECEMBER }) return stringResource(R.string.all_year)
-    val locale = LocalConfiguration.current.locales[0]
+    val locale = appLocale()
     return months.joinToString { span ->
         listOf(span.first, span.last).distinct().joinToString("–") { it.getDisplayName(TextStyle.FULL_STANDALONE, locale) }
     }

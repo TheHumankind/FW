@@ -1,8 +1,8 @@
 package com.example.flowerworld.data.catalog
 
 import com.example.flowerworld.domain.model.Disease
-import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Pet
+import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.model.Season
 import com.example.flowerworld.domain.model.ToxicityLevel
 import org.junit.Assert.assertEquals

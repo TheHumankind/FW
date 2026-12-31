@@ -3,9 +3,7 @@ package com.example.flowerworld.feature.guide
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewModelScope
-import androidx.lifecycle.viewmodel.initializer
-import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.flowerworld.di.appContainer
+import com.example.flowerworld.di.containerViewModelFactory
 import com.example.flowerworld.domain.model.PlantSpecies
 import com.example.flowerworld.domain.repository.SpeciesCatalogRepository
 import com.example.flowerworld.ui.UiStateViewModel
@@ -16,7 +14,12 @@ import java.io.IOException
 sealed interface SpeciesDetailUiState {
     data object Loading : SpeciesDetailUiState
     data class Success(val species: PlantSpecies) : SpeciesDetailUiState
+
+    /** The guide has no species with the requested id. */
     data object NotFound : SpeciesDetailUiState
+
+    /** The guide could not be read. */
+    data object Error : SpeciesDetailUiState
 }
 
 /** Loads one catalog species, chosen by the [SpeciesIdArg] navigation argument. */
@@ -27,20 +30,20 @@ class SpeciesDetailViewModel(
     init {
         val id: String = checkNotNull(savedStateHandle[SpeciesIdArg])
         viewModelScope.launch {
-            val species = try {
-                catalog.find(id)
+            val state = try {
+                catalog.find(id)?.let { SpeciesDetailUiState.Success(it) } ?: SpeciesDetailUiState.NotFound
             } catch (e: IOException) {
-                null
+                SpeciesDetailUiState.Error
             }
-            updateState { if (species != null) SpeciesDetailUiState.Success(species) else SpeciesDetailUiState.NotFound }
+            updateState { state }
         }
     }
 
     companion object {
         const val SpeciesIdArg = "speciesId"
 
-        val Factory = viewModelFactory {
-            initializer { SpeciesDetailViewModel(appContainer.speciesCatalog, createSavedStateHandle()) }
+        val Factory = containerViewModelFactory {
+            SpeciesDetailViewModel(it.speciesCatalogRepository, createSavedStateHandle())
         }
     }
 }

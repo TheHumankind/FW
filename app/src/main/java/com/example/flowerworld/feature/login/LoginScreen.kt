@@ -22,9 +22,9 @@ import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
 @Composable
 fun LoginScreen(
+    onConfirmClick: () -> Unit,
     modifier: Modifier = Modifier,
-    viewModel: LoginViewModel = viewModel(),
-    onConfirmClick: () -> Unit = {}
+    viewModel: LoginViewModel = viewModel()
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     LoginContent(

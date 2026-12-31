@@ -5,6 +5,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -15,7 +16,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.FilterChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -38,11 +38,12 @@ import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.CatalogFilters
 import com.example.flowerworld.domain.model.CatalogPlant
 import com.example.flowerworld.domain.model.PlantColor
-import com.example.flowerworld.feature.guide.selectableChipColors
 import com.example.flowerworld.ui.components.AppCenteredMessage
 import com.example.flowerworld.ui.components.AppDropdown
+import com.example.flowerworld.ui.components.AppFilterChip
+import com.example.flowerworld.ui.components.AppLoading
+import com.example.flowerworld.ui.components.AppPhotoBox
 import com.example.flowerworld.ui.components.AppTextField
-import com.example.flowerworld.ui.components.PhotoBox
 import com.example.flowerworld.ui.labels.nameRes
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
@@ -57,7 +58,7 @@ internal fun OnlineSearch(
     val state by viewModel.uiState.collectAsStateWithLifecycle()
     val focusManager = LocalFocusManager.current
     val keyboard = LocalSoftwareKeyboardController.current
-    SearchContent(
+    OnlineSearchContent(
         state = state,
         onQueryChange = viewModel::onQueryChange,
         onSearch = {
@@ -76,7 +77,7 @@ internal fun OnlineSearch(
 }
 
 @Composable
-private fun SearchContent(
+private fun OnlineSearchContent(
     state: OnlineSearchUiState,
     onQueryChange: (String) -> Unit,
     onSearch: () -> Unit,
@@ -114,11 +115,10 @@ private fun SearchContent(
                     modifier = Modifier.weight(1f)
                 )
             }
-            FilterChip(
+            AppFilterChip(
+                text = stringResource(R.string.search_edible),
                 selected = state.filters.edibleOnly,
-                onClick = onEdibleToggle,
-                label = { Text(stringResource(R.string.search_edible)) },
-                colors = selectableChipColors()
+                onClick = onEdibleToggle
             )
         }
         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
@@ -153,9 +153,7 @@ private fun ColorDropdown(
 private fun Results(results: OnlineSearchResults, onPlantClick: (CatalogPlant) -> Unit, onLoadMore: () -> Unit) {
     when (results) {
         OnlineSearchResults.Idle -> AppCenteredMessage(text = stringResource(R.string.search_idle))
-        OnlineSearchResults.Loading -> Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-            CircularProgressIndicator()
-        }
+        OnlineSearchResults.Loading -> AppLoading()
         is OnlineSearchResults.Error -> AppCenteredMessage(
             text = stringResource(
                 when (results.error) {
@@ -175,7 +173,7 @@ private fun Results(results: OnlineSearchResults, onPlantClick: (CatalogPlant) -
 @Composable
 private fun ResultList(results: OnlineSearchResults.Success, onPlantClick: (CatalogPlant) -> Unit, onLoadMore: () -> Unit) {
     LazyColumn(
-        contentPadding = androidx.compose.foundation.layout.PaddingValues(Dimens.ListPadding),
+        contentPadding = PaddingValues(Dimens.ListPadding),
         verticalArrangement = Arrangement.spacedBy(Dimens.ListItemSpacing),
         modifier = Modifier.fillMaxSize()
     ) {
@@ -203,7 +201,7 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
             .clickable(onClick = onClick),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        PhotoBox(
+        AppPhotoBox(
             photoUri = plant.imageUrl,
             contentDescription = plant.displayName,
             placeholder = Icons.Filled.Eco,
@@ -242,9 +240,9 @@ private fun ResultCard(plant: CatalogPlant, onClick: () -> Unit) {
 
 @Preview(showBackground = true)
 @Composable
-private fun SearchContentPreview() {
+private fun OnlineSearchContentPreview() {
     FlowerWorldTheme {
-        SearchContent(
+        OnlineSearchContent(
             state = OnlineSearchUiState(
                 query = "monstera",
                 filters = CatalogFilters(flowerColor = PlantColor.White),
@@ -253,8 +251,13 @@ private fun SearchContentPreview() {
                     hasMore = false
                 )
             ),
-            onQueryChange = {}, onSearch = {}, onFlowerColorSelect = {}, onFoliageColorSelect = {},
-            onEdibleToggle = {}, onLoadMore = {}, onPlantClick = {}
+            onQueryChange = {},
+            onSearch = {},
+            onFlowerColorSelect = {},
+            onFoliageColorSelect = {},
+            onEdibleToggle = {},
+            onLoadMore = {},
+            onPlantClick = {}
         )
     }
 }

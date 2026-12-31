@@ -3,6 +3,7 @@ package com.example.flowerworld.data.remote
 import com.example.flowerworld.domain.model.CatalogFilters
 import com.example.flowerworld.domain.model.CatalogPage
 import com.example.flowerworld.domain.model.CatalogPlant
+import com.example.flowerworld.domain.model.PlantColor
 import com.example.flowerworld.domain.repository.CatalogNotConfiguredException
 import com.example.flowerworld.domain.repository.OnlineCatalogRepository
 import kotlinx.coroutines.Dispatchers
@@ -63,7 +64,7 @@ class TreflePlantCatalog(private val token: String) : OnlineCatalogRepository {
                 scientificName = item.optString("scientific_name"),
                 family = item.optStringOrNull("family"),
                 // the catalog sometimes gives plain http links, which Android blocks
-                imageUrl = item.optStringOrNull("image_url")?.replaceFirst("http://", "https://"),
+                imageUrl = item.optStringOrNull("image_url")?.replaceFirst("http://", "https://")
             )
         }
         CatalogPage(plants, hasMore = root.optJSONObject("links")?.has("next") == true)
@@ -73,6 +74,9 @@ class TreflePlantCatalog(private val token: String) : OnlineCatalogRepository {
 
     private fun JSONObject.optStringOrNull(name: String): String? =
         if (isNull(name)) null else optString(name).takeIf { it.isNotBlank() }
+
+    /** Trefle names the colors like the app does, in lower case. */
+    private val PlantColor.apiValue: String get() = name.lowercase()
 
     private fun encode(value: String) = URLEncoder.encode(value, Charsets.UTF_8.name())
 
