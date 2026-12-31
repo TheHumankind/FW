@@ -50,6 +50,37 @@ class SpeciesJsonTest {
         assertEquals(ToxicityLevel.NotListed, byId.getValue("string-of-rubies").toxicity.animals)
     }
 
+    /** ASPCA lists these under a synonym or another common name, so they were once called safe or only mild. */
+    @Test
+    fun plantsHarmfulToPetsAreNotCalledSafe() {
+        listOf("oregano", "portulaca", "lemon", "calamondin", "jade-plant", "lavender", "hostas", "peony", "grapes").forEach {
+            val toxicity = byId.getValue(it).toxicity
+            assertEquals(it, ToxicityLevel.Toxic, toxicity.animals)
+            assertTrue(it, toxicity.harmedPets.containsAll(listOf(Pet.Cats, Pet.Dogs)))
+        }
+        listOf("mandarin", "pomelo", "kumquat", "makrut-lime", "coleus").forEach {
+            assertEquals(it, ToxicityLevel.NotListed, byId.getValue(it).toxicity.animals)
+        }
+    }
+
+    /** The zones where an annual can be grown say nothing about the frost it survives. */
+    @Test
+    fun annualsAndSproutsDoNotGetTheHardinessOfTheirZones() {
+        assertEquals(-5, byId.getValue("nasturtium").temperature.minC)
+        assertEquals(-5, byId.getValue("alyssum").temperature.minC)
+        assertNull(byId.getValue("pea-shoots").temperature.minC)
+        assertNull(byId.getValue("wheatgrass").temperature.minC)
+    }
+
+    /** The user could not tell such plants apart in the search. */
+    @Test
+    fun differentPlantsHaveDifferentNames() {
+        listOf("ru", "uk", "pl", "be").forEach { language ->
+            val sameName = species.groupBy({ it.names.getValue(language).lowercase() }, { it.id }).values.filter { it.size > 1 }
+            assertEquals(language, emptyList<List<String>>(), sameName)
+        }
+    }
+
     /** Words with a second meaning in the sources once gave these plants diseases they do not have. */
     @Test
     fun lookalikeWordsAreNotDiseases() {

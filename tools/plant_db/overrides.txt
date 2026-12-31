@@ -1,5 +1,5 @@
 # Values for single plants, they win over the care group: id | field | value | pages where it was read | genus = page describes the genus or a relative
-# size = typical-max in cm (the same number twice = only a maximum or one figure is known, "-" = no source); bloom = months or status; tox = adults children animals; fert as in care files
+# size = typical-max in cm (the same number twice = only a maximum or one figure is known, "-" = no source); bloom = months or status; tox = adults children animals; pets = level of animals + the animals; tmin = degrees to keep above, "survives -10" = frost it survives, "-" = no value; fert as in care files
 colocasia | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
 taro | bloom | 6-8 | https://www.epicgardening.com/colocasia/ | genus
 mammillaria | bloom | 3-8 | https://harvesttotable.com/how-to-grow-mammillaria-pincushion-cactus/ ; https://plantcaretoday.com/mammillaria-cactus.html
@@ -302,3 +302,88 @@ yerba-mate | w | 600-600 | https://pfaf.org/user/Plant.aspx?LatinName=Ilex+parag
 dahlia | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Dahlia+pinnata
 hornwort | h | 100-100 | https://pfaf.org/user/Plant.aspx?LatinName=Ceratophyllum+demersum
 aubrieta | h | 20-20 | https://pfaf.org/user/Plant.aspx?LatinName=Aubrieta+deltoidea
+# Checked again on 2026-12-31: ASPCA lists these under a synonym or another common name; "survives" = frost the plant itself survives,
+# instead of the USDA zones where it can be grown as an annual; a tray crop has no winter hardiness ("-").
+oregano | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+portulaca | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+calamondin | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+lemon | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+lime | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+grapefruit | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+jade-plant | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+crassula-ovata-minor | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+lavender | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+lavender-herb | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+lemon-verbena | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+borage | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+chamomile | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+peony | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+madagascar-periwinkle | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+hostas | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+podocarpus | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+philodendron-selloum | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+anthuriums | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+anthurium-flamingo | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+tradescantia | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+clivia | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list
+schefflera-dwarf | pets | toxic cats dogs | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+mandarin | pets | not_listed | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+pomelo | pets | not_listed | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+kumquat | pets | not_listed | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+makrut-lime | pets | not_listed | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+coleus | pets | not_listed | https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list | genus
+grapes | pets | toxic cats dogs | https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+cacao | pets | toxic cats dogs | https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+coffee-plant | pets | toxic cats dogs | https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+coffee-arabica | pets | toxic cats dogs | https://www.aspca.org/pet-care/aspca-poison-control/people-foods-avoid-feeding-your-pets
+tobacco | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tobacco | genus
+nicotiana | pets | toxic cats dogs horses | https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/tobacco | genus
+carolina-jessamine | pets | toxic dogs horses | https://www.petpoisonhelpline.com/poison/jessamine/ ; https://horsedvm.com/poisonous/yellow-jasmine
+cassava | pets | toxic | https://pubmed.ncbi.nlm.nih.gov/16619750/ ; https://doaj.org/article/7a4e9aa595bd450a9054818c9a0e766c
+chinese-chives | pets | toxic cats dogs | https://pubmed.ncbi.nlm.nih.gov/15634869/ ; https://www.dvm360.com/view/toxicology-brief-allium-species-poisoning-dogs-and-cats | genus
+japanese-anemone | tox | mild mild not_listed | https://www.rhs.org.uk/plants/523323/eriocapitella-hupehensis/details ; https://plants.ces.ncsu.edu/plants/eriocapitella-hupehensis/
+alyssum | tmin | survives -5 | https://www.rhs.org.uk/plants/124133/lobularia-maritima/details
+calendula | tmin | survives -15 | https://www.rhs.org.uk/plants/62350/calendula-officinalis/details
+stock | tmin | survives -10 | https://www.rhs.org.uk/plants/48284/matthiola-incana/details
+viola | tmin | survives -25 | https://www.rhs.org.uk/plants/19017/viola-tricolor/details
+parsley | tmin | survives -20 | https://www.rhs.org.uk/plants/41248/petroselinum-crispum/details
+nasturtium | tmin | survives -5 | https://www.rhs.org.uk/plants/85362/tropaeolum-majus/details
+dianthus-annual | tmin | survives -20 | https://www.rhs.org.uk/plants/74267/dianthus-chinensis-p-a/details
+european-cornflower | tmin | survives -20 | https://www.rhs.org.uk/plants/46174/centaurea-cyanus/details
+forget-me-not | tmin | survives -20 | https://www.rhs.org.uk/plants/41558/myosotis-sylvatica/details
+sweet-pea | tmin | survives -5 | https://www.rhs.org.uk/plants/25520/lathyrus-odoratus/details
+monkey-puzzle-tree | tmin | survives -18 | https://plants.ces.ncsu.edu/plants/araucaria-araucana/
+crocus | w | 8-15 | https://plantfinder.mobot.org/PlantFinderDetails.aspx?taxonid=281107
+adzuki-sprouts | tmin | - | no hardiness for a tray crop
+alfalfa-sprouts | tmin | - | no hardiness for a tray crop
+broccoli-sprouts | tmin | - | no hardiness for a tray crop
+clover-sprouts | tmin | - | no hardiness for a tray crop
+fenugreek-sprouts | tmin | - | no hardiness for a tray crop
+lentil-sprouts | tmin | - | no hardiness for a tray crop
+mung-bean-sprouts | tmin | - | no hardiness for a tray crop
+soybean-sprouts | tmin | - | no hardiness for a tray crop
+leek-sprouts | tmin | - | no hardiness for a tray crop
+onion-sprouts | tmin | - | no hardiness for a tray crop
+sprouts-microgreens | tmin | - | no hardiness for a tray crop
+amaranth-microgreens | tmin | - | no hardiness for a tray crop
+arugula-microgreens | tmin | - | no hardiness for a tray crop
+basil-microgreens | tmin | - | no hardiness for a tray crop
+beet-microgreens | tmin | - | no hardiness for a tray crop
+broccoli-raab-microgreens | tmin | - | no hardiness for a tray crop
+buckwheat-sprouts | tmin | - | no hardiness for a tray crop
+carrot-microgreens | tmin | - | no hardiness for a tray crop
+cilantro-microgreens | tmin | - | no hardiness for a tray crop
+cress-garden | tmin | - | no hardiness for a tray crop
+dill-microgreens | tmin | - | no hardiness for a tray crop
+kale-microgreens | tmin | - | no hardiness for a tray crop
+mizuna-microgreens | tmin | - | no hardiness for a tray crop
+mustard-microgreens | tmin | - | no hardiness for a tray crop
+pea-shoots | tmin | - | no hardiness for a tray crop
+radish-microgreens | tmin | - | no hardiness for a tray crop
+sesame-sprouts | tmin | - | no hardiness for a tray crop
+shiso-microgreens | tmin | - | no hardiness for a tray crop
+sunflower-sprouts | tmin | - | no hardiness for a tray crop
+tatsoi-microgreens | tmin | - | no hardiness for a tray crop
+turnip-microgreens | tmin | - | no hardiness for a tray crop
+watercress-sprouts | tmin | - | no hardiness for a tray crop
+wheatgrass | tmin | - | no hardiness for a tray crop

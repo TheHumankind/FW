@@ -163,7 +163,9 @@ def temperature(text, facts, over, known):
     optimum, *floor = text.split()
     value = {"optimum": span(optimum), "min": None, "minKind": None}
     if "tmin" in over:
-        value.update(min=int(over["tmin"]), minKind="keep")
+        *kind, degrees = over["tmin"].split()
+        if degrees != "-":
+            value.update(min=int(degrees), minKind=kind[0] if kind else "keep")
     elif floor:
         value.update(min=int(floor[0]), minKind="keep")
     elif known("tmin"):

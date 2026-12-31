@@ -1,4 +1,4 @@
-# Status of the plant database (2026-12-30): in the app, 32 plants still have gaps
+# Status of the plant database (2026-12-31): in the app, 70 plants have gaps, 33 of them sprouts without a minimum temperature on purpose
 
 The app reads `app/src/main/assets/plant_db.json`; a gap is shown there as "No data".
 
@@ -57,6 +57,12 @@ The table above was made before the overrides; `geogenanthus` and `welwitschia` 
 
 ## Disease lists
 Counted by words in the sources, so words with a second meaning gave false diseases. Corrected on 2026-12-30 for 225 plants: generic "mold" (gray, sooty, white, leaf mold), "yellows" (shades of yellow), "mosaic" (pattern), "brown patches" (sunburn), 'Red Fire' (a lettuce), curling leaves, scab-like corking of cacti. The rules are in `research/disauto.py`; `mould` is left only for sprouts, microgreens and moss. Early and late blight of celery and lovage are leaf spots, not potato blight.
+
+## Review of 2026-12-31
+- Toxicity for animals: the ASPCA list was matched by exact names, so plants listed under a synonym (jade plant, hostas, lemon, oregano, moss rose...) were "safe" or "mild". They are `toxic` now, as every ASPCA match. Citrus fruits and coleus that ASPCA does not list by species went from "safe" to "not_listed". Grapes, cacao and coffee come from the ASPCA page about people foods; tobacco, jessamine, cassava and garlic chives from the pages in `overrides.txt` (search summaries, the pages were not opened).
+- Minimum temperature of annuals: USDA zones of an annual say where it can be grown, not what frost it survives. Ten annuals and parsley-like herbs have the RHS hardiness now. Without an RHS value and still from the zones: cool-season-annuals, dusty-miller, pansy, statice.
+- Sprouts and microgreens have no minimum temperature: they grow in a tray indoors.
+- Names: 39 groups of different plants were shown under one name in ru, uk, pl or be; `SpeciesJsonTest` keeps them apart. About 30 misspelled or wrong names were corrected. Where no common name is known, the Latin epithet is kept (`Бутелуа Curtipendula`).
 
 ## Next steps
 1. Close the gaps above.
