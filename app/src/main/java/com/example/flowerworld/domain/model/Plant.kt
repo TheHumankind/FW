@@ -2,6 +2,9 @@ package com.example.flowerworld.domain.model
 
 import java.util.concurrent.TimeUnit
 
+/** Urgency of the next watering, see [Plant.wateringState]. */
+enum class WateringState { Fine, Soon, Overdue }
+
 /**
  * A plant the user takes care of.
  *
@@ -49,6 +52,14 @@ data class Plant(
     /** True while more than half of the time between two waterings is left. */
     fun isFreshlyWatered(nowMillis: Long): Boolean =
         (nextWateringAt - nowMillis) * 2 > TimeUnit.HOURS.toMillis(wateringIntervalHours.toLong())
+
+    /** How urgent the next watering is. */
+    fun wateringState(nowMillis: Long): WateringState = when {
+        isWateringDue(nowMillis) -> WateringState.Overdue
+        // more than 20% of the time between two waterings is left
+        (nextWateringAt - nowMillis) * 5 > TimeUnit.HOURS.toMillis(wateringIntervalHours.toLong()) -> WateringState.Fine
+        else -> WateringState.Soon
+    }
 
     /** True when the plant has to be watered already. */
     fun isWateringDue(nowMillis: Long): Boolean = nextWateringAt <= nowMillis

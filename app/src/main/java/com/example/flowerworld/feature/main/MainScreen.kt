@@ -13,6 +13,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.flowerworld.data.fake.TestPlants
+import com.example.flowerworld.domain.model.Disease
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantFilters
 import com.example.flowerworld.domain.model.PlantSpecies
@@ -32,6 +33,7 @@ fun MainScreen(
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     onDiagnosePlant: (Plant) -> Unit,
     modifier: Modifier = Modifier,
     viewModel: MainViewModel = viewModel(factory = MainViewModel.Factory)
@@ -57,6 +59,7 @@ fun MainScreen(
         onAddPlantClick = onAddPlantClick,
         onPlantClick = onPlantClick,
         onSpeciesClick = onSpeciesClick,
+        onDiseaseClick = onDiseaseClick,
         onDiagnosePlant = onDiagnosePlant,
         onWaterPlant = viewModel::onWaterPlant,
         onPlantRecovered = viewModel::onPlantRecovered,
@@ -76,6 +79,7 @@ private fun MainContent(
     onAddPlantClick: () -> Unit,
     onPlantClick: (Plant) -> Unit,
     onSpeciesClick: (PlantSpecies) -> Unit,
+    onDiseaseClick: (Disease) -> Unit,
     onDiagnosePlant: (Plant) -> Unit,
     onWaterPlant: (Plant) -> Unit,
     onPlantRecovered: (Plant) -> Unit,
@@ -133,6 +137,7 @@ private fun MainContent(
             )
             FooterTab.Search -> GuideViewer(
                 onSpeciesClick = onSpeciesClick,
+                onDiseaseClick = onDiseaseClick,
                 bottomPadding = bottomPadding,
                 modifier = Modifier.statusBarsPadding()
             )
@@ -153,6 +158,7 @@ private fun MainContentPreview() {
             onAddPlantClick = {},
             onPlantClick = {},
             onSpeciesClick = {},
+            onDiseaseClick = {},
             onDiagnosePlant = {},
             onWaterPlant = {},
             onPlantRecovered = {},

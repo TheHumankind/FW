@@ -5,6 +5,7 @@
     <string name="disease_causes">Przyczyny</string>
     <string name="disease_treatment">Co robić</string>
     <string name="disease_guide_note">Ogólne porady na podstawie materiałów ogrodniczych służb doradczych uniwersytetów Wisconsin, Maryland i Clemson. Podobne objawy mogą mieć różne przyczyny. Stosując środek ochrony roślin, przestrzegaj etykiety.</string>
+    <string name="disease_no_guide">Nie ma jeszcze szczegółowego opisu tej choroby.</string>
     <string name="disease_root_rot_symptoms">Roślina więdnie, choć ziemia jest wilgotna. Liście żółkną lub czerwienieją, wzrost ustaje. Korzenie są brązowe, miękkie i często brzydko pachną.</string>
     <string name="disease_root_rot_causes">Grzyby glebowe i organizmy grzybopodobne, które lubią stale mokrą ziemię. Sprzyjają im zbyt częste podlewanie, doniczka bez otworów odpływowych, woda w podstawce i ziemia ogrodowa w doniczce.</string>
     <string name="disease_root_rot_treatment">Wyjmij roślinę z doniczki, odetnij miękkie korzenie czystym ostrzem i przesadź do świeżego podłoża w czystej doniczce z otworami odpływowymi. Potem nie przelewaj. Jeśli prawie wszystkie korzenie są miękkie, roślinę rzadko udaje się uratować: ukorzeń zdrową sadzonkę, jeśli jest.</string>

@@ -5,6 +5,7 @@
     <string name="disease_causes">Causes</string>
     <string name="disease_treatment">What to do</string>
     <string name="disease_guide_note">General advice based on the garden advisory services of the Universities of Wisconsin, Maryland and Clemson. Similar symptoms can have different causes. When using a plant protection product, follow its label.</string>
+    <string name="disease_no_guide">There is no detailed description of this disease yet.</string>
     <string name="disease_root_rot_symptoms">The plant wilts although the soil is wet. Leaves turn yellow or red, growth stops. The roots are brown, soft and often smell bad.</string>
     <string name="disease_root_rot_causes">Fungi and water molds that live in soil and thrive when it is always wet. Overwatering, a pot without drainage holes, water left in the saucer and garden soil in a pot all help them.</string>
     <string name="disease_root_rot_treatment">Take the plant out of the pot, cut off the soft roots with a clean blade and repot it into fresh potting mix in a clean pot with drainage holes. Do not overwater it afterwards. If almost all the roots are soft, the plant can rarely be saved: root a healthy cutting if there is one.</string>

@@ -19,9 +19,15 @@ sealed interface SpeciesSearchResults {
     data object Error : SpeciesSearchResults
 }
 
+/** What the catalog looks through. */
+enum class GuideScope { All, Plants, Diseases }
+
 data class SpeciesSearchUiState(
     val query: String = "",
+    // Diseases are searched by their translated names, so the screen does it itself
+    val scope: GuideScope = GuideScope.All,
     val filters: SpeciesFilters = SpeciesFilters(),
+    val isFilterPanelOpen: Boolean = false,
     val results: SpeciesSearchResults = SpeciesSearchResults.Loading
 )
 
@@ -54,6 +60,15 @@ class SpeciesSearchViewModel(
         updateState { copy(filters = filters.copy(petSafeOnly = !filters.petSafeOnly)) }
         refresh()
     }
+
+    fun onFiltersReset() {
+        updateState { copy(filters = SpeciesFilters()) }
+        refresh()
+    }
+
+    fun onScopeSelect(scope: GuideScope) = updateState { copy(scope = scope, isFilterPanelOpen = false) }
+
+    fun onFilterPanelToggle() = updateState { copy(isFilterPanelOpen = !isFilterPanelOpen) }
 
     private fun refresh() {
         searchJob?.cancel()

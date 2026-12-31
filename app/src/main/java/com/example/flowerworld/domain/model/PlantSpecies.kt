@@ -156,4 +156,7 @@ data class SpeciesFilters(
     val group: SpeciesGroup? = null,
     val light: LightLevel? = null,
     val petSafeOnly: Boolean = false
-)
+) {
+    /** True when some species may be hidden. */
+    val isNarrowing: Boolean get() = this != SpeciesFilters()
+}

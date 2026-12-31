@@ -96,6 +96,7 @@ fun AppNavigation() {
             MainScreen(
                 onAddPlantClick = { navController.navigate(Routes.addPlant()) },
                 onSpeciesClick = { species -> navController.navigate(Routes.species(species.id, canAdd = true)) },
+                onDiseaseClick = { navController.navigate(Routes.disease(it)) },
                 onPlantClick = { plant -> navController.navigate(Routes.plantInfo(plant.id)) },
                 onDiagnosePlant = { plant -> navController.navigate(Routes.diagnosis(plant.id)) }
             )

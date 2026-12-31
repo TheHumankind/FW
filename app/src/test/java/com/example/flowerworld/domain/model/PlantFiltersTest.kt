@@ -62,6 +62,16 @@ class PlantFiltersTest {
     }
 
     @Test
+    fun wateringStateChangesAtTwentyPercentAndWhenOverdue() {
+        // the interval is 10 days, so 20% are 2 days
+        val plant = plant("x", "t", daysLeft = 2)
+        assertEquals(WateringState.Fine, plant.wateringState(now - 1))
+        assertEquals(WateringState.Soon, plant.wateringState(now))
+        assertEquals(WateringState.Soon, plant.wateringState(plant.nextWateringAt - 1))
+        assertEquals(WateringState.Overdue, plant.wateringState(plant.nextWateringAt))
+    }
+
+    @Test
     fun toxicityLeavesOutPlantsItIsUnknownFor() {
         assertEquals("a", ids(PlantFilters(isToxic = true)))
         assertEquals("b", ids(PlantFilters(isToxic = false)))

@@ -25,6 +25,9 @@ object Dimens {
     /** Gap between the rows inside a card. */
     val CardRowSpacing = 8.dp
 
+    /** Height of the light shadow under the cards of the user's plants. */
+    val CardElevation = 3.dp
+
     /** Thickness of the borders of cards, buttons and glass surfaces. */
     val BorderWidth = 1.dp
 

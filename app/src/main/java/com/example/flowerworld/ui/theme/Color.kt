@@ -20,6 +20,7 @@ val TextSecondary = Color(0xFF5A6358)
 // Dark theme: fields and menus above the background
 val BrunswickGreenLight = Color(0xFF40604F)
 
-// Status colors: danger (delete, errors) and good
+// Status colors: danger (delete, errors, overdue), warning (soon) and good
 val AlertDanger = Color(0xFFC5302C)
+val AlertWarning = Color(0xFFF2C230)
 val Good = Color(0xFF01321F)

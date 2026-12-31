@@ -1,9 +1,4 @@
-package com.example.flowerworld.feature.hospital
-
-import com.example.flowerworld.domain.model.Disease
-import com.example.flowerworld.domain.model.DiseaseSymptoms
-import com.example.flowerworld.domain.model.Symptom
-import com.example.flowerworld.domain.model.normalizeForSearch
+package com.example.flowerworld.domain.model
 
 /**
  * What the search shows.

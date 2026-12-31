@@ -1,6 +1,5 @@
 package com.example.flowerworld.ui.components.plant
 
-import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -13,12 +12,13 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material.icons.filled.WaterDrop
+import androidx.compose.material3.FilledIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedIconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -29,9 +29,12 @@ import androidx.compose.ui.unit.dp
 import com.example.flowerworld.R
 import com.example.flowerworld.domain.model.Plant
 import com.example.flowerworld.domain.model.PlantHeading
+import com.example.flowerworld.domain.model.WateringState
 import com.example.flowerworld.ui.components.AppPhotoBox
 import com.example.flowerworld.ui.components.MenuCardHeight
+import com.example.flowerworld.ui.theme.AlertWarning
 import com.example.flowerworld.ui.theme.Dimens
+import com.example.flowerworld.ui.theme.TextPrimary
 
 private val WateredButtonSize = 34.dp
 private val WateredIconSize = 20.dp
@@ -80,6 +83,7 @@ fun RowScope.PlantCardBody(
         }
         if (onWateredClick != null) {
             WateredButton(
+                state = remember(plant) { plant.wateringState(System.currentTimeMillis()) },
                 onClick = onWateredClick,
                 modifier = Modifier
                     .align(Alignment.BottomEnd)
@@ -101,13 +105,18 @@ private fun CardText(text: AnnotatedString, modifier: Modifier = Modifier) {
     )
 }
 
+/** The color tells how urgent the watering is: green, yellow when it is soon, red when it is overdue. */
 @Composable
-private fun WateredButton(onClick: () -> Unit, modifier: Modifier = Modifier) {
-    OutlinedIconButton(
+private fun WateredButton(state: WateringState, onClick: () -> Unit, modifier: Modifier = Modifier) {
+    val (container, content) = when (state) {
+        WateringState.Fine -> MaterialTheme.colorScheme.primary to MaterialTheme.colorScheme.onPrimary
+        WateringState.Soon -> AlertWarning to TextPrimary
+        WateringState.Overdue -> MaterialTheme.colorScheme.error to MaterialTheme.colorScheme.onError
+    }
+    FilledIconButton(
         onClick = onClick,
         shape = MaterialTheme.shapes.medium,
-        border = BorderStroke(Dimens.BorderWidth, MaterialTheme.colorScheme.primary),
-        colors = IconButtonDefaults.outlinedIconButtonColors(contentColor = MaterialTheme.colorScheme.primary),
+        colors = IconButtonDefaults.filledIconButtonColors(containerColor = container, contentColor = content),
         modifier = modifier.size(WateredButtonSize)
     ) {
         Icon(

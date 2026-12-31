@@ -107,7 +107,7 @@
     <string name="delete_photo_title">Видалити це фото?</string>
     <string name="delete_photo_text">Фото буде безповоротно видалено з цієї рослини.</string>
     <string name="delete">Видалити</string>
-    <string name="search_title">Знайти рослину</string>
+    <string name="search_title">Каталог</string>
     <string name="search_hint">Назва рослини</string>
     <string name="search_flower_color">Колір квітки</string>
     <string name="search_foliage_color">Колір листя</string>
@@ -131,6 +131,9 @@
     <string name="color_magenta">Пурпуровий</string>
     <string name="color_grey">Сірий</string>
     <string name="color_black">Чорний</string>
+    <string name="filters_title">Фільтри</string>
+    <string name="guide_scope_all">Усе</string>
+    <string name="guide_search_all">Рослина, хвороба або симптом</string>
     <string name="guide_kind">Тип</string>
     <string name="guide_light">Освітлення</string>
     <string name="guide_pet_safe">Безпечно для домашніх тварин</string>

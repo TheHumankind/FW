@@ -107,7 +107,7 @@
     <string name="delete_photo_title">Usunąć to zdjęcie?</string>
     <string name="delete_photo_text">Zdjęcie zostanie trwale usunięte z tej rośliny.</string>
     <string name="delete">Usuń</string>
-    <string name="search_title">Znajdź roślinę</string>
+    <string name="search_title">Katalog</string>
     <string name="search_hint">Nazwa rośliny</string>
     <string name="search_flower_color">Kolor kwiatu</string>
     <string name="search_foliage_color">Kolor liści</string>
@@ -131,6 +131,9 @@
     <string name="color_magenta">Magenta</string>
     <string name="color_grey">Szary</string>
     <string name="color_black">Czarny</string>
+    <string name="filters_title">Filtry</string>
+    <string name="guide_scope_all">Wszystko</string>
+    <string name="guide_search_all">Roślina, choroba lub objaw</string>
     <string name="guide_kind">Rodzaj</string>
     <string name="guide_light">Światło</string>
     <string name="guide_pet_safe">Bezpieczne dla zwierząt</string>

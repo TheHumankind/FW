@@ -109,7 +109,7 @@
     <string name="delete_photo_title">Delete this photo?</string>
     <string name="delete_photo_text">The photo will be removed from this plant for good.</string>
     <string name="delete">Delete</string>
-    <string name="search_title">Find a plant</string>
+    <string name="search_title">Catalog</string>
     <string name="search_hint">Plant name</string>
     <string name="search_flower_color">Flower color</string>
     <string name="search_foliage_color">Leaf color</string>
@@ -133,6 +133,9 @@
     <string name="color_magenta">Magenta</string>
     <string name="color_grey">Grey</string>
     <string name="color_black">Black</string>
+    <string name="filters_title">Filters</string>
+    <string name="guide_scope_all">All</string>
+    <string name="guide_search_all">Plant, disease or symptom</string>
     <string name="guide_kind">Kind</string>
     <string name="guide_light">Light</string>
     <string name="guide_pet_safe">Safe for pets</string>

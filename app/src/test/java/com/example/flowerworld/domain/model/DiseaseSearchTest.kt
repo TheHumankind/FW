@@ -1,9 +1,5 @@
-package com.example.flowerworld.feature.hospital
+package com.example.flowerworld.domain.model
 
-import com.example.flowerworld.domain.model.Disease
-import com.example.flowerworld.domain.model.DiseaseSymptoms
-import com.example.flowerworld.domain.model.Symptom
-import com.example.flowerworld.domain.model.symptoms
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
