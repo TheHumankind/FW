@@ -89,4 +89,31 @@ interface PlantDao {
         insertPlant(plant)
         insertPhotos(photos)
     }
+
+    /** Every plant row, deleted ones included. */
+    @Query("SELECT * FROM plants ORDER BY createdAt, id")
+    suspend fun allPlants(): List<PlantEntity>
+
+    /** Every photo row, deleted ones included. */
+    @Query("SELECT * FROM plant_photos ORDER BY takenAt, id")
+    suspend fun allPhotos(): List<PlantPhotoEntity>
+
+    /** The whole content of the database at one moment. */
+    @Transaction
+    suspend fun allRows(): AllRows = AllRows(allPlants(), allPhotos())
+
+    @Insert
+    suspend fun insertPlants(plants: List<PlantEntity>)
+
+    /** Really removes the rows; the photo rows go with their plants. */
+    @Query("DELETE FROM plants")
+    suspend fun deleteAllPlants()
+
+    /** Replaces the whole content of the database: either everything is replaced or nothing. */
+    @Transaction
+    suspend fun replaceAll(plants: List<PlantEntity>, photos: List<PlantPhotoEntity>) {
+        deleteAllPlants()
+        insertPlants(plants)
+        insertPhotos(photos)
+    }
 }

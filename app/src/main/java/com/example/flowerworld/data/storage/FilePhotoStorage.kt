@@ -14,6 +14,10 @@ import java.io.File
 import java.io.IOException
 import java.util.UUID
 
+/** The private folder of the app with the plant photos. */
+val Context.photosDir: File
+    get() = File(filesDir, "photos").apply { mkdirs() }
+
 /**
  * Stores photos as downscaled JPEG files in the private `files/photos` folder of the app.
  * Nothing outside the app can read them and no storage permission is needed.
@@ -23,14 +27,11 @@ class FilePhotoStorage(
     private val dispatcher: CoroutineDispatcher = Dispatchers.IO
 ) : PhotoStorage {
 
-    private val photosDir: File
-        get() = File(context.filesDir, PhotosDirName).apply { mkdirs() }
-
     override suspend fun import(sourceUri: String): String = withContext(dispatcher) {
         val uri = Uri.parse(sourceUri)
         val bitmap = decodeScaled(uri)
         val rotated = rotateByExif(uri, bitmap)
-        val file = File(photosDir, "${UUID.randomUUID()}.jpg")
+        val file = File(context.photosDir, "${UUID.randomUUID()}.jpg")
         try {
             file.outputStream().use { rotated.compress(Bitmap.CompressFormat.JPEG, JpegQuality, it) }
         } catch (e: IOException) {
@@ -93,7 +94,6 @@ class FilePhotoStorage(
     }
 
     private companion object {
-        const val PhotosDirName = "photos"
         const val MaxSidePx = 800
         const val JpegQuality = 80
     }

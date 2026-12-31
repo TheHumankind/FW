@@ -12,18 +12,26 @@ import androidx.compose.ui.tooling.preview.Preview
 import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 
+/** Opacity of a disabled border, the same as Material gives to disabled text. */
+private const val DisabledAlpha = 0.38f
+
 /** A secondary action next to or instead of an [AppButton]: a border and no fill. */
 @Composable
 fun AppOutlinedButton(
     text: String,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true
 ) {
     OutlinedButton(
         onClick = onClick,
         modifier = modifier,
+        enabled = enabled,
         shape = MaterialTheme.shapes.medium,
-        border = BorderStroke(Dimens.BorderWidth, MaterialTheme.colorScheme.primary),
+        border = BorderStroke(
+            Dimens.BorderWidth,
+            MaterialTheme.colorScheme.primary.let { if (enabled) it else it.copy(alpha = DisabledAlpha) }
+        ),
         colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.primary)
     ) {
         Text(text = text, textAlign = TextAlign.Center)

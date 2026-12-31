@@ -14,7 +14,10 @@ import com.example.flowerworld.R
 import com.example.flowerworld.ui.withLanguage
 import kotlinx.coroutines.flow.first
 
-/** Fires once a day: shows how many plants are to be watered today, how many are overdue and how many are sick. */
+/**
+ * Fires once a day: shows how many plants are to be watered today, how many are overdue and how many are sick,
+ * then makes the automatic backup if the user turned it on.
+ */
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         // alarms of the old per-plant reminders carry another action and are ignored
@@ -29,6 +32,8 @@ class ReminderReceiver : BroadcastReceiver() {
             } else {
                 showNotification(context.withLanguage(container.settingsRepository.language.value), summary)
             }
+            // last, so a long backup does not hold up the notification
+            container.backupRepository.backUpAutomatically()
         }
     }
 

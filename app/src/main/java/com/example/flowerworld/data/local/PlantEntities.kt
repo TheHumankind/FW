@@ -61,3 +61,6 @@ data class PlantWithPhotos(
     @Relation(parentColumn = "id", entityColumn = "plantId")
     val photos: List<PlantPhotoEntity>
 )
+
+/** Every row of the database, deleted ones included. */
+data class AllRows(val plants: List<PlantEntity>, val photos: List<PlantPhotoEntity>)

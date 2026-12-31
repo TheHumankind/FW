@@ -31,7 +31,7 @@ import com.example.flowerworld.ui.theme.Dimens
 import com.example.flowerworld.ui.theme.FlowerWorldTheme
 import java.time.LocalTime
 
-/** App settings: how the plant cards look, the language and the time of the daily reminder. */
+/** App settings: how the plant cards look, the language, the time of the daily reminder and backups. */
 @Composable
 fun SettingsViewer(
     bottomPadding: Dp,
@@ -45,6 +45,10 @@ fun SettingsViewer(
         onCardTimeUnitSelect = viewModel::onCardTimeUnitSelect,
         onCardHeadingSelect = viewModel::onCardHeadingSelect,
         onReminderTimeSelect = viewModel::onReminderTimeSelect,
+        onBackupFolderPick = viewModel::onBackupFolderPick,
+        onAutomaticBackupChange = viewModel::onAutomaticBackupChange,
+        onBackUpClick = viewModel::onBackUpClick,
+        onRestoreConfirm = viewModel::onRestoreConfirm,
         bottomPadding = bottomPadding,
         modifier = modifier
     )
@@ -57,6 +61,10 @@ private fun SettingsContent(
     onCardTimeUnitSelect: (IntervalUnit) -> Unit,
     onCardHeadingSelect: (PlantHeading) -> Unit,
     onReminderTimeSelect: (LocalTime) -> Unit,
+    onBackupFolderPick: (uri: String, next: AfterFolderPick) -> Unit,
+    onAutomaticBackupChange: (Boolean) -> Unit,
+    onBackUpClick: () -> Unit,
+    onRestoreConfirm: (uri: String) -> Unit,
     bottomPadding: Dp,
     modifier: Modifier = Modifier
 ) {
@@ -105,6 +113,16 @@ private fun SettingsContent(
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
+                BackupSection(
+                    backup = state.backup,
+                    reminderTime = state.reminderTime,
+                    isBusy = state.isBackupBusy,
+                    restoreResult = state.restoreResult,
+                    onFolderPick = onBackupFolderPick,
+                    onAutomaticChange = onAutomaticBackupChange,
+                    onBackUpClick = onBackUpClick,
+                    onRestoreConfirm = onRestoreConfirm
+                )
             }
         }
     }
@@ -120,6 +138,10 @@ private fun SettingsContentPreview() {
             onCardTimeUnitSelect = {},
             onCardHeadingSelect = {},
             onReminderTimeSelect = {},
+            onBackupFolderPick = { _, _ -> },
+            onAutomaticBackupChange = {},
+            onBackUpClick = {},
+            onRestoreConfirm = {},
             bottomPadding = 0.dp
         )
     }

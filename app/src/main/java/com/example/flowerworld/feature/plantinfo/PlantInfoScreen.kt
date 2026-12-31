@@ -17,7 +17,6 @@ import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.Eco
 import androidx.compose.material.icons.filled.LocalHospital
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -55,6 +54,7 @@ import com.example.flowerworld.ui.components.AppMenuBox
 import com.example.flowerworld.ui.components.AppMenuItem
 import com.example.flowerworld.ui.components.AppOutlinedButton
 import com.example.flowerworld.ui.components.AppPhotoPager
+import com.example.flowerworld.ui.components.AppRowDivider
 import com.example.flowerworld.ui.components.AppSection
 import com.example.flowerworld.ui.components.floatingGlass
 import com.example.flowerworld.ui.components.photoPageCount
@@ -294,10 +294,10 @@ private fun AboutSection(plant: Plant, onEditRequest: (PlantField) -> Unit) {
     AppSection(title = stringResource(R.string.section_about_plant)) {
         AppCard(contentPadding = RowPadding, spacing = 0.dp) {
             AppInfoRow(stringResource(R.string.field_name), plant.name) { onEditRequest(PlantField.Name) }
-            RowDivider()
+            AppRowDivider()
             AppInfoRow(stringResource(R.string.field_title), plant.title) { onEditRequest(PlantField.Title) }
             plant.diedAt?.let {
-                RowDivider()
+                AppRowDivider()
                 AppInfoRow(stringResource(R.string.info_died), formatDateTime(it))
             }
         }
@@ -318,15 +318,15 @@ private fun WateringSection(
                 stringResource(R.string.field_watering_interval),
                 intervalText(plant.wateringIntervalHours)
             ) { onEditRequest(PlantField.WateringInterval) }
-            RowDivider()
+            AppRowDivider()
             AppInfoRow(stringResource(R.string.info_last_watered), formatDateTime(plant.lastWateredAt))
             // a dead plant has no next watering
             if (plant.diedAt == null) {
-                RowDivider()
+                AppRowDivider()
                 AppInfoRow(stringResource(R.string.info_next_watering), formatDateTime(plant.nextWateringAt))
             }
             if (species != null) {
-                RowDivider()
+                AppRowDivider()
                 AppInfoRow(
                     stringResource(R.string.guide_recommended),
                     species.watering.days[Season.current()]?.let { everyDaysText(it) }
@@ -350,15 +350,12 @@ private fun IllnessSection(illness: Illness, onDiseaseClick: (Disease) -> Unit) 
         AppCard(contentPadding = RowPadding, spacing = 0.dp) {
             if (!hasPage) {
                 AppInfoRow(label = null, value = name)
-                RowDivider()
+                AppRowDivider()
             }
             AppInfoRow(stringResource(R.string.info_sick_since), formatDate(illness.since))
         }
     }
 }
-
-@Composable
-private fun RowDivider() = HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 
 /** Sets the interval the guide recommends for this season; hidden when the plant's own interval already fits. */
 @Composable

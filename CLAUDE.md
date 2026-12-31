@@ -57,6 +57,7 @@ Do not assume every target user has them: newer Huawei/Honor devices may not.
 - Reminders: `reminder/` (`ReminderScheduler` keeps one exact daily alarm at 09:00; `ReminderReceiver` shows one summary notification "to water today / overdue / sick, need care" (`DailySummary`) and re-arms the next day; `BootReceiver`). `FlowerWorldApp` keeps alarms in sync with the database.
 - Online plant search (currently hidden): `feature/onlinesearch/` over `OnlineCatalogRepository`; `data/remote/TreflePlantCatalog` (Trefle API, CC-BY-4.0, free token `TREFLE_TOKEN` in `local.properties`/gradle properties -> `BuildConfig`, never committed). Picking a result opens add-plant with the title prefilled. Attribution "Data: Trefle.io (CC-BY-4.0)" must stay on the screen.
 - Settings and one-time flags live behind `SettingsRepository` (`PrefsSettingsRepository`, SharedPreferences for now; move to DataStore when real settings arrive).
+- Backup: `BackupRepository` (`LocalBackupRepository`) saves plants, photos and settings as one zip (`data/backup/`: `data.json` + `photos/`) to a folder the user picks with the system folder picker, so it survives uninstalling. Manual in the settings (`BackupSection`), automatic once a day from `ReminderReceiver` right after the notification; the 3 newest automatic files are kept, manual ones are never deleted. Restoring replaces all data. A new column of an entity or a new setting must be added to `BackupJson` as an optional field (a change that old versions would misread needs a new `FormatVersion`).
 - Photos: picked with the system photo picker (no permission), compressed by `PhotoStorage` (`FilePhotoStorage`: JPEG, max 800 px, `files/photos/`); a plant keeps only the path.
 - Plants live behind `PlantRepository`; `RoomPlantRepository` stores them in Room (`data/local/`: entities `plants` + `plant_photos`, DAO, mappers; sync fields `createdAt`/`updatedAt`/`isDeleted`). The database starts empty; `TestPlants` is only for previews.
 - Room schemas are exported to `app/schemas/` (commit them). Changing an entity needs a new database version and a migration.
@@ -126,5 +127,6 @@ so any backend can be plugged in later by one new class; do not tie the code to 
 - [x] Battery optimization / autostart hint dialog (`ReminderHintDialog`, `ReminderSettings`; shown once via `SettingsRepository`)
 - [x] Reminders verified on the Honor: fire on time with the screen off, "Watered" action reschedules, alarms restored after reboot without opening the app
 - [x] Hospital tab for sick plants (`Plant.illness`, Room v6), diagnosis by symptoms, daily care reminder in the summary
+- [x] Local backup and restore: manual and automatic (daily, together with the reminder)
 - [ ] Backend choice and server integration (later)
 - [ ] Emulator system image (download was interrupted; optional, a phone is available)

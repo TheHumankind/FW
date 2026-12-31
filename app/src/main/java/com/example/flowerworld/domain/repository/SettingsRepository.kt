@@ -1,6 +1,8 @@
 package com.example.flowerworld.domain.repository
 
 import com.example.flowerworld.domain.model.AppLanguage
+import com.example.flowerworld.domain.model.BackupFolder
+import com.example.flowerworld.domain.model.BackupSettings
 import com.example.flowerworld.domain.model.IntervalUnit
 import com.example.flowerworld.domain.model.PlantHeading
 import kotlinx.coroutines.flow.Flow
@@ -27,6 +29,9 @@ interface SettingsRepository {
     /** Local time of day when the daily watering summary notification is shown. */
     val reminderTime: Flow<LocalTime>
 
+    /** Where and when the user's data is backed up, and how the last backup went. */
+    val backup: Flow<BackupSettings>
+
     suspend fun markReminderHintShown()
 
     suspend fun setLanguage(language: AppLanguage)
@@ -36,4 +41,14 @@ interface SettingsRepository {
     suspend fun setCardHeading(heading: PlantHeading)
 
     suspend fun setReminderTime(time: LocalTime)
+
+    /** Use [BackupRepository.setFolder] to change the folder: it also keeps the access to it. */
+    suspend fun setBackupFolder(folder: BackupFolder)
+
+    suspend fun setAutomaticBackup(enabled: Boolean)
+
+    /** Records a successful backup made at [atMillis] (epoch millis). */
+    suspend fun setBackupSucceeded(atMillis: Long)
+
+    suspend fun setBackupFailed()
 }

@@ -6,9 +6,11 @@ import com.example.flowerworld.BuildConfig
 import com.example.flowerworld.data.catalog.AssetSpeciesCatalog
 import com.example.flowerworld.data.local.FlowerWorldDatabase
 import com.example.flowerworld.data.remote.TreflePlantCatalog
+import com.example.flowerworld.data.repository.LocalBackupRepository
 import com.example.flowerworld.data.repository.PrefsSettingsRepository
 import com.example.flowerworld.data.repository.RoomPlantRepository
 import com.example.flowerworld.data.storage.FilePhotoStorage
+import com.example.flowerworld.domain.repository.BackupRepository
 import com.example.flowerworld.domain.repository.OnlineCatalogRepository
 import com.example.flowerworld.domain.repository.PlantRepository
 import com.example.flowerworld.domain.repository.SettingsRepository
@@ -43,6 +45,9 @@ class AppContainer(context: Context) {
     val speciesCatalogRepository: SpeciesCatalogRepository by lazy { AssetSpeciesCatalog(appContext) }
     val onlineCatalogRepository: OnlineCatalogRepository by lazy { TreflePlantCatalog(BuildConfig.TREFLE_TOKEN) }
     val photoStorage: PhotoStorage by lazy { FilePhotoStorage(appContext) }
+    val backupRepository: BackupRepository by lazy {
+        LocalBackupRepository(appContext, database.plantDao(), settingsRepository)
+    }
     val reminderScheduler: ReminderScheduler by lazy { ReminderScheduler(appContext, settingsRepository) }
 
     val addPlantUseCase: AddPlantUseCase by lazy { AddPlantUseCase(plantRepository, photoStorage) }

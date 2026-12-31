@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -48,6 +49,10 @@ fun AppCard(
         content = content
     )
 }
+
+/** A thin line between the rows of an [AppCard]. */
+@Composable
+fun AppRowDivider() = HorizontalDivider(color = MaterialTheme.colorScheme.outlineVariant)
 
 @Preview(showBackground = true)
 @Composable
